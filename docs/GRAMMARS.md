@@ -1,0 +1,51 @@
+# Grammars: what we have, where they come from
+
+**tl;dr** 609 grammars are built, 438 of them measured on every benchmark: the 426 of
+tree-sitter-language-pack 2.1.0, 11 built from other repositories, 1 synthesized here; 171 more come
+from go-sitter-forest's catalogue and are still being measured. Counts by verdict, language and
+extension: [results/INVENTORY.md](../results/INVENTORY.md).
+
+## The pack
+
+`tree-sitter-language-pack` 2.1.0 downloads compiled grammars on demand.
+[results/pack_sources.json](../results/pack_sources.json) records the repository, revision and
+licence of each of its 426 grammars. Several are not the usual upstream: its Python, Java,
+JavaScript, CSS and Rust grammars come from `grammar-orchard` forks.
+
+## Grammars from outside the pack
+
+| language | grammar | own files clean | false accepts | incidents |
+|---|---|---:|---:|---|
+| RPGLE | barrettotte/treesitter-ibmi, `rpgle` | 391 of 765 (+146 within 1 %) | 1.7 % | 3 timeouts |
+| RPGLE | same repository, `rpg400` | 761 of 765 | 99.8 % | accepts everything |
+| COBOL | same repository, `cobol` | 246 of 578 (+206 within 1 %) | 0.5 % | 6 timeouts |
+| COBOL | packaged; yutaro-sakamoto; Seidon1984 | 71–76 of 413 parsed | 0.3 % | 242 hangs each |
+| Crystal | crystal-lang-tools | 24 of 29 | 5.1 % | 8 timeouts |
+| Crystal | packaged | 8 of 14 parsed | 5.9 % | 107 crashes |
+| M / ObjectScript | intersystems/tree-sitter-objectscript | 27 of 37 | 1.2 % | 6 timeouts |
+| M | janus-llm/tree-sitter-mumps | 0 of 3 parsed | 1.8 % | times out on half the files |
+| Magma | edgarcosta/tree-sitter-magma | 4 of 4 | 0.5 % | — |
+| Mercury | NadiaYvette/tree-sitter-mercury | 1 of 25 | 6.1 % | — |
+| Golo | synthesized here | 51 of 53 (20 of 21 held out) | 0 % | — |
+
+`results/grammar_candidates.json` lists public grammar repositories for 53 of 70 languages missing
+from the pack (unverified quality, many without a licence file), alternatives for weak grammars, and
+the catalogues worth harvesting. `results/harvest_status.json`: 171 more grammars were built from
+go-sitter-forest's catalogue; their parses were still running when this snapshot was taken.
+
+The eleven built by hand were taken at their head on 2026-12-11 and are not pinned.
+
+## Harvested from a catalogue
+
+go-sitter-forest's `grammars.json` lists 516 grammars with pinned revisions; 152 are not in the pack
+by name. `bench/ts_harvest.py` fetched each at its revision and built those with a committed
+parser: 171 grammars ([results/harvested_grammars.txt](../results/harvested_grammars.txt); 12
+repositories could not be fetched, 12 have no committed parser — a `grammar.js` is never executed
+here). Their parses were still running at the time of this snapshot.
+
+## Synthesized
+
+[grammars/golo/](../grammars/golo/): a Golo grammar written by an LLM from the language's official
+JavaCC grammar, with half of the benchmark's Golo files held out. 520 lines, no external scanner,
+5 iterations; 20 of 21 held-out files parse cleanly, none of the 12,990 files in other languages.
+Notes of the session: [grammars/golo/NOTES.md](../grammars/golo/NOTES.md).

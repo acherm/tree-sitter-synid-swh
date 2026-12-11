@@ -21,6 +21,10 @@ HERE = str(paths.WORK)
 REG = os.path.join(HERE, "registry", "native")
 PACK = str(paths.PACK_CACHE)
 REQUIRE = {"php": "(php_tag)"}  # grammar → a query that must match for a clean parse to count
+# the pack's grammars whose library is not named after them
+PACK_LIB = {"avro": "apache_avro", "csharp": "c_sharp", "css": "css_orchard", "embeddedtemplate": "embedded_template",
+            "java": "java_orchard", "javascript": "javascript_orchard", "nushell": "nu", "python": "python_orchard",
+            "rust": "rust_orchard", "tsql": "TSQL", "vb": "vb_dotnet"}
 RANK = ["good", "candidates", "near", "permissive", "weak", "unmeasured", "broken"]
 
 
@@ -38,7 +42,7 @@ def main():
         if "@" in g or g == "golo":
             lib, tag = os.path.join(HERE, "extra", g + ".dylib"), (g.split("@")[1] if "@" in g else "synth")
         else:
-            lib, tag = os.path.join(PACK, f"libtree_sitter_{g}.dylib"), "pack-2.1.0"
+            lib, tag = os.path.join(PACK, f"libtree_sitter_{PACK_LIB.get(g, g)}.dylib"), "pack-2.1.0"
         if not os.path.exists(lib):
             continue
         sym = symbol(lib)
@@ -51,6 +55,9 @@ def main():
             shutil.copy(lib, dst)
         ref[g] = f"native:{sym.lower()}@{tag}"
 
+    absent = sorted(g for g in stats if g not in ref)
+    if absent:
+        print("NOT in the registry (library or symbol not found):", ", ".join(absent))
     cand = json.load(open(BENCH / "tools" / "data" / "pl_candidates.json"))
     name = lambda pid: cand["languages"][pid].get("linguist") or cand["languages"][pid]["name"]
     languages = {}

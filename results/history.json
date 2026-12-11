@@ -1,0 +1,14 @@
+[
+ {
+  "date": "2026-12-11",
+  "note": "first snapshot: pack + 11 third-party + Golo",
+  "grammars": 438,
+  "languages": 620,
+  "covered": 93,
+  "covered_files": 45.9,
+  "partial": 136,
+  "partial_files": 51.1,
+  "missing": 391,
+  "missing_files": 3.0
+ }
+]

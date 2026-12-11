@@ -6998,6 +6998,20 @@
     }
    ]
   },
+  "Avro IDL": {
+   "grammars": [
+    {
+     "lang": "native:apache_avro@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
   "Awk": {
    "grammars": [
     {
@@ -7454,6 +7468,48 @@
     }
    ]
   },
+  "C#": {
+   "grammars": [
+    {
+     "lang": "native:c_sharp@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 39,
+      "clean": 30,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0113
+     }
+    }
+   ]
+  },
+  "CSS": {
+   "grammars": [
+    {
+     "lang": "native:css_orchard@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 9,
+      "clean": 4,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0017
+     }
+    }
+   ]
+  },
+  "Css script": {
+   "grammars": [
+    {
+     "lang": "native:css_orchard@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 9,
+      "clean": 4,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0017
+     }
+    }
+   ]
+  },
   "CSV": {
    "grammars": [
     {
@@ -7842,6 +7898,20 @@
       "clean": 21,
       "within_1pct": 6,
       "false_accept_rate": 0.0004
+     }
+    }
+   ]
+  },
+  "EJS": {
+   "grammars": [
+    {
+     "lang": "native:embedded_template@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 13,
+      "clean": 13,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9946
      }
     }
    ]
@@ -8823,6 +8893,20 @@
     }
    ]
   },
+  "HTML+ERB": {
+   "grammars": [
+    {
+     "lang": "native:embedded_template@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 13,
+      "clean": 13,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9946
+     }
+    }
+   ]
+  },
   "HTML+Razor": {
    "grammars": [
     {
@@ -8977,6 +9061,20 @@
     }
    ]
   },
+  "Java": {
+   "grammars": [
+    {
+     "lang": "native:java_orchard@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 42,
+      "clean": 39,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0119
+     }
+    }
+   ]
+  },
   "Java Properties": {
    "grammars": [
     {
@@ -8987,6 +9085,20 @@
       "clean": 4,
       "within_1pct": 0,
       "false_accept_rate": 0.9488
+     }
+    }
+   ]
+  },
+  "JavaScript": {
+   "grammars": [
+    {
+     "lang": "native:javascript_orchard@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 76,
+      "clean": 70,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0386
      }
     }
    ]
@@ -9741,6 +9853,20 @@
     }
    ]
   },
+  "Nushell": {
+   "grammars": [
+    {
+     "lang": "native:nu@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.1272
+     }
+    }
+   ]
+  },
   "OASv2-json": {
    "grammars": [
     {
@@ -10363,6 +10489,16 @@
       "within_1pct": 0,
       "false_accept_rate": 0.0322
      }
+    },
+    {
+     "lang": "native:python_orchard@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 54,
+      "clean": 51,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0339
+     }
     }
    ]
   },
@@ -10474,6 +10610,20 @@
       "clean": 4,
       "within_1pct": 0,
       "false_accept_rate": 0.3174
+     }
+    }
+   ]
+  },
+  "RenderScript": {
+   "grammars": [
+    {
+     "lang": "native:rust_orchard@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 34,
+      "clean": 27,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0052
      }
     }
    ]
@@ -10642,6 +10792,20 @@
     }
    ]
   },
+  "Rust": {
+   "grammars": [
+    {
+     "lang": "native:rust_orchard@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 34,
+      "clean": 27,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0052
+     }
+    }
+   ]
+  },
   "s": {
    "grammars": [
     {
@@ -10666,6 +10830,16 @@
       "clean": 12,
       "within_1pct": 0,
       "false_accept_rate": 0.0322
+     }
+    },
+    {
+     "lang": "native:python_orchard@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 54,
+      "clean": 51,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0339
      }
     }
    ]
@@ -11032,6 +11206,16 @@
       "clean": 12,
       "within_1pct": 0,
       "false_accept_rate": 0.0322
+     }
+    },
+    {
+     "lang": "native:python_orchard@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 54,
+      "clean": 51,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0339
      }
     }
    ]
