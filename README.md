@@ -36,10 +36,10 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
 2. **As a check on a candidate answer, it is strong.** When Synid names a language and that
    language's strict grammar parses the file cleanly, Synid is right 98.6 % of the time; when the
    grammar leaves errors, 53.7 %.
-3. **Among the candidates of an extension, it often decides.** Asked only to choose between the
-   languages an extension may be, it answers on a third of the ambiguous cases and is right three
-   times out of four; with a verdict per grammar, a first run reached 86 % (being redone, see
-   [TS_CLASSIFIER.md](results/TS_CLASSIFIER.md)).
+3. **Among the candidates of an extension, it often decides.** With a verdict per grammar, the
+   `check` command decides 32 % of the cases and is right 85.9 % of the time; on Synid's answers
+   it says "confirmed" (Synid right 96.7 %), "supported" (81.4 %) or "doubt" (40.9 %). In-sample:
+   see [Limits](docs/LIMITS.md).
 4. **Failure is not conclusive.** Half of the files are in a language without a grammar, and a
    quarter of the others fail their own grammar (C: 52 of 92 files clean).
 5. **Grammars hang and crash.** 177 of 438 timed out, hung or crashed at least once; the packaged
