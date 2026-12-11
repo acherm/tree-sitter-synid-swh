@@ -1,0 +1,21 @@
+# local configuration
+/paths.local.json
+# produced by the scripts (results/ holds the shared snapshot)
+/out/
+/out-tree/
+/extra/
+/extra-src/
+/harvest/
+/registry/
+/stage/
+/synth/
+# tools
+/.venv/
+/.rust/
+/rs.sh
+__pycache__/
+.DS_Store
+# a checkout of ts_classifier, with patches/ applied (see README)
+/ts_classifier/
+# earlier copies of the scripts, still used by runs in progress
+/ts_*.py

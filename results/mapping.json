@@ -1,0 +1,11828 @@
+{
+ "version": 1,
+ "source": "synid-bench parses (ts_matrix.py, ts_coverage.py); candidates: PL-ultimate-llm 274fa4cc8 2026-10-03, data/derived/pl_taxonomy (ext_claim minus deprecated/disputed, ext_evidence) and Linguist's file names",
+ "verdicts": {
+  "good": "parses at least 70 % of its language's files and at most 2 % of the others",
+  "candidates": "parses its language, and more than 2 % of the other files",
+  "near": "at least 70 % of its language's files within 1 % of bytes in error",
+  "weak": "fails most of its language's files",
+  "permissive": "parses at least half of all files",
+  "broken": "hangs or crashes",
+  "unmeasured": "fewer than 3 files of its language"
+ },
+ "extensions": {
+  ".1": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".1in": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".1m": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".1p": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".1x": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".2": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".2da": [
+   "2-Dimensional Array"
+  ],
+  ".3": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".3dmlw": [
+   "3D Markup Language for Web Model"
+  ],
+  ".3ds": [
+   "3ds"
+  ],
+  ".3in": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".3m": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".3mf": [
+   "3mf"
+  ],
+  ".3p": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".3pm": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".3qt": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".3x": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".4": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".4db": [
+   "4D"
+  ],
+  ".4dc": [
+   "4D"
+  ],
+  ".4dform": [
+   "JSON"
+  ],
+  ".4dm": [
+   "4D"
+  ],
+  ".4dproject": [
+   "JSON"
+  ],
+  ".4gl": [
+   "Genero 4gl"
+  ],
+  ".4th": [
+   "Forth"
+  ],
+  ".5": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".6": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".6pl": [
+   "Raku"
+  ],
+  ".6pm": [
+   "Raku"
+  ],
+  ".7": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".8": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".8xp": [
+   "TI Program"
+  ],
+  ".9": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  "._coffee": [
+   "CoffeeScript"
+  ],
+  "._exrc": [
+   "Vim script"
+  ],
+  "._gvimrc": [
+   "Vim script"
+  ],
+  "._js": [
+   "JavaScript"
+  ],
+  "._ls": [
+   "LiveScript"
+  ],
+  "._vimrc": [
+   "Vim script"
+  ],
+  ".a": [
+   "A+ (programming language)"
+  ],
+  ".a3x": [
+   "AutoIt"
+  ],
+  ".a51": [
+   "Assembly"
+  ],
+  ".abap": [
+   "ABAP"
+  ],
+  ".abc": [
+   "Clean",
+   "alembic"
+  ],
+  ".abnf": [
+   "ABNF"
+  ],
+  ".acm": [
+   "Pe"
+  ],
+  ".action": [
+   "ROS Interface"
+  ],
+  ".ada": [
+   "Ada"
+  ],
+  ".adb": [
+   "Ada"
+  ],
+  ".adml": [
+   "XML"
+  ],
+  ".admx": [
+   "XML"
+  ],
+  ".ado": [
+   "DO",
+   "Stata"
+  ],
+  ".adoc": [
+   "AsciiDoc"
+  ],
+  ".adp": [
+   "Tcl"
+  ],
+  ".ads": [
+   "Ada"
+  ],
+  ".aes": [
+   "sophia"
+  ],
+  ".afm": [
+   "Adobe Font Metrics"
+  ],
+  ".agc": [
+   "Apollo Guidance Computer"
+  ],
+  ".agda": [
+   "Agda"
+  ],
+  ".ah1": [
+   "AutoHotkey"
+  ],
+  ".ah2": [
+   "AutoHotkey"
+  ],
+  ".aheui": [
+   "aheui"
+  ],
+  ".ahk": [
+   "AutoHotkey"
+  ],
+  ".ahkl": [
+   "AutoHotkey"
+  ],
+  ".aidl": [
+   "AIDL"
+  ],
+  ".aiml": [
+   "aiml"
+  ],
+  ".aj": [
+   "AspectJ"
+  ],
+  ".ak": [
+   "Aiken"
+  ],
+  ".al": [
+   "AL",
+   "Perl",
+   "aldor"
+  ],
+  ".ale": [
+   "ale"
+  ],
+  ".aleo": [
+   "Aleo"
+  ],
+  ".alg": [
+   "ALGOL",
+   "Portugol"
+  ],
+  ".als": [
+   "Alloy"
+  ],
+  ".amf": [
+   "amf"
+  ],
+  ".aml": [
+   "Abstract Markup Language",
+   "Microsoft Assistance Markup Language",
+   "Microsoft Assistance Markup Language (UTF-8)"
+  ],
+  ".ampl": [
+   "AMPL"
+  ],
+  ".amx": [
+   "Pawn"
+  ],
+  ".anair": [
+   "Lua"
+  ],
+  ".angelscript": [
+   "AngelScript"
+  ],
+  ".anim": [
+   "Unity3D Asset"
+  ],
+  ".animl": [
+   "AnIML"
+  ],
+  ".ant": [
+   "XML"
+  ],
+  ".apacheconf": [
+   "ApacheConf"
+  ],
+  ".apex": [
+   "Apex"
+  ],
+  ".apib": [
+   "API Blueprint"
+  ],
+  ".apl": [
+   "APL"
+  ],
+  ".aplc": [
+   "APL"
+  ],
+  ".aplf": [
+   "APL"
+  ],
+  ".apli": [
+   "APL"
+  ],
+  ".apln": [
+   "APL"
+  ],
+  ".aplo": [
+   "APL"
+  ],
+  ".app": [
+   "Erlang"
+  ],
+  ".applescript": [
+   "AppleScript"
+  ],
+  ".aqasm": [
+   "aqasm"
+  ],
+  ".arc": [
+   "Arc"
+  ],
+  ".arexx": [
+   "REXX"
+  ],
+  ".arff": [
+   "Attribute-Relation File Format"
+  ],
+  ".arpa": [
+   "DNS Zone"
+  ],
+  ".arr": [
+   "Pyret"
+  ],
+  ".art": [
+   "arturo"
+  ],
+  ".arw": [
+   "arrow"
+  ],
+  ".as": [
+   "ActionScript",
+   "AngelScript",
+   "aldor",
+   "atlas"
+  ],
+  ".asax": [
+   "ASP.NET"
+  ],
+  ".asc": [
+   "AGS Script",
+   "ASCII art",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".ascii": [
+   "ASCII art"
+  ],
+  ".asciidoc": [
+   "AsciiDoc"
+  ],
+  ".ascx": [
+   "ASP.NET"
+  ],
+  ".asd": [
+   "Common Lisp"
+  ],
+  ".asddls": [
+   "ABAP CDS"
+  ],
+  ".ash": [
+   "AGS Script",
+   "KoLmafia ASH"
+  ],
+  ".ashx": [
+   "ASP.NET"
+  ],
+  ".asl": [
+   "ASL"
+  ],
+  ".asm": [
+   "Assembly",
+   "Motorola 68K Assembly",
+   "tasm"
+  ],
+  ".asmx": [
+   "ASP.NET"
+  ],
+  ".asn": [
+   "ASN.1"
+  ],
+  ".asn1": [
+   "ASN.1"
+  ],
+  ".asp": [
+   "Classic ASP",
+   "jscript"
+  ],
+  ".aspx": [
+   "ASP.NET",
+   "Classic ASP"
+  ],
+  ".asset": [
+   "Unity3D Asset"
+  ],
+  ".astro": [
+   "Astro"
+  ],
+  ".asx": [
+   "Advanced Stream Redirector"
+  ],
+  ".asy": [
+   "Asymptote",
+   "LTspice Symbol"
+  ],
+  ".at": [
+   "AT",
+   "ambienttalk"
+  ],
+  ".ats": [
+   "AtScript"
+  ],
+  ".au3": [
+   "AutoIt"
+  ],
+  ".aug": [
+   "Augeas"
+  ],
+  ".auk": [
+   "Awk"
+  ],
+  ".autodelegate": [
+   "Myghty"
+  ],
+  ".autohandler": [
+   "M4",
+   "Monkey C",
+   "Win32 Message File"
+  ],
+  ".aux": [
+   "TeX"
+  ],
+  ".avdl": [
+   "Avro IDL"
+  ],
+  ".avfp": [
+   "activevfp"
+  ],
+  ".avi": [
+   "Dirac"
+  ],
+  ".avr": [
+   "avr"
+  ],
+  ".avsc": [
+   "JSON"
+  ],
+  ".aw": [
+   "PHP"
+  ],
+  ".awk": [
+   "Awk",
+   "mawk",
+   "nawk"
+  ],
+  ".awl": [
+   "AWL programming language (Var. 1)",
+   "AWL programming language (Var. 2)"
+  ],
+  ".ax": [
+   "Pe"
+  ],
+  ".axaml": [
+   "XML"
+  ],
+  ".axd": [
+   "ASP.NET"
+  ],
+  ".axf": [
+   "elf"
+  ],
+  ".axi": [
+   "NetLinx"
+  ],
+  ".axml": [
+   "XML"
+  ],
+  ".axs": [
+   "NetLinx"
+  ],
+  ".azsl": [
+   "Amazon Shading Language"
+  ],
+  ".azsli": [
+   "Amazon Shading Language"
+  ],
+  ".b": [
+   "B",
+   "Beef",
+   "Brainfuck",
+   "HyPhy",
+   "Limbo"
+  ],
+  ".bag": [
+   "Bag"
+  ],
+  ".bal": [
+   "Ballerina"
+  ],
+  ".baml": [
+   "BAML"
+  ],
+  ".bas": [
+   "B4X",
+   "BASIC",
+   "FreeBASIC",
+   "QuickBASIC",
+   "VBA",
+   "Visual Basic .NET",
+   "Visual Basic 6.0",
+   "liberty-basic",
+   "smallbasic",
+   "visual-basic"
+  ],
+  ".bash": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".bashrc": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".bat": [
+   "Batchfile",
+   "REXX"
+  ],
+  ".bats": [
+   "Shell"
+  ],
+  ".bb": [
+   "BitBake",
+   "BlitzBasic",
+   "Clojure"
+  ],
+  ".bbappend": [
+   "BitBake"
+  ],
+  ".bbclass": [
+   "BitBake"
+  ],
+  ".bbcode": [
+   "BBCode"
+  ],
+  ".bbm": [
+   "ilbm"
+  ],
+  ".bbx": [
+   "TeX"
+  ],
+  ".bc": [
+   "bc"
+  ],
+  ".bdf": [
+   "Glyph Bitmap Distribution Format"
+  ],
+  ".bdy": [
+   "PLSQL"
+  ],
+  ".be": [
+   "Berry"
+  ],
+  ".befunge": [
+   "Befunge"
+  ],
+  ".bel": [
+   "bel"
+  ],
+  ".bend": [
+   "Bend"
+  ],
+  ".bf": [
+   "Beef",
+   "Befunge",
+   "Brainfuck",
+   "HyPhy"
+  ],
+  ".bi": [
+   "FreeBASIC",
+   "QuickBASIC"
+  ],
+  ".bib": [
+   "BibTeX"
+  ],
+  ".bibtex": [
+   "BibTeX"
+  ],
+  ".bicep": [
+   "Bicep"
+  ],
+  ".bicepparam": [
+   "Bicep"
+  ],
+  ".biml": [
+   "Business Intelligence Markup Language"
+  ],
+  ".bin": [
+   "elf"
+  ],
+  ".binpb": [
+   "Protocol Buffer"
+  ],
+  ".bison": [
+   "Bison"
+  ],
+  ".blade": [
+   "Blade"
+  ],
+  ".blp": [
+   "Blueprint"
+  ],
+  ".bmx": [
+   "BlitzMax"
+  ],
+  ".bnf": [
+   "bnf"
+  ],
+  ".boa": [
+   "boa"
+  ],
+  ".bones": [
+   "JavaScript"
+  ],
+  ".boo": [
+   "Boo"
+  ],
+  ".boot": [
+   "Clojure"
+  ],
+  ".box": [
+   ".box"
+  ],
+  ".bpl": [
+   "Boogie"
+  ],
+  ".bqn": [
+   "BQN"
+  ],
+  ".brd": [
+   "Eagle",
+   "KiCad Legacy Layout"
+  ],
+  ".bro": [
+   "Zeek"
+  ],
+  ".brs": [
+   "Brightscript"
+  ],
+  ".bru": [
+   "Bru"
+  ],
+  ".bs": [
+   "Bikeshed",
+   "Bluespec BH",
+   "BrighterScript"
+  ],
+  ".bsdl": [
+   "Boundary Scan Description Language",
+   "Boundary Scan Description Language (with rem)"
+  ],
+  ".bsl": [
+   "1C Enterprise"
+  ],
+  ".bson": [
+   "BSON"
+  ],
+  ".bsp": [
+   "bsp"
+  ],
+  ".bsq": [
+   "bosque"
+  ],
+  ".bst": [
+   "BibTeX Style",
+   "BuildStream"
+  ],
+  ".bsv": [
+   "Bluespec"
+  ],
+  ".btm": [
+   "4DOS",
+   "Batchfile"
+  ],
+  ".buck": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".build": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".builder": [
+   "Ruby"
+  ],
+  ".builds": [
+   "XML"
+  ],
+  ".bup": [
+   "ifo"
+  ],
+  ".bw": [
+   "Iris"
+  ],
+  ".bzl": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".c": [
+   "C",
+   "C++",
+   "Objective-C"
+  ],
+  ".c++": [
+   "C++"
+  ],
+  ".c++-objdump": [
+   "Cpp-ObjDump"
+  ],
+  ".c++objdump": [
+   "Cpp-ObjDump"
+  ],
+  ".c--": [
+   "C--"
+  ],
+  ".c-objdump": [
+   "C-ObjDump"
+  ],
+  ".c3": [
+   "C3"
+  ],
+  ".cabal": [
+   "Cabal Config"
+  ],
+  ".caddyfile": [
+   "Caddyfile"
+  ],
+  ".cairo": [
+   "Cairo",
+   "Cairo Zero"
+  ],
+  ".cake": [
+   "C#",
+   "CoffeeScript"
+  ],
+  ".capnp": [
+   "Cap'n Proto"
+  ],
+  ".car": [
+   "Car"
+  ],
+  ".carbon": [
+   "Carbon"
+  ],
+  ".cats": [
+   "C"
+  ],
+  ".cbl": [
+   "COBOL"
+  ],
+  ".cbor": [
+   "cbor"
+  ],
+  ".cbx": [
+   "TeX"
+  ],
+  ".cc": [
+   "C++"
+  ],
+  ".ccd": [
+   "ccd"
+  ],
+  ".ccp": [
+   "COBOL"
+  ],
+  ".ccproj": [
+   "XML"
+  ],
+  ".ccxml": [
+   "XML"
+  ],
+  ".cdc": [
+   "Cadence"
+  ],
+  ".cdf": [
+   "NB",
+   "Wolfram Language",
+   "cdf"
+  ],
+  ".cds": [
+   "CAP CDS"
+  ],
+  ".cdxml": [
+   "PowerShell"
+  ],
+  ".ceylon": [
+   "Ceylon"
+  ],
+  ".cfc": [
+   "ColdFusion",
+   "ColdFusion CFC"
+  ],
+  ".cfg": [
+   "HAProxy",
+   "INI"
+  ],
+  ".cfl": [
+   "cuneiform"
+  ],
+  ".cfm": [
+   "ColdFusion"
+  ],
+  ".cfml": [
+   "ColdFusion"
+  ],
+  ".cgi": [
+   "Perl",
+   "Python",
+   "Shell"
+  ],
+  ".cginc": [
+   "HLSL"
+  ],
+  ".ch": [
+   "Charity",
+   "Harbour",
+   "xBase"
+  ],
+  ".chai": [
+   "chaiscript"
+  ],
+  ".changes": [
+   "Smalltalk"
+  ],
+  ".chem": [
+   "Pic"
+  ],
+  ".chpl": [
+   "Chapel"
+  ],
+  ".chs": [
+   "C2hs Haskell"
+  ],
+  ".cif": [
+   "cif"
+  ],
+  ".cil": [
+   "CIL"
+  ],
+  ".circ": [
+   "aqasm"
+  ],
+  ".circom": [
+   "Circom"
+  ],
+  ".cirru": [
+   "Cirru"
+  ],
+  ".cj": [
+   "Cangjie"
+  ],
+  ".cjs": [
+   "JavaScript"
+  ],
+  ".cjsx": [
+   "CoffeeScript"
+  ],
+  ".ck": [
+   "ChucK"
+  ],
+  ".cl": [
+   "Common Lisp",
+   "Cool",
+   "OpenCL",
+   "Proguard",
+   "QMake",
+   "claire"
+  ],
+  ".cl2": [
+   "Clojure"
+  ],
+  ".cla": [
+   "CLASS336 Markup Language"
+  ],
+  ".clar": [
+   "Clarity"
+  ],
+  ".class": [
+   "Java"
+  ],
+  ".clay": [
+   "clay"
+  ],
+  ".clcpp": [
+   "OpenCL"
+  ],
+  ".click": [
+   "Click"
+  ],
+  ".clixml": [
+   "XML"
+  ],
+  ".clj": [
+   "Clojure"
+  ],
+  ".cljc": [
+   "Clojure"
+  ],
+  ".cljd": [
+   "Clojure"
+  ],
+  ".cljr": [
+   "Clojure"
+  ],
+  ".cljs": [
+   "Clojure",
+   "clojurescript"
+  ],
+  ".cljscm": [
+   "Clojure"
+  ],
+  ".cljx": [
+   "Clojure"
+  ],
+  ".clo": [
+   "cloe"
+  ],
+  ".cloe": [
+   "cloe"
+  ],
+  ".clp": [
+   "CLIPS"
+  ],
+  ".cls": [
+   "Apex",
+   "ObjectScript",
+   "OpenEdge ABL",
+   "TeX",
+   "VBA",
+   "Visual Basic .NET",
+   "Visual Basic 6.0"
+  ],
+  ".clue": [
+   "Clue"
+  ],
+  ".clw": [
+   "Clarion"
+  ],
+  ".cm": [
+   "Cameleon (programming language)"
+  ],
+  ".cmake": [
+   "CMake"
+  ],
+  ".cmd": [
+   "Batchfile",
+   "REXX"
+  ],
+  ".cml": [
+   "comal"
+  ],
+  ".cmp": [
+   "Gerber Image"
+  ],
+  ".cnc": [
+   "G-code"
+  ],
+  ".cnf": [
+   "INI"
+  ],
+  ".cob": [
+   "COBOL"
+  ],
+  ".cobol": [
+   "COBOL"
+  ],
+  ".cobra": [
+   "cobra"
+  ],
+  ".cocci": [
+   "SmPL"
+  ],
+  ".coffee": [
+   "CoffeeScript"
+  ],
+  ".com": [
+   "DIGITAL Command Language"
+  ],
+  ".comal": [
+   "comal"
+  ],
+  ".command": [
+   "Shell"
+  ],
+  ".compiled": [
+   "Flare3D Shader Language Compiled"
+  ],
+  ".conll": [
+   "CoNLL-U"
+  ],
+  ".conllu": [
+   "CoNLL-U"
+  ],
+  ".container": [
+   "INI"
+  ],
+  ".cook": [
+   "Cooklang"
+  ],
+  ".coq": [
+   "Rocq Prover"
+  ],
+  ".cp": [
+   "C++",
+   "Component Pascal",
+   "cp"
+  ],
+  ".cpp": [
+   "C++"
+  ],
+  ".cpp-objdump": [
+   "Cpp-ObjDump"
+  ],
+  ".cppm": [
+   "C++"
+  ],
+  ".cppobjdump": [
+   "Cpp-ObjDump"
+  ],
+  ".cproject": [
+   "XML"
+  ],
+  ".cps": [
+   "Component Pascal",
+   "cp"
+  ],
+  ".cpy": [
+   "COBOL"
+  ],
+  ".cql": [
+   "CQL"
+  ],
+  ".cr": [
+   "Crystal"
+  ],
+  ".crc32": [
+   "Checksums"
+  ],
+  ".creole": [
+   "Creole"
+  ],
+  ".crmsh": [
+   "crmsh"
+  ],
+  ".croc": [
+   "croc"
+  ],
+  ".cry": [
+   "Cry",
+   "cryptol"
+  ],
+  ".cs": [
+   "C#",
+   "Smalltalk"
+  ],
+  ".csc": [
+   "GSC"
+  ],
+  ".cscfg": [
+   "XML"
+  ],
+  ".csd": [
+   "Csound Document"
+  ],
+  ".csdef": [
+   "XML"
+  ],
+  ".csh": [
+   "Tcsh"
+  ],
+  ".cshtml": [
+   "HTML+Razor"
+  ],
+  ".csl": [
+   "Kusto",
+   "XML",
+   "csl"
+  ],
+  ".cson": [
+   "CSON"
+  ],
+  ".csproj": [
+   "XML"
+  ],
+  ".css": [
+   "CSS",
+   "Css script"
+  ],
+  ".csv": [
+   "CSV"
+  ],
+  ".csx": [
+   "C#"
+  ],
+  ".ct": [
+   "XML"
+  ],
+  ".ctl": [
+   "Visual Basic .NET",
+   "Visual Basic 6.0"
+  ],
+  ".ctp": [
+   "PHP"
+  ],
+  ".ctr": [
+   "citrine"
+  ],
+  ".cts": [
+   "TypeScript"
+  ],
+  ".ctx": [
+   "Visual Basic .NET"
+  ],
+  ".cu": [
+   "Cuda"
+  ],
+  ".cue": [
+   "CUE",
+   "Cue Sheet"
+  ],
+  ".cuh": [
+   "Cuda"
+  ],
+  ".curry": [
+   "Curry"
+  ],
+  ".cut": [
+   "Cut"
+  ],
+  ".cw": [
+   "Redcode"
+  ],
+  ".cwl": [
+   "Common Workflow Language"
+  ],
+  ".cxx": [
+   "C++"
+  ],
+  ".cxx-objdump": [
+   "Cpp-ObjDump"
+  ],
+  ".cy": [
+   "Cycript"
+  ],
+  ".cylc": [
+   "Cylc"
+  ],
+  ".cyp": [
+   "Cypher"
+  ],
+  ".cypher": [
+   "Cypher"
+  ],
+  ".d": [
+   "D",
+   "DTrace",
+   "Makefile"
+  ],
+  ".d-objdump": [
+   "D-ObjDump"
+  ],
+  ".d2": [
+   "D2"
+  ],
+  ".dae": [
+   "COLLADA"
+  ],
+  ".darcspatch": [
+   "Darcs Patch"
+  ],
+  ".dart": [
+   "Dart"
+  ],
+  ".das": [
+   "Daslang"
+  ],
+  ".dat": [
+   "AMPL",
+   "Dat"
+  ],
+  ".dats": [
+   "ATS"
+  ],
+  ".dax": [
+   "dax"
+  ],
+  ".db2": [
+   "SQLPL"
+  ],
+  ".dbf": [
+   "dbase",
+   "shapefile"
+  ],
+  ".dbk": [
+   "DocBook"
+  ],
+  ".dcl": [
+   "Clean"
+  ],
+  ".dd": [
+   "D"
+  ],
+  ".ddl": [
+   "PLSQL",
+   "SQL"
+  ],
+  ".ddp": [
+   "ddp"
+  ],
+  ".deb": [
+   "deb"
+  ],
+  ".decls": [
+   "BlitzBasic"
+  ],
+  ".def": [
+   "D",
+   "Linux Kernel Module",
+   "Modula-2",
+   "NMODL",
+   "Singularity"
+  ],
+  ".dem": [
+   "dem"
+  ],
+  ".depproj": [
+   "XML"
+  ],
+  ".der": [
+   "Distinguished Encoding Rules"
+  ],
+  ".desktop": [
+   "desktop"
+  ],
+  ".dex": [
+   "dex"
+  ],
+  ".dfm": [
+   "Pascal"
+  ],
+  ".dfxp": [
+   "Timed Text Markup Language Version 2"
+  ],
+  ".dfy": [
+   "Dafny"
+  ],
+  ".dg": [
+   "DG"
+  ],
+  ".dgn": [
+   "dragoon"
+  ],
+  ".dhall": [
+   "Dhall"
+  ],
+  ".dhandler": [
+   "M4",
+   "Monkey C",
+   "Win32 Message File"
+  ],
+  ".di": [
+   "D"
+  ],
+  ".dic": [
+   "dexterity"
+  ],
+  ".diff": [
+   "Diff",
+   "patch"
+  ],
+  ".dircolors": [
+   "dircolors"
+  ],
+  ".dita": [
+   "XML"
+  ],
+  ".ditamap": [
+   "XML"
+  ],
+  ".ditaval": [
+   "XML"
+  ],
+  ".dj": [
+   "djot"
+  ],
+  ".djs": [
+   "Dogescript"
+  ],
+  ".djv": [
+   "djvu"
+  ],
+  ".djvu": [
+   "djvu"
+  ],
+  ".dl": [
+   "datalog"
+  ],
+  ".dll": [
+   "Pe"
+  ],
+  ".dlm": [
+   "IDL"
+  ],
+  ".dm": [
+   "DM"
+  ],
+  ".do": [
+   "DO",
+   "Stata"
+  ],
+  ".docker": [
+   "Dockerfile",
+   "docker"
+  ],
+  ".dockerfile": [
+   "Dockerfile",
+   "docker"
+  ],
+  ".docx": [
+   "ooxml"
+  ],
+  ".dof": [
+   "INI"
+  ],
+  ".doh": [
+   "Stata"
+  ],
+  ".doo": [
+   "doodle"
+  ],
+  ".dor": [
+   "Geometric Description Language"
+  ],
+  ".dot": [
+   "Graphviz (DOT)",
+   "dot"
+  ],
+  ".dotm": [
+   "ooxml"
+  ],
+  ".dotsettings": [
+   "XML"
+  ],
+  ".dpatch": [
+   "Darcs Patch"
+  ],
+  ".dpk": [
+   "Pascal"
+  ],
+  ".dpr": [
+   "Pascal"
+  ],
+  ".drc": [
+   "Dirac"
+  ],
+  ".drl": [
+   "drl"
+  ],
+  ".druby": [
+   "Mirah"
+  ],
+  ".drv": [
+   "Pe"
+  ],
+  ".drw": [
+   "Darwin (programming language)"
+  ],
+  ".ds2": [
+   "dss"
+  ],
+  ".dsc": [
+   "Debian Package Control File",
+   "DenizenScript"
+  ],
+  ".dsf": [
+   "dsd"
+  ],
+  ".dsl": [
+   "ASL"
+  ],
+  ".dsp": [
+   "Faust",
+   "Microsoft Developer Studio Project"
+  ],
+  ".dsr": [
+   "Visual Basic 6.0"
+  ],
+  ".dss": [
+   "dss"
+  ],
+  ".dtd": [
+   "dtd"
+  ],
+  ".dts": [
+   "devicetree",
+   "dts"
+  ],
+  ".dtsi": [
+   "devicetree",
+   "dts"
+  ],
+  ".dtx": [
+   "TeX"
+  ],
+  ".duby": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".duel": [
+   "duel"
+  ],
+  ".dwl": [
+   "DataWeave"
+  ],
+  ".dxf": [
+   "dxf"
+  ],
+  ".dxfp": [
+   "TTML"
+  ],
+  ".dyalog": [
+   "APL"
+  ],
+  ".dyl": [
+   "Dylan"
+  ],
+  ".dylan": [
+   "Dylan"
+  ],
+  ".dzn": [
+   "MiniZinc",
+   "MiniZinc Data"
+  ],
+  ".e": [
+   "E",
+   "Eiffel",
+   "Euphoria"
+  ],
+  ".eb": [
+   "Easybuild"
+  ],
+  ".ebnf": [
+   "EBNF"
+  ],
+  ".ebo": [
+   "Phoenix Object Basic"
+  ],
+  ".ebuild": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".ec": [
+   "eC"
+  ],
+  ".ecl": [
+   "ECL",
+   "ECLiPSe",
+   "Prolog"
+  ],
+  ".eclass": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".eclxml": [
+   "ECL"
+  ],
+  ".ecr": [
+   "HTML+ECR"
+  ],
+  ".ect": [
+   "EJS"
+  ],
+  ".edb": [
+   "Euphoria"
+  ],
+  ".edc": [
+   "Edje Data Collection"
+  ],
+  ".edge": [
+   "Edge"
+  ],
+  ".edgeql": [
+   "EdgeQL"
+  ],
+  ".editorconfig": [
+   "EditorConfig",
+   "HAProxy",
+   "INI"
+  ],
+  ".edml": [
+   "Adobe Extension Data Markup Language Document"
+  ],
+  ".edn": [
+   "Clojure",
+   "edn"
+  ],
+  ".edp": [
+   "freefem"
+  ],
+  ".eex": [
+   "Elixir",
+   "Euphoria",
+   "HTML+EEX"
+  ],
+  ".efi": [
+   "Pe"
+  ],
+  ".eg": [
+   "earl-grey"
+  ],
+  ".egg": [
+   "Egg"
+  ],
+  ".eh": [
+   "eC"
+  ],
+  ".ein": [
+   "fjolnir"
+  ],
+  ".ejs": [
+   "EJS"
+  ],
+  ".el": [
+   "Emacs Lisp"
+  ],
+  ".elc": [
+   "Emacs Lisp"
+  ],
+  ".eld": [
+   "easylanguage"
+  ],
+  ".elf": [
+   "elf"
+  ],
+  ".eliom": [
+   "OCaml"
+  ],
+  ".eliomi": [
+   "OCaml"
+  ],
+  ".elm": [
+   "Elm"
+  ],
+  ".eln": [
+   "Emacs Lisp"
+  ],
+  ".elpi": [
+   "elpi"
+  ],
+  ".elv": [
+   "Elvish"
+  ],
+  ".em": [
+   "EmberScript",
+   "eulisp"
+  ],
+  ".emacs": [
+   "Emacs Lisp"
+  ],
+  ".emberscript": [
+   "EmberScript"
+  ],
+  ".eml": [
+   "E-mail"
+  ],
+  ".env": [
+   "Dotenv"
+  ],
+  ".epj": [
+   "Ecere Projects"
+  ],
+  ".eps": [
+   "PostScript"
+  ],
+  ".epsi": [
+   "PostScript"
+  ],
+  ".epub": [
+   "epub"
+  ],
+  ".eq": [
+   "EQ"
+  ],
+  ".erb": [
+   "HTML+ERB"
+  ],
+  ".erl": [
+   "Erlang"
+  ],
+  ".ero": [
+   "Phoenix Object Basic"
+  ],
+  ".es": [
+   "Erlang",
+   "JavaScript"
+  ],
+  ".es6": [
+   "JavaScript"
+  ],
+  ".escript": [
+   "Erlang"
+  ],
+  ".esdl": [
+   "EdgeQL"
+  ],
+  ".eto": [
+   "Phoenix Object Basic"
+  ],
+  ".ets": [
+   "ArkTS"
+  ],
+  ".eva": [
+   "eva"
+  ],
+  ".ex": [
+   "Elixir",
+   "Euphoria",
+   "HTML+EEX"
+  ],
+  ".exe": [
+   ".exe",
+   "Pe",
+   "Turbo Pascal"
+  ],
+  ".exec": [
+   "Execline",
+   "REXX"
+  ],
+  ".exheres-0": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".exlib": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".exrc": [
+   "Vim script"
+  ],
+  ".exs": [
+   "Elixir",
+   "Euphoria",
+   "HTML+EEX"
+  ],
+  ".exw": [
+   "Euphoria"
+  ],
+  ".eye": [
+   "Ruby"
+  ],
+  ".ezt": [
+   "easytrieve"
+  ],
+  ".f": [
+   "Filebench WML",
+   "Forth",
+   "Fortran"
+  ],
+  ".f03": [
+   "Fortran",
+   "Fortran Free Form"
+  ],
+  ".f08": [
+   "Fortran Free Form"
+  ],
+  ".f77": [
+   "Fortran"
+  ],
+  ".f90": [
+   "Fortran",
+   "Fortran Free Form"
+  ],
+  ".f95": [
+   "Fortran Free Form"
+  ],
+  ".factor": [
+   "Factor"
+  ],
+  ".fan": [
+   "Fantom"
+  ],
+  ".fancypack": [
+   "Fancy"
+  ],
+  ".far": [
+   "far"
+  ],
+  ".fasl": [
+   "Common Lisp",
+   "maclisp"
+  ],
+  ".fb": [
+   "Forth"
+  ],
+  ".fbs": [
+   "FlatBuffers"
+  ],
+  ".fbx": [
+   "fbx"
+  ],
+  ".fc": [
+   "Func"
+  ],
+  ".fcgi": [
+   "Lua",
+   "PHP",
+   "Perl",
+   "Python",
+   "Ruby",
+   "Shell"
+  ],
+  ".fea": [
+   "OpenType Feature File"
+  ],
+  ".feather": [
+   "Feather"
+  ],
+  ".feature": [
+   "Gherkin"
+  ],
+  ".fhtml": [
+   "Velocity Template Language"
+  ],
+  ".fig": [
+   "MATLAB"
+  ],
+  ".filters": [
+   "XML"
+  ],
+  ".fir": [
+   "FIRRTL"
+  ],
+  ".fish": [
+   "fish"
+  ],
+  ".fjo": [
+   "fjolnir"
+  ],
+  ".fjv": [
+   "fjolnir"
+  ],
+  ".flex": [
+   "JFlex"
+  ],
+  ".flf": [
+   "FIGlet Font"
+  ],
+  ".flix": [
+   "Flix"
+  ],
+  ".flo": [
+   "floscript"
+  ],
+  ".flux": [
+   "FLUX"
+  ],
+  ".flx": [
+   "felix"
+  ],
+  ".flxh": [
+   "felix"
+  ],
+  ".fnc": [
+   "PLSQL"
+  ],
+  ".fnl": [
+   "Fennel"
+  ],
+  ".for": [
+   "Formatted",
+   "Forth",
+   "Fortran"
+  ],
+  ".forth": [
+   "Forth"
+  ],
+  ".fossil": [
+   "fossil"
+  ],
+  ".fountain": [
+   "Fountain",
+   "Fountain script"
+  ],
+  ".fp": [
+   "GLSL"
+  ],
+  ".fpp": [
+   "FPP",
+   "Fortran"
+  ],
+  ".fppi": [
+   "FPP"
+  ],
+  ".fprg": [
+   "flowgorithm"
+  ],
+  ".fr": [
+   "Forth",
+   "Frege",
+   "Text"
+  ],
+  ".fr3": [
+   "liberty-basic"
+  ],
+  ".frag": [
+   "GLSL",
+   "JavaScript"
+  ],
+  ".frg": [
+   "GLSL"
+  ],
+  ".frink": [
+   "frink"
+  ],
+  ".frm": [
+   "INI",
+   "VBA",
+   "Visual Basic .NET",
+   "Visual Basic 6.0"
+  ],
+  ".frt": [
+   "Filterscript",
+   "Forth"
+  ],
+  ".frx": [
+   "Visual Basic .NET"
+  ],
+  ".fs": [
+   "F#",
+   "Filterscript",
+   "Forth",
+   "GLSL"
+  ],
+  ".fsf": [
+   "C++",
+   "GLSL",
+   "Tcl"
+  ],
+  ".fsh": [
+   "GLSL"
+  ],
+  ".fshader": [
+   "GLSL"
+  ],
+  ".fsi": [
+   "F#"
+  ],
+  ".fsproj": [
+   "XML"
+  ],
+  ".fsscript": [
+   "F#"
+  ],
+  ".fst": [
+   "F*"
+  ],
+  ".fsti": [
+   "F*"
+  ],
+  ".fsx": [
+   "F#"
+  ],
+  ".fth": [
+   "Forth"
+  ],
+  ".ftl": [
+   "Fluent",
+   "FreeMarker"
+  ],
+  ".ftlh": [
+   "FreeMarker"
+  ],
+  ".ftlx": [
+   "FTLX file"
+  ],
+  ".fun": [
+   "Standard ML"
+  ],
+  ".func": [
+   "Func"
+  ],
+  ".fut": [
+   "Futhark"
+  ],
+  ".fwt": [
+   "Fantom"
+  ],
+  ".fx": [
+   "FLUX",
+   "HLSL"
+  ],
+  ".fxh": [
+   "HLSL"
+  ],
+  ".fxml": [
+   "XML",
+   "fxml"
+  ],
+  ".fy": [
+   "Fancy"
+  ],
+  ".fzn": [
+   "MiniZinc"
+  ],
+  ".g": [
+   "G-code",
+   "GAP"
+  ],
+  ".g4": [
+   "ANTLR"
+  ],
+  ".gaml": [
+   "GAML"
+  ],
+  ".gap": [
+   "GAP"
+  ],
+  ".gawk": [
+   "Awk"
+  ],
+  ".gbl": [
+   "Gerber Image"
+  ],
+  ".gbo": [
+   "Gerber Image"
+  ],
+  ".gbp": [
+   "Gerber Image"
+  ],
+  ".gbr": [
+   "Gerber Image"
+  ],
+  ".gbs": [
+   "Gerber Image"
+  ],
+  ".gco": [
+   "G-code"
+  ],
+  ".gcode": [
+   "G-code"
+  ],
+  ".gd": [
+   "GAP",
+   "GDScript"
+  ],
+  ".gdb": [
+   "GDB"
+  ],
+  ".gdbinit": [
+   "GDB"
+  ],
+  ".gdl": [
+   "Game Description Language",
+   "Game Description Language (with rem)",
+   "Geometric Description Language"
+  ],
+  ".gdnlib": [
+   "Godot Resource"
+  ],
+  ".gdns": [
+   "Godot Resource"
+  ],
+  ".gdshader": [
+   "GDShader"
+  ],
+  ".gdshaderinc": [
+   "GDShader"
+  ],
+  ".ged": [
+   "GEDCOM"
+  ],
+  ".gemfile": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".gemspec": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".geo": [
+   "GLSL"
+  ],
+  ".geojson": [
+   "JSON"
+  ],
+  ".geom": [
+   "GLSL"
+  ],
+  ".gexf": [
+   "GEXF"
+  ],
+  ".gf": [
+   "Grammatical Framework"
+  ],
+  ".gi": [
+   "GAP"
+  ],
+  ".gif": [
+   "gif"
+  ],
+  ".gift": [
+   "GIFt"
+  ],
+  ".gitconfig": [
+   "Git Config"
+  ],
+  ".gitignore": [
+   "Ignore List"
+  ],
+  ".gjs": [
+   "Glimmer JS"
+  ],
+  ".gko": [
+   "Gerber Image"
+  ],
+  ".glade": [
+   "XML"
+  ],
+  ".gleam": [
+   "Gleam"
+  ],
+  ".glf": [
+   "Glyph"
+  ],
+  ".glsl": [
+   "GLSL"
+  ],
+  ".glslf": [
+   "GLSL"
+  ],
+  ".glslv": [
+   "GLSL"
+  ],
+  ".gltf": [
+   "JSON",
+   "gltf"
+  ],
+  ".glyphs": [
+   "OpenStep Property List"
+  ],
+  ".gmi": [
+   "Gemini"
+  ],
+  ".gml": [
+   "GML",
+   "Game Maker Language",
+   "Gerber Image",
+   "Graph Modeling Language",
+   "XML"
+  ],
+  ".gms": [
+   "GAMS"
+  ],
+  ".gmx": [
+   "XML"
+  ],
+  ".gn": [
+   "GN"
+  ],
+  ".gni": [
+   "GN"
+  ],
+  ".gno": [
+   "Gno"
+  ],
+  ".gnu": [
+   "Gnuplot"
+  ],
+  ".gnumakefile": [
+   "Makefile"
+  ],
+  ".gnuplot": [
+   "Gnuplot"
+  ],
+  ".go": [
+   "Go"
+  ],
+  ".god": [
+   "Ruby"
+  ],
+  ".gohtml": [
+   "Go Template"
+  ],
+  ".golo": [
+   "Golo"
+  ],
+  ".gotmpl": [
+   "Go Template"
+  ],
+  ".gp": [
+   "Gnuplot"
+  ],
+  ".gpb": [
+   "Gerber Image"
+  ],
+  ".gpml": [
+   "Graphical Pathway Markup Language"
+  ],
+  ".gps": [
+   "gpss"
+  ],
+  ".gpt": [
+   "Gerber Image"
+  ],
+  ".gpx": [
+   "XML"
+  ],
+  ".gql": [
+   "GraphQL"
+  ],
+  ".grace": [
+   "Grace"
+  ],
+  ".gradle": [
+   "Gradle",
+   "Groovy"
+  ],
+  ".graphql": [
+   "GraphQL"
+  ],
+  ".graphqls": [
+   "GraphQL"
+  ],
+  ".groovy": [
+   "Apache Groovy",
+   "Gradle",
+   "Groovy"
+  ],
+  ".grt": [
+   "Groovy"
+  ],
+  ".grxml": [
+   "XML"
+  ],
+  ".gs": [
+   "GLSL",
+   "Genie",
+   "Gosu",
+   "Groovy Server Pages",
+   "JavaScript"
+  ],
+  ".gsc": [
+   "GSC"
+  ],
+  ".gsh": [
+   "Apache Groovy",
+   "GSC"
+  ],
+  ".gshader": [
+   "GLSL"
+  ],
+  ".gsm": [
+   "Geometric Description Language"
+  ],
+  ".gsp": [
+   "Genie",
+   "Gosu",
+   "Groovy Server Pages"
+  ],
+  ".gsql": [
+   "gsql"
+  ],
+  ".gst": [
+   "Gosu",
+   "XML"
+  ],
+  ".gsx": [
+   "Genie",
+   "Gosu",
+   "Groovy Server Pages"
+  ],
+  ".gtkrc": [
+   "GtkRC"
+  ],
+  ".gtl": [
+   "Gerber Image"
+  ],
+  ".gto": [
+   "Gerber Image"
+  ],
+  ".gtp": [
+   "Gerber Image"
+  ],
+  ".gtpl": [
+   "Groovy"
+  ],
+  ".gts": [
+   "Gerber Image",
+   "Glimmer TS"
+  ],
+  ".guide": [
+   "guide"
+  ],
+  ".gv": [
+   "Graphviz (DOT)",
+   "dot"
+  ],
+  ".gvimrc": [
+   "Vim script"
+  ],
+  ".gvy": [
+   "Apache Groovy",
+   "Groovy"
+  ],
+  ".gw": [
+   "leda"
+  ],
+  ".gy": [
+   "Apache Groovy"
+  ],
+  ".gyp": [
+   "Python"
+  ],
+  ".gypi": [
+   "Python"
+  ],
+  ".gz": [
+   "gzip"
+  ],
+  ".gzip": [
+   "gzip"
+  ],
+  ".h": [
+   "C",
+   "C++",
+   "Objective-C"
+  ],
+  ".h++": [
+   "C++"
+  ],
+  ".h4": [
+   "hdf"
+  ],
+  ".h5": [
+   "hdf"
+  ],
+  ".ha": [
+   "HA",
+   "Hare"
+  ],
+  ".hack": [
+   "Hack"
+  ],
+  ".haml": [
+   "Haml"
+  ],
+  ".handlebars": [
+   "Handlebars"
+  ],
+  ".har": [
+   "JSON"
+  ],
+  ".hats": [
+   "ATS"
+  ],
+  ".hb": [
+   "Harbour"
+  ],
+  ".hbp": [
+   "Harbour"
+  ],
+  ".hbs": [
+   "Handlebars"
+  ],
+  ".hc": [
+   "HolyC"
+  ],
+  ".hcc": [
+   "handel-c"
+  ],
+  ".hch": [
+   "handel-c"
+  ],
+  ".hcl": [
+   "HCL",
+   "TF"
+  ],
+  ".hdf": [
+   "hdf"
+  ],
+  ".hdf4": [
+   "hdf"
+  ],
+  ".hdf5": [
+   "hdf"
+  ],
+  ".hdt": [
+   "hdt"
+  ],
+  ".he2": [
+   "hdf"
+  ],
+  ".he5": [
+   "hdf"
+  ],
+  ".heex": [
+   "HTML+EEX"
+  ],
+  ".heml": [
+   "HTML Email Markup Language format"
+  ],
+  ".hex": [
+   "hugo"
+  ],
+  ".hexpat": [
+   "ImHex Pattern Language"
+  ],
+  ".hfs": [
+   "hfs"
+  ],
+  ".hh": [
+   "C++",
+   "Hack",
+   "Objective-C++"
+  ],
+  ".hhi": [
+   "Hack"
+  ],
+  ".hic": [
+   "Clojure"
+  ],
+  ".hip": [
+   "HIP"
+  ],
+  ".hjson": [
+   "hjson"
+  ],
+  ".hlean": [
+   "Lean"
+  ],
+  ".hlsl": [
+   "HLSL"
+  ],
+  ".hlsli": [
+   "HLSL"
+  ],
+  ".hocon": [
+   "HOCON"
+  ],
+  ".hocr": [
+   "hOCR"
+  ],
+  ".hoon": [
+   "hoon"
+  ],
+  ".hpp": [
+   "C++"
+  ],
+  ".hqf": [
+   "SQF"
+  ],
+  ".hql": [
+   "HiveQL"
+  ],
+  ".hrl": [
+   "Erlang"
+  ],
+  ".hs": [
+   "HS",
+   "Haskell"
+  ],
+  ".hs-boot": [
+   "Haskell"
+  ],
+  ".hsc": [
+   "Haskell"
+  ],
+  ".hta": [
+   "HTML",
+   "VBScript",
+   "jscript"
+  ],
+  ".htaccess": [
+   "ApacheConf"
+  ],
+  ".htm": [
+   "Ecmarkup",
+   "HTML",
+   "VBScript"
+  ],
+  ".html": [
+   "Ecmarkup",
+   "HTML",
+   "VBScript",
+   "jscript"
+  ],
+  ".http": [
+   "HTTP"
+  ],
+  ".hujson": [
+   "JSON with Comments"
+  ],
+  ".hurl": [
+   "Hurl"
+  ],
+  ".hx": [
+   "Haxe"
+  ],
+  ".hxml": [
+   "HXML",
+   "Haxe"
+  ],
+  ".hxsl": [
+   "Haxe"
+  ],
+  ".hxx": [
+   "C++"
+  ],
+  ".hy": [
+   "Hy"
+  ],
+  ".hzp": [
+   "XML"
+  ],
+  ".i": [
+   "Assembly",
+   "Cool",
+   "Motorola 68K Assembly",
+   "OpenCL",
+   "Proguard",
+   "QMake",
+   "SWIG",
+   "yorick"
+  ],
+  ".i3": [
+   "Modula-3"
+  ],
+  ".i7x": [
+   "Inform 7"
+  ],
+  ".ical": [
+   "iCalendar"
+  ],
+  ".icalendar": [
+   "iCalendar"
+  ],
+  ".ice": [
+   "JSON",
+   "Slice"
+  ],
+  ".iced": [
+   "CoffeeScript"
+  ],
+  ".icl": [
+   "Clean"
+  ],
+  ".icls": [
+   "XML"
+  ],
+  ".icml": [
+   "icml"
+  ],
+  ".icn": [
+   "unicon"
+  ],
+  ".icon": [
+   "icon"
+  ],
+  ".ics": [
+   "iCalendar"
+  ],
+  ".id_dsa": [
+   "AGS Script",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".id_ecdsa": [
+   "AGS Script",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".id_ecdsa_sk": [
+   "AGS Script",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".id_ed25519": [
+   "AGS Script",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".id_rsa": [
+   "AGS Script",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".idc": [
+   "C"
+  ],
+  ".idl": [
+   "omg-idl"
+  ],
+  ".idml": [
+   "Adobe InDesign Markup Language"
+  ],
+  ".idr": [
+   "Idris"
+  ],
+  ".ifb": [
+   "iCalendar"
+  ],
+  ".ifbf": [
+   "iCalendar"
+  ],
+  ".iff": [
+   "ilbm"
+  ],
+  ".ifo": [
+   "ifo"
+  ],
+  ".ig": [
+   "Modula-3"
+  ],
+  ".iges": [
+   "iges"
+  ],
+  ".igs": [
+   "iges"
+  ],
+  ".ihlp": [
+   "Stata"
+  ],
+  ".iif": [
+   "iif"
+  ],
+  ".ijm": [
+   "ImageJ Macro"
+  ],
+  ".ijs": [
+   "J"
+  ],
+  ".ik": [
+   "Ioke"
+  ],
+  ".il": [
+   "IL Assembly"
+  ],
+  ".ilbm": [
+   "ilbm"
+  ],
+  ".ily": [
+   "LilyPond"
+  ],
+  ".image": [
+   "Smalltalk"
+  ],
+  ".imba": [
+   "Imba"
+  ],
+  ".ime": [
+   "Pe"
+  ],
+  ".imf": [
+   "imf"
+  ],
+  ".iml": [
+   "XML"
+  ],
+  ".inc": [
+   "Assembly",
+   "BitBake",
+   "C++",
+   "HTML",
+   "Hack",
+   "Motorola 68K Assembly",
+   "NASL",
+   "PHP",
+   "POV-Ray SDL",
+   "Pascal",
+   "Pawn",
+   "SQL",
+   "SourcePawn"
+  ],
+  ".inf": [
+   "HAProxy",
+   "INI",
+   "inform"
+  ],
+  ".ini": [
+   "HAProxy",
+   "INI",
+   "mIRC Script"
+  ],
+  ".ink": [
+   "Ink"
+  ],
+  ".inkml": [
+   "InkML"
+  ],
+  ".inl": [
+   "C++"
+  ],
+  ".ino": [
+   "C++",
+   "arduino"
+  ],
+  ".input": [
+   "FriCAS"
+  ],
+  ".ins": [
+   "TeX"
+  ],
+  ".intr": [
+   "Dylan"
+  ],
+  ".io": [
+   "Io"
+  ],
+  ".iol": [
+   "Jolie"
+  ],
+  ".ion": [
+   "Ion"
+  ],
+  ".ipf": [
+   "IGOR Pro",
+   "ipf"
+  ],
+  ".ipk": [
+   "deb"
+  ],
+  ".ipp": [
+   "C++"
+  ],
+  ".ipynb": [
+   "Jupyter Notebook"
+  ],
+  ".irclog": [
+   "IRC log"
+  ],
+  ".isl": [
+   "Inno Setup"
+  ],
+  ".ism": [
+   "Geometric Description Language"
+  ],
+  ".ispc": [
+   "ISPC"
+  ],
+  ".iss": [
+   "Inno Setup"
+  ],
+  ".itm": [
+   "stella"
+  ],
+  ".itmx": [
+   "stella"
+  ],
+  ".iuml": [
+   "PlantUML"
+  ],
+  ".ivy": [
+   "XML"
+  ],
+  ".ixx": [
+   "C++"
+  ],
+  ".j": [
+   "JASS",
+   "Jasmin",
+   "Objective-J"
+  ],
+  ".j2": [
+   "Jinja"
+  ],
+  ".jac": [
+   "Jac"
+  ],
+  ".jad": [
+   "Java"
+  ],
+  ".jade": [
+   "Pug",
+   "jade"
+  ],
+  ".jai": [
+   "Jai"
+  ],
+  ".jake": [
+   "JavaScript"
+  ],
+  ".janet": [
+   "Janet"
+  ],
+  ".jap": [
+   "Jolie"
+  ],
+  ".jar": [
+   "Java"
+  ],
+  ".jav": [
+   "Java"
+  ],
+  ".java": [
+   "Java"
+  ],
+  ".javascript": [
+   "JavaScript"
+  ],
+  ".jbst": [
+   "duel"
+  ],
+  ".jbuilder": [
+   "Ruby"
+  ],
+  ".jcl": [
+   "JCL"
+  ],
+  ".jdn": [
+   "Janet"
+  ],
+  ".jelly": [
+   "XML"
+  ],
+  ".jfi": [
+   "jpeg"
+  ],
+  ".jfif": [
+   "jpeg"
+  ],
+  ".jflex": [
+   "JFlex"
+  ],
+  ".jinja": [
+   "Jinja"
+  ],
+  ".jinja2": [
+   "Jinja"
+  ],
+  ".jison": [
+   "Jison"
+  ],
+  ".jisonlex": [
+   "Jison Lex"
+  ],
+  ".jisp": [
+   "jisp"
+  ],
+  ".jl": [
+   "Julia"
+  ],
+  ".jml": [
+   "Java Modeling Language file format"
+  ],
+  ".jmod": [
+   "Java"
+  ],
+  ".jp": [
+   "jmespath"
+  ],
+  ".jpe": [
+   "jpeg"
+  ],
+  ".jpeg": [
+   "jpeg"
+  ],
+  ".jpg": [
+   "jpeg"
+  ],
+  ".jpp": [
+   "JS++"
+  ],
+  ".jq": [
+   "JSONiq",
+   "jq"
+  ],
+  ".jqy": [
+   "JSONiq"
+  ],
+  ".js": [
+   "JS++",
+   "JSFuck",
+   "JavaScript",
+   "Source (programming language)",
+   "jscript"
+  ],
+  ".js++": [
+   "JS++"
+  ],
+  ".jsb": [
+   "JavaScript"
+  ],
+  ".jscad": [
+   "JavaScript"
+  ],
+  ".jse": [
+   "jscript"
+  ],
+  ".jsfl": [
+   "JavaScript"
+  ],
+  ".jsgf": [
+   "jsgf"
+  ],
+  ".jsh": [
+   "Java"
+  ],
+  ".jslib": [
+   "JavaScript"
+  ],
+  ".jslt": [
+   "jslt"
+  ],
+  ".jsm": [
+   "JavaScript"
+  ],
+  ".json": [
+   "JSON",
+   "OASv2-json",
+   "OASv3-json"
+  ],
+  ".json5": [
+   "JSON5"
+  ],
+  ".jsonc": [
+   "JSON with Comments"
+  ],
+  ".jsonl": [
+   "JSON",
+   "OASv2-json",
+   "OASv3-json"
+  ],
+  ".jsonld": [
+   "JSONLD"
+  ],
+  ".jsonnet": [
+   "Jsonnet"
+  ],
+  ".jsp": [
+   "Java Server Pages"
+  ],
+  ".jspp": [
+   "JS++"
+  ],
+  ".jspre": [
+   "JavaScript"
+  ],
+  ".jsproj": [
+   "XML"
+  ],
+  ".jss": [
+   "JavaScript"
+  ],
+  ".jst": [
+   "EJS"
+  ],
+  ".jsx": [
+   "JavaScript",
+   "jsx"
+  ],
+  ".jsxbin": [
+   "ExtendScript"
+  ],
+  ".jte": [
+   "Java Template Engine"
+  ],
+  ".just": [
+   "Just"
+  ],
+  ".juttle": [
+   "juttle"
+  ],
+  ".jy": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".k": [
+   "KCL",
+   "KFramework",
+   "k"
+  ],
+  ".kak": [
+   "KakouneScript"
+  ],
+  ".kal": [
+   "kal"
+  ],
+  ".kdl": [
+   "KDL"
+  ],
+  ".kexe": [
+   "Kotlin"
+  ],
+  ".kicad_mod": [
+   "KiCad Layout"
+  ],
+  ".kicad_pcb": [
+   "KiCad Layout"
+  ],
+  ".kicad_sch": [
+   "KiCad Schematic"
+  ],
+  ".kicad_sym": [
+   "KiCad Schematic"
+  ],
+  ".kicad_wks": [
+   "KiCad Layout"
+  ],
+  ".kid": [
+   "Genshi",
+   "kid"
+  ],
+  ".kif": [
+   "NL",
+   "NewLisp"
+  ],
+  ".kit": [
+   "Kit"
+  ],
+  ".kix": [
+   "kixtart"
+  ],
+  ".kk": [
+   "Koka"
+  ],
+  ".kki": [
+   "Koka"
+  ],
+  ".klib": [
+   "Kotlin"
+  ],
+  ".kml": [
+   "XML"
+  ],
+  ".kmz": [
+   "Keyhole Markup Language Zipped",
+   "kml"
+  ],
+  ".kn": [
+   "kuin"
+  ],
+  ".kojo": [
+   "Kojo (learning environment)",
+   "Scala"
+  ],
+  ".kql": [
+   "Kusto"
+  ],
+  ".krl": [
+   "KRL"
+  ],
+  ".ks": [
+   "KerboScript",
+   "Kickstart"
+  ],
+  ".ksh": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".kshrc": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".ksy": [
+   "Kaitai Struct"
+  ],
+  ".kt": [
+   "Kotlin"
+  ],
+  ".ktm": [
+   "Kotlin"
+  ],
+  ".kts": [
+   "Kotlin"
+  ],
+  ".kum": [
+   "kumir"
+  ],
+  ".kusto": [
+   "Kusto"
+  ],
+  ".kv": [
+   "kvlang"
+  ],
+  ".l": [
+   "Common Lisp",
+   "Lex",
+   "PicoLisp",
+   "Roff"
+  ],
+  ".lagda": [
+   "Agda",
+   "Literate Agda"
+  ],
+  ".langium": [
+   "Langium"
+  ],
+  ".lark": [
+   "Lark"
+  ],
+  ".las": [
+   "Lasso"
+  ],
+  ".lasso": [
+   "Lasso"
+  ],
+  ".lasso8": [
+   "Lasso"
+  ],
+  ".lasso9": [
+   "Lasso"
+  ],
+  ".lassoapp": [
+   "Lasso"
+  ],
+  ".latte": [
+   "Latte"
+  ],
+  ".launch": [
+   "XML"
+  ],
+  ".lbm": [
+   "ilbm"
+  ],
+  ".lbx": [
+   "TeX"
+  ],
+  ".ld": [
+   "Linker Script"
+  ],
+  ".lds": [
+   "Linker Script"
+  ],
+  ".lean": [
+   "Lean",
+   "Lean 4"
+  ],
+  ".leex": [
+   "Elixir",
+   "Euphoria",
+   "HTML+EEX"
+  ],
+  ".leo": [
+   "Leo"
+  ],
+  ".less": [
+   "Less"
+  ],
+  ".lex": [
+   "Lex"
+  ],
+  ".lfe": [
+   "LFE"
+  ],
+  ".lgr": [
+   "leda"
+  ],
+  ".lgt": [
+   "Logtalk"
+  ],
+  ".lhs": [
+   "Haskell",
+   "Literate Haskell"
+  ],
+  ".libsonnet": [
+   "Jsonnet"
+  ],
+  ".lid": [
+   "Dylan"
+  ],
+  ".lidr": [
+   "Idris"
+  ],
+  ".ligo": [
+   "LigoLANG"
+  ],
+  ".linq": [
+   "C#"
+  ],
+  ".liq": [
+   "Liquidsoap"
+  ],
+  ".liquid": [
+   "Liquid"
+  ],
+  ".lisp": [
+   "Common Lisp",
+   "NewLisp",
+   "maclisp"
+  ],
+  ".litcoffee": [
+   "CoffeeScript",
+   "Literate CoffeeScript"
+  ],
+  ".livemd": [
+   "Markdown"
+  ],
+  ".lkml": [
+   "LookML"
+  ],
+  ".ll": [
+   "LLVM"
+  ],
+  ".lmi": [
+   "Python"
+  ],
+  ".lmp": [
+   "Geometric Description Language"
+  ],
+  ".load": [
+   "fish"
+  ],
+  ".lobster": [
+   "Lobster"
+  ],
+  ".logtalk": [
+   "Logtalk"
+  ],
+  ".lol": [
+   "LOLCODE"
+  ],
+  ".lols": [
+   "LOLCODE"
+  ],
+  ".lookml": [
+   "LookML"
+  ],
+  ".lp": [
+   "Answer Set Programming",
+   "Lambdapi",
+   "Linear Programming"
+  ],
+  ".lpr": [
+   "Pascal"
+  ],
+  ".ls": [
+   "LiveScript",
+   "LoomScript"
+  ],
+  ".lsl": [
+   "LSL"
+  ],
+  ".lslp": [
+   "LSL"
+  ],
+  ".lsp": [
+   "Common Lisp",
+   "NL",
+   "NewLisp",
+   "nyquist"
+  ],
+  ".ltx": [
+   "TeX"
+  ],
+  ".lu": [
+   "atlas"
+  ],
+  ".lua": [
+   "Lua"
+  ],
+  ".luau": [
+   "Luau"
+  ],
+  ".luna": [
+   "Lua"
+  ],
+  ".lunaire": [
+   "Lua"
+  ],
+  ".lvclass": [
+   "LabVIEW"
+  ],
+  ".lvlib": [
+   "LabVIEW"
+  ],
+  ".lvproj": [
+   "LabVIEW"
+  ],
+  ".ly": [
+   "LilyPond"
+  ],
+  ".m": [
+   "A+ (programming language)",
+   "C",
+   "Limbo",
+   "M",
+   "MATLAB",
+   "MUF",
+   "Mercury",
+   "Objective-C",
+   "Wolfram Language",
+   "magma"
+  ],
+  ".m2": [
+   "Macaulay2",
+   "Modula-2"
+  ],
+  ".m3": [
+   "Modula-3"
+  ],
+  ".m3u": [
+   "M3U"
+  ],
+  ".m3u8": [
+   "M3U"
+  ],
+  ".m4": [
+   "M4",
+   "M4Sugar"
+  ],
+  ".m4a": [
+   "mp4"
+  ],
+  ".m4b": [
+   "mp4"
+  ],
+  ".m4p": [
+   "mp4"
+  ],
+  ".m4r": [
+   "mp4"
+  ],
+  ".m4v": [
+   "mp4"
+  ],
+  ".ma": [
+   "NB",
+   "Wolfram Language"
+  ],
+  ".mac": [
+   "dexterity",
+   "easytrieve",
+   "macsyma",
+   "maxima"
+  ],
+  ".magma": [
+   "magma"
+  ],
+  ".mak": [
+   "Makefile"
+  ],
+  ".make": [
+   "Makefile"
+  ],
+  ".makefile": [
+   "Makefile"
+  ],
+  ".mako": [
+   "Mako"
+  ],
+  ".mal": [
+   "malbolge"
+  ],
+  ".man": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".mao": [
+   "Mako"
+  ],
+  ".mapcss": [
+   "MapCSS"
+  ],
+  ".markdown": [
+   "GCC Machine Description",
+   "Markdown"
+  ],
+  ".marko": [
+   "Marko"
+  ],
+  ".mask": [
+   "Mask",
+   "Unity3D Asset"
+  ],
+  ".mat": [
+   "MATLAB",
+   "Unity3D Asset"
+  ],
+  ".mata": [
+   "Stata"
+  ],
+  ".matah": [
+   "Stata"
+  ],
+  ".mathematica": [
+   "Wolfram Language"
+  ],
+  ".matlab": [
+   "MATLAB"
+  ],
+  ".mawk": [
+   "Awk"
+  ],
+  ".max": [
+   "macsyma",
+   "maxima"
+  ],
+  ".maxhelp": [
+   "Max"
+  ],
+  ".maxpat": [
+   "Max"
+  ],
+  ".maxproj": [
+   "Max"
+  ],
+  ".mb": [
+   "malbolge"
+  ],
+  ".mbk": [
+   "STOS BASIC"
+  ],
+  ".mbox": [
+   "E-mail"
+  ],
+  ".mbs": [
+   "STOS BASIC"
+  ],
+  ".mbt": [
+   "MoonBit"
+  ],
+  ".mbx": [
+   "E-mail"
+  ],
+  ".mc": [
+   "M4",
+   "Monkey C",
+   "Win32 Message File"
+  ],
+  ".mcf": [
+   "mcfunction"
+  ],
+  ".mcfunction": [
+   "mcfunction"
+  ],
+  ".mch": [
+   "B (Formal Method)"
+  ],
+  ".mcmeta": [
+   "JSON"
+  ],
+  ".mcml": [
+   "Media Center Markup Language"
+  ],
+  ".mcr": [
+   "MAXScript"
+  ],
+  ".md": [
+   "GCC Machine Description",
+   "Markdown",
+   "Modula-2"
+  ],
+  ".md2": [
+   "Checksums"
+  ],
+  ".md4": [
+   "Checksums"
+  ],
+  ".md5": [
+   "Checksums"
+  ],
+  ".mdoc": [
+   "Roff",
+   "Roff Manpage"
+  ],
+  ".mdown": [
+   "Markdown"
+  ],
+  ".mdp": [
+   "Microsoft Developer Studio Project"
+  ],
+  ".mdpolicy": [
+   "XML"
+  ],
+  ".mdtext": [
+   "Markdown"
+  ],
+  ".mdtxt": [
+   "Markdown"
+  ],
+  ".mdwn": [
+   "Markdown"
+  ],
+  ".mdx": [
+   "MDX"
+  ],
+  ".me": [
+   "Roff"
+  ],
+  ".mediawiki": [
+   "Wikitext"
+  ],
+  ".mermaid": [
+   "Mermaid"
+  ],
+  ".mesh": [
+   "mesh"
+  ],
+  ".meta": [
+   "Unity3D Asset"
+  ],
+  ".meta4": [
+   "XML"
+  ],
+  ".metal": [
+   "Metal"
+  ],
+  ".metta": [
+   "MeTTa"
+  ],
+  ".mex": [
+   "MATLAB"
+  ],
+  ".mg": [
+   "Modula-3"
+  ],
+  ".mhtml": [
+   "M4",
+   "Monkey C",
+   "Win32 Message File"
+  ],
+  ".mi": [
+   "JetBrains MPS",
+   "M4",
+   "Modula-2",
+   "Monkey C",
+   "Win32 Message File",
+   "maple"
+  ],
+  ".minid": [
+   "MiniD"
+  ],
+  ".mint": [
+   "Mint"
+  ],
+  ".mips": [
+   "mips"
+  ],
+  ".mir": [
+   "YAML"
+  ],
+  ".mirah": [
+   "Mirah"
+  ],
+  ".mix": [
+   "MIX"
+  ],
+  ".miz": [
+   "mizar"
+  ],
+  ".mjml": [
+   "XML"
+  ],
+  ".mjs": [
+   "JavaScript"
+  ],
+  ".mk": [
+   "Makefile"
+  ],
+  ".mk3d": [
+   "matroska"
+  ],
+  ".mka": [
+   "matroska"
+  ],
+  ".mkd": [
+   "Markdown"
+  ],
+  ".mkdn": [
+   "Markdown"
+  ],
+  ".mkdown": [
+   "Markdown"
+  ],
+  ".mkfile": [
+   "Makefile"
+  ],
+  ".mkii": [
+   "TeX"
+  ],
+  ".mkiv": [
+   "TeX"
+  ],
+  ".mks": [
+   "matroska"
+  ],
+  ".mkv": [
+   "Dirac",
+   "matroska"
+  ],
+  ".mkvi": [
+   "TeX"
+  ],
+  ".ml": [
+   "OCaml",
+   "Standard ML"
+  ],
+  ".ml4": [
+   "OCaml"
+  ],
+  ".mlapp": [
+   "MATLAB"
+  ],
+  ".mlappinstall": [
+   "MATLAB"
+  ],
+  ".mli": [
+   "OCaml"
+  ],
+  ".mligo": [
+   "CameLIGO"
+  ],
+  ".mlir": [
+   "MLIR"
+  ],
+  ".mll": [
+   "OCaml"
+  ],
+  ".mlpkginstall": [
+   "MATLAB"
+  ],
+  ".mltbx": [
+   "MATLAB"
+  ],
+  ".mlx": [
+   "MATLAB"
+  ],
+  ".mly": [
+   "OCaml"
+  ],
+  ".mm": [
+   "JetBrains MPS",
+   "Objective-C",
+   "Objective-C++",
+   "XML",
+   "maple"
+  ],
+  ".mmcif": [
+   "mmcif"
+  ],
+  ".mmd": [
+   "Mermaid"
+  ],
+  ".mmk": [
+   "Module Management System"
+  ],
+  ".mml": [
+   "mathml"
+  ],
+  ".mms": [
+   "Module Management System"
+  ],
+  ".mo": [
+   "Modelica",
+   "Motoko"
+  ],
+  ".mod": [
+   "AMPL",
+   "Linux Kernel Module",
+   "Modula-2",
+   "NMODL",
+   "XML"
+  ],
+  ".mojo": [
+   "Mojo",
+   "XML"
+  ],
+  ".monkey": [
+   "Monkey"
+  ],
+  ".monkey2": [
+   "Monkey"
+  ],
+  ".moo": [
+   "Mercury",
+   "Moocode",
+   "moo"
+  ],
+  ".moon": [
+   "MoonScript"
+  ],
+  ".mount": [
+   "INI"
+  ],
+  ".mov": [
+   "Mov"
+  ],
+  ".move": [
+   "Move"
+  ],
+  ".mp3": [
+   "mp3"
+  ],
+  ".mp4": [
+   "mp4"
+  ],
+  ".mpd": [
+   "dash"
+  ],
+  ".mpf": [
+   "G-code"
+  ],
+  ".mpl": [
+   "JetBrains MPS",
+   "maple"
+  ],
+  ".mps": [
+   "JetBrains MPS",
+   "Mathematical Programming System"
+  ],
+  ".mpt": [
+   "G-code"
+  ],
+  ".mq4": [
+   "MQL4",
+   "MQL5",
+   "mql"
+  ],
+  ".mq5": [
+   "MQL4",
+   "MQL5",
+   "mql"
+  ],
+  ".mqh": [
+   "MQL4",
+   "MQL5",
+   "mql"
+  ],
+  ".mrc": [
+   "mIRC Script"
+  ],
+  ".mrcx": [
+   "MARCXML"
+  ],
+  ".ms": [
+   "MAXScript",
+   "MiniScript",
+   "Roff",
+   "Unix Assembly"
+  ],
+  ".ms2": [
+   "ms2"
+  ],
+  ".msc": [
+   "mscgen"
+  ],
+  ".msd": [
+   "JetBrains MPS"
+  ],
+  ".msg": [
+   "OMNeT++ MSG",
+   "ROS Interface"
+  ],
+  ".msl": [
+   "MASL",
+   "Magick Scripting Language",
+   "Mapping Specification Language (ASCII)",
+   "Mapping Specification Language (UTF-8)"
+  ],
+  ".msm": [
+   "Geometric Description Language"
+  ],
+  ".mspec": [
+   "Ruby"
+  ],
+  ".mss": [
+   "CartoCSS"
+  ],
+  ".mt": [
+   "Wolfram Language",
+   "monte"
+  ],
+  ".mtl": [
+   "Wavefront Material"
+  ],
+  ".mtml": [
+   "MTML"
+  ],
+  ".mts": [
+   "TypeScript"
+  ],
+  ".mu": [
+   "mupad"
+  ],
+  ".mud": [
+   "ZIL"
+  ],
+  ".muf": [
+   "MUF"
+  ],
+  ".mui": [
+   "Pe"
+  ],
+  ".mumps": [
+   "M"
+  ],
+  ".muse": [
+   "Muse"
+  ],
+  ".musicxml": [
+   "musicxml"
+  ],
+  ".mustache": [
+   "Mustache"
+  ],
+  ".mvpl": [
+   "Microsoft Visual Programming Language project"
+  ],
+  ".mxl": [
+   "musicxml"
+  ],
+  ".mxml": [
+   "XML",
+   "mxml"
+  ],
+  ".mxt": [
+   "Max"
+  ],
+  ".mysql": [
+   "SQL"
+  ],
+  ".myt": [
+   "Myghty"
+  ],
+  ".mzml": [
+   "mzML"
+  ],
+  ".mzn": [
+   "MiniZinc"
+  ],
+  ".n": [
+   "Nemerle",
+   "Roff",
+   "ezhil",
+   "neko"
+  ],
+  ".n3": [
+   "Web Ontology Language",
+   "notation3"
+  ],
+  ".nanorc": [
+   "nanorc"
+  ],
+  ".nas": [
+   "Assembly",
+   "Nasal"
+  ],
+  ".nasl": [
+   "NASL"
+  ],
+  ".nasm": [
+   "Assembly"
+  ],
+  ".natvis": [
+   "XML"
+  ],
+  ".nawk": [
+   "Awk"
+  ],
+  ".nb": [
+   "NB",
+   "Text",
+   "Wolfram Language"
+  ],
+  ".nbp": [
+   "NB",
+   "Wolfram Language"
+  ],
+  ".nbt": [
+   "NBT"
+  ],
+  ".nc": [
+   "G-code",
+   "nesC"
+  ],
+  ".ncl": [
+   "Gerber Image",
+   "NCL",
+   "Nickel",
+   "Text",
+   "XML"
+  ],
+  ".ndf": [
+   "nial"
+  ],
+  ".ndjson": [
+   "JSON",
+   "OASv2-json",
+   "OASv3-json"
+  ],
+  ".ndproj": [
+   "XML"
+  ],
+  ".ne": [
+   "Nearley"
+  ],
+  ".nearley": [
+   "Nearley"
+  ],
+  ".ned": [
+   "OMNeT++ NED"
+  ],
+  ".neko": [
+   "neko"
+  ],
+  ".neon": [
+   "NEON"
+  ],
+  ".network": [
+   "INI"
+  ],
+  ".nexml": [
+   "nexml"
+  ],
+  ".nf": [
+   "Nextflow"
+  ],
+  ".nginx": [
+   "Nginx"
+  ],
+  ".nginxconf": [
+   "Nginx"
+  ],
+  ".ni": [
+   "Inform 7"
+  ],
+  ".nim": [
+   "Nim",
+   "nimrod"
+  ],
+  ".nimble": [
+   "Nim"
+  ],
+  ".nimrod": [
+   "Nim",
+   "nimrod"
+  ],
+  ".nims": [
+   "Nim"
+  ],
+  ".ninja": [
+   "Ninja"
+  ],
+  ".nit": [
+   "Nit"
+  ],
+  ".nix": [
+   "Nix"
+  ],
+  ".nj": [
+   "Nunjucks"
+  ],
+  ".njk": [
+   "Nunjucks"
+  ],
+  ".njs": [
+   "JavaScript"
+  ],
+  ".njx": [
+   "Nunjucks"
+  ],
+  ".nl": [
+   "NL",
+   "NewLisp"
+  ],
+  ".nlg": [
+   "nial"
+  ],
+  ".nlogo": [
+   "NetLogo"
+  ],
+  ".nlogo3d": [
+   "NetLogo"
+  ],
+  ".nlogox": [
+   "NetLogo"
+  ],
+  ".nls": [
+   "NetLogo"
+  ],
+  ".no": [
+   "Text"
+  ],
+  ".nomad": [
+   "HCL"
+  ],
+  ".nova": [
+   "SuperNova"
+  ],
+  ".nproj": [
+   "XML"
+  ],
+  ".npy": [
+   "NumPy"
+  ],
+  ".nqp": [
+   "Raku"
+  ],
+  ".nr": [
+   "Noir",
+   "Roff"
+  ],
+  ".nrx": [
+   "netrexx"
+  ],
+  ".ns2": [
+   "newspeak"
+  ],
+  ".nse": [
+   "Lua"
+  ],
+  ".nsh": [
+   "NSIS"
+  ],
+  ".nsi": [
+   "NSIS"
+  ],
+  ".nss": [
+   "NWScript"
+  ],
+  ".nt": [
+   "nestedtext"
+  ],
+  ".nu": [
+   "Nu",
+   "Nushell"
+  ],
+  ".numbers": [
+   "Numbers"
+  ],
+  ".numpy": [
+   "NumPy"
+  ],
+  ".numpyw": [
+   "NumPy"
+  ],
+  ".numsc": [
+   "NumPy"
+  ],
+  ".nuspec": [
+   "XML"
+  ],
+  ".nut": [
+   "Squirrel"
+  ],
+  ".nw": [
+   "noweb"
+  ],
+  ".ny": [
+   "Common Lisp",
+   "nyquist"
+  ],
+  ".o": [
+   "coff",
+   "elf"
+  ],
+  ".oak": [
+   "oaklisp"
+  ],
+  ".ob2": [
+   "Oberon"
+  ],
+  ".obj": [
+   "Wavefront Object",
+   "coff"
+  ],
+  ".objdump": [
+   "ObjDump"
+  ],
+  ".obml": [
+   "Opera Binary Markup Language"
+  ],
+  ".obml15": [
+   "Opera Binary Markup Language"
+  ],
+  ".obml16": [
+   "Opera Binary Markup Language"
+  ],
+  ".odd": [
+   "XML"
+  ],
+  ".odin": [
+   "Object Data Instance Notation",
+   "Odin"
+  ],
+  ".odl": [
+   "Microsoft Object Description Language"
+  ],
+  ".ofc": [
+   "OFC"
+  ],
+  ".off": [
+   "off"
+  ],
+  ".ofx": [
+   "ofx"
+  ],
+  ".ogv": [
+   "Dirac"
+  ],
+  ".ogx": [
+   "kate"
+  ],
+  ".ol": [
+   "Jolie"
+  ],
+  ".omgrofl": [
+   "Omgrofl"
+  ],
+  ".ooc": [
+   "ooc"
+  ],
+  ".opa": [
+   "Opa"
+  ],
+  ".opal": [
+   "Opal"
+  ],
+  ".opencl": [
+   "OpenCL"
+  ],
+  ".opf": [
+   "Opf"
+  ],
+  ".opml": [
+   "opml"
+  ],
+  ".opy": [
+   "OverPy"
+  ],
+  ".orc": [
+   "Csound"
+  ],
+  ".org": [
+   "Org"
+  ],
+  ".os": [
+   "1C Enterprise"
+  ],
+  ".osm": [
+   "XML"
+  ],
+  ".outjob": [
+   "Altium Designer"
+  ],
+  ".overpassql": [
+   "OverpassQL"
+  ],
+  ".owl": [
+   "Web Ontology Language"
+  ],
+  ".ox": [
+   "Ox"
+  ],
+  ".oxh": [
+   "Ox"
+  ],
+  ".oxo": [
+   "Ox"
+  ],
+  ".oxygene": [
+   "Oxygene"
+  ],
+  ".oz": [
+   "Oz"
+  ],
+  ".p": [
+   "Apex",
+   "Gnuplot",
+   "MATLAB",
+   "ObjectScript",
+   "OpenEdge ABL",
+   "Pascal",
+   "Pawn",
+   "Prolog",
+   "p"
+  ],
+  ".p4": [
+   "P4"
+  ],
+  ".p6": [
+   "Raku"
+  ],
+  ".p6l": [
+   "Raku"
+  ],
+  ".p6m": [
+   "Raku"
+  ],
+  ".p8": [
+   "Lua"
+  ],
+  ".pa": [
+   "Cameleon (programming language)"
+  ],
+  ".pab": [
+   "Pab"
+  ],
+  ".pac": [
+   "JavaScript"
+  ],
+  ".pack": [
+   "Cool",
+   "OpenCL",
+   "Proguard",
+   "QMake"
+  ],
+  ".pacscript": [
+   "Shell"
+  ],
+  ".pact": [
+   "Pact"
+  ],
+  ".pan": [
+   "Pan"
+  ],
+  ".parquet": [
+   "parquet"
+  ],
+  ".parrot": [
+   "Parrot"
+  ],
+  ".pas": [
+   "Pascal",
+   "pascal-abc.net"
+  ],
+  ".pascal": [
+   "Pascal"
+  ],
+  ".pasm": [
+   "Parrot Assembly"
+  ],
+  ".pat": [
+   "Max"
+  ],
+  ".patch": [
+   "Diff",
+   "patch"
+  ],
+  ".pb": [
+   "PureBasic"
+  ],
+  ".pbf": [
+   "PureBasic"
+  ],
+  ".pbi": [
+   "PureBasic"
+  ],
+  ".pbp": [
+   "PureBasic"
+  ],
+  ".pbt": [
+   "PowerBuilder",
+   "Protocol Buffer Text Format"
+  ],
+  ".pbtxt": [
+   "Protocol Buffer Text Format"
+  ],
+  ".pc": [
+   "Pro*C",
+   "pkg-config",
+   "pkgconfig"
+  ],
+  ".pcbdoc": [
+   "Altium Designer"
+  ],
+  ".pck": [
+   "PLSQL"
+  ],
+  ".pcmk": [
+   "crmsh"
+  ],
+  ".pcss": [
+   "PostCSS"
+  ],
+  ".pd": [
+   "Pure Data"
+  ],
+  ".pd_lua": [
+   "Lua"
+  ],
+  ".pddl": [
+   "PDDL"
+  ],
+  ".pde": [
+   "Processing"
+  ],
+  ".pdf": [
+   "pdf"
+  ],
+  ".peg": [
+   "peg"
+  ],
+  ".peggy": [
+   "PEG.js"
+  ],
+  ".pegjs": [
+   "PEG.js"
+  ],
+  ".pem": [
+   "AGS Script",
+   "AsciiDoc",
+   "Public Key"
+  ],
+  ".pep": [
+   "Pep8"
+  ],
+  ".per": [
+   "Genero per"
+  ],
+  ".perl": [
+   "Perl"
+  ],
+  ".pfa": [
+   "PostScript"
+  ],
+  ".pgml": [
+   "Precision Graphics Markup Language"
+  ],
+  ".pgn": [
+   "Portable Game Notation"
+  ],
+  ".pgsql": [
+   "PLpgSQL"
+  ],
+  ".ph": [
+   "Cool",
+   "OpenCL",
+   "Perl",
+   "Proguard",
+   "QMake"
+  ],
+  ".phar": [
+   "PHP"
+  ],
+  ".phd": [
+   "PhD"
+  ],
+  ".php": [
+   "Hack",
+   "PHP"
+  ],
+  ".php3": [
+   "PHP"
+  ],
+  ".php4": [
+   "PHP"
+  ],
+  ".php5": [
+   "PHP"
+  ],
+  ".php7": [
+   "PHP"
+  ],
+  ".phps": [
+   "PHP"
+  ],
+  ".phpt": [
+   "PHP"
+  ],
+  ".pht": [
+   "PHP"
+  ],
+  ".phtml": [
+   "HTML+PHP",
+   "PHP"
+  ],
+  ".pi": [
+   "Pi",
+   "pict"
+  ],
+  ".pic": [
+   "Pic",
+   "ilbm"
+  ],
+  ".pickle": [
+   "Pickle"
+  ],
+  ".pidl": [
+   "omg-idl"
+  ],
+  ".pig": [
+   "PigLatin",
+   "pig"
+  ],
+  ".pike": [
+   "Pike"
+  ],
+  ".pipfile": [
+   "TOML"
+  ],
+  ".pir": [
+   "Parrot Internal Representation"
+  ],
+  ".pixi": [
+   "Pixilang"
+  ],
+  ".pixicode": [
+   "Pixilang"
+  ],
+  ".pkb": [
+   "PLSQL"
+  ],
+  ".pkgbuild": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".pkgproj": [
+   "XML"
+  ],
+  ".pkl": [
+   "Pickle",
+   "Pkl"
+  ],
+  ".pks": [
+   "PLSQL"
+  ],
+  ".pl": [
+   "ECLiPSe",
+   "Perl",
+   "Prolog",
+   "Raku"
+  ],
+  ".pl6": [
+   "Raku"
+  ],
+  ".plantuml": [
+   "PlantUML"
+  ],
+  ".plb": [
+   "PLSQL"
+  ],
+  ".plist": [
+   "OpenStep Property List",
+   "XML Property List"
+  ],
+  ".plot": [
+   "Gnuplot"
+  ],
+  ".pls": [
+   "PLSQL",
+   "Perl"
+  ],
+  ".plsql": [
+   "PLSQL"
+  ],
+  ".plt": [
+   "Gnuplot",
+   "Prolog",
+   "Racket"
+  ],
+  ".pluginspec": [
+   "Ruby",
+   "XML"
+  ],
+  ".plx": [
+   "Perl"
+  ],
+  ".ply": [
+   "ply"
+  ],
+  ".pm": [
+   "Perl",
+   "Promela",
+   "Raku",
+   "X PixMap"
+  ],
+  ".pm6": [
+   "Raku"
+  ],
+  ".pml": [
+   "Promela",
+   "X PixMap"
+  ],
+  ".pmml": [
+   "Predictive Model Markup Language"
+  ],
+  ".pmod": [
+   "Pike"
+  ],
+  ".png": [
+   "png"
+  ],
+  ".pnml": [
+   "Petri Net Markup Language"
+  ],
+  ".po": [
+   "Gettext Catalog",
+   "po"
+  ],
+  ".pod": [
+   "Fantom",
+   "Perl",
+   "Pod",
+   "Pod 6"
+  ],
+  ".pod6": [
+   "Pod 6"
+  ],
+  ".podsl": [
+   "Common Lisp"
+  ],
+  ".podspec": [
+   "Ruby"
+  ],
+  ".pogo": [
+   "PogoScript"
+  ],
+  ".polar": [
+   "Polar"
+  ],
+  ".pom": [
+   "Maven POM"
+  ],
+  ".pony": [
+   "Pony"
+  ],
+  ".por": [
+   "Portugol"
+  ],
+  ".portugol": [
+   "ALGOL",
+   "Portugol"
+  ],
+  ".postcss": [
+   "PostCSS"
+  ],
+  ".pot": [
+   "Gettext Catalog",
+   "po"
+  ],
+  ".pov": [
+   "BitBake",
+   "NASL",
+   "POV-Ray SDL",
+   "SourcePawn"
+  ],
+  ".pp": [
+   "Pascal",
+   "Puppet"
+  ],
+  ".ppl": [
+   "Poker Programming Language"
+  ],
+  ".pprx": [
+   "REXX"
+  ],
+  ".ppsm": [
+   "ooxml"
+  ],
+  ".pptm": [
+   "ooxml"
+  ],
+  ".pptx": [
+   "ooxml"
+  ],
+  ".pq": [
+   "Power Query"
+  ],
+  ".pr": [
+   "Promela",
+   "X PixMap"
+  ],
+  ".praat": [
+   "Papyrus",
+   "Praat"
+  ],
+  ".prawn": [
+   "Ruby"
+  ],
+  ".prc": [
+   "PLSQL",
+   "SQL"
+  ],
+  ".prefab": [
+   "Unity3D Asset"
+  ],
+  ".prefs": [
+   "INI"
+  ],
+  ".prg": [
+   "Harbour",
+   "xBase"
+  ],
+  ".pri": [
+   "QMake"
+  ],
+  ".prisma": [
+   "Prisma"
+  ],
+  ".prjpcb": [
+   "Altium Designer"
+  ],
+  ".prm": [
+   "Promela",
+   "X PixMap"
+  ],
+  ".pro": [
+   "Cool",
+   "ECLiPSe",
+   "IDL",
+   "INI",
+   "OpenCL",
+   "Proguard",
+   "Prolog",
+   "QMake"
+  ],
+  ".proc": [
+   "Papyrus",
+   "Praat"
+  ],
+  ".procfile": [
+   "Procfile"
+  ],
+  ".proj": [
+   "XML"
+  ],
+  ".prolog": [
+   "ECLiPSe",
+   "Prolog"
+  ],
+  ".prom": [
+   "Promela",
+   "X PixMap"
+  ],
+  ".promela": [
+   "Promela",
+   "X PixMap"
+  ],
+  ".promql": [
+   "promql"
+  ],
+  ".properties": [
+   "INI",
+   "Java Properties"
+  ],
+  ".props": [
+   "XML"
+  ],
+  ".proto": [
+   "Protocol Buffer"
+  ],
+  ".prql": [
+   "prql"
+  ],
+  ".prw": [
+   "xBase"
+  ],
+  ".prx": [
+   "elf"
+  ],
+  ".ps": [
+   "PostScript"
+  ],
+  ".ps1": [
+   "PowerShell"
+  ],
+  ".ps1xml": [
+   "PowerShell",
+   "XML"
+  ],
+  ".psc": [
+   "Papyrus",
+   "Praat"
+  ],
+  ".psc1": [
+   "PowerShell",
+   "XML"
+  ],
+  ".psd1": [
+   "PowerShell"
+  ],
+  ".psgi": [
+   "Perl"
+  ],
+  ".psi": [
+   "parasail"
+  ],
+  ".psl": [
+   "parasail"
+  ],
+  ".psm1": [
+   "PowerShell"
+  ],
+  ".psrc": [
+   "PowerShell"
+  ],
+  ".pssc": [
+   "PowerShell"
+  ],
+  ".pt": [
+   "XML"
+  ],
+  ".ptl": [
+   "PTL"
+  ],
+  ".ptls": [
+   "pointless"
+  ],
+  ".ptx": [
+   "ptx"
+  ],
+  ".pub": [
+   "Public Key"
+  ],
+  ".pubxml": [
+   "XML"
+  ],
+  ".pug": [
+   "Pug",
+   "jade"
+  ],
+  ".puml": [
+   "PlantUML"
+  ],
+  ".purs": [
+   "PureScript"
+  ],
+  ".pwn": [
+   "Pawn"
+  ],
+  ".pxd": [
+   "Cython"
+  ],
+  ".pxi": [
+   "Cython"
+  ],
+  ".py": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".py3": [
+   "Python"
+  ],
+  ".py3tb": [
+   "Python traceback"
+  ],
+  ".pyde": [
+   "Python"
+  ],
+  ".pyi": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".pyp": [
+   "Python"
+  ],
+  ".pyt": [
+   "Python"
+  ],
+  ".pytb": [
+   "Python traceback"
+  ],
+  ".pyw": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".pyx": [
+   "Cython"
+  ],
+  ".q": [
+   "HiveQL",
+   "q",
+   "qore"
+  ],
+  ".qasm": [
+   "OpenQASM"
+  ],
+  ".qbs": [
+   "QML"
+  ],
+  ".qc": [
+   "QuakeC"
+  ],
+  ".qfx": [
+   "qfx"
+  ],
+  ".qhelp": [
+   "XML"
+  ],
+  ".qif": [
+   "qif"
+  ],
+  ".ql": [
+   "CodeQL"
+  ],
+  ".qll": [
+   "CodeQL"
+  ],
+  ".qm": [
+   "qore"
+  ],
+  ".qmd": [
+   "RMarkdown"
+  ],
+  ".qml": [
+   "QML"
+  ],
+  ".qnt": [
+   "Quint"
+  ],
+  ".qs": [
+   "Q#",
+   "Qt Script"
+  ],
+  ".qs1": [
+   "URQ"
+  ],
+  ".qs2": [
+   "URQ"
+  ],
+  ".qt": [
+   "Mov"
+  ],
+  ".qtest": [
+   "qore"
+  ],
+  ".r": [
+   "R",
+   "Rebol",
+   "Rez",
+   "s"
+  ],
+  ".r2": [
+   "Rebol"
+  ],
+  ".r3": [
+   "Rebol"
+  ],
+  ".r3d": [
+   "Redcode"
+  ],
+  ".ra": [
+   "ra"
+  ],
+  ".rabl": [
+   "Ruby"
+  ],
+  ".railml": [
+   "Railway Markup Language"
+  ],
+  ".railmlx": [
+   "Railway Markup Language"
+  ],
+  ".rake": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".rakefile": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".raku": [
+   "Raku"
+  ],
+  ".rakudoc": [
+   "Raku"
+  ],
+  ".rakumod": [
+   "Raku"
+  ],
+  ".rakutest": [
+   "Raku"
+  ],
+  ".ram": [
+   "ra"
+  ],
+  ".raml": [
+   "RAML"
+  ],
+  ".rap": [
+   "raptor"
+  ],
+  ".rascript": [
+   "RAScript"
+  ],
+  ".raw": [
+   "Raw token data"
+  ],
+  ".razor": [
+   "HTML+Razor"
+  ],
+  ".rb": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".rbbas": [
+   "REALbasic"
+  ],
+  ".rbfrm": [
+   "REALbasic"
+  ],
+  ".rbi": [
+   "Ruby"
+  ],
+  ".rbmnu": [
+   "REALbasic"
+  ],
+  ".rbres": [
+   "REALbasic"
+  ],
+  ".rbs": [
+   "RBS"
+  ],
+  ".rbtbar": [
+   "REALbasic"
+  ],
+  ".rbuild": [
+   "Ruby"
+  ],
+  ".rbuistate": [
+   "REALbasic"
+  ],
+  ".rbw": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".rbx": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".rbxmx": [
+   "XML"
+  ],
+  ".rbxs": [
+   "Lua"
+  ],
+  ".rchit": [
+   "GLSL"
+  ],
+  ".rd": [
+   "R"
+  ],
+  ".rda": [
+   "R"
+  ],
+  ".rdata": [
+   "R"
+  ],
+  ".rdf": [
+   "Web Ontology Language",
+   "XML",
+   "foaf"
+  ],
+  ".rdoc": [
+   "RDoc"
+  ],
+  ".rds": [
+   "R"
+  ],
+  ".re": [
+   "C++",
+   "Reason"
+  ],
+  ".react": [
+   "jsx"
+  ],
+  ".reb": [
+   "Rebol"
+  ],
+  ".rebol": [
+   "Rebol"
+  ],
+  ".red": [
+   "Red",
+   "Redscript"
+  ],
+  ".reds": [
+   "Red",
+   "Redscript"
+  ],
+  ".reek": [
+   "YAML"
+  ],
+  ".reg": [
+   "Windows Registry Entries"
+  ],
+  ".regex": [
+   "Regular Expression"
+  ],
+  ".regexp": [
+   "Regular Expression"
+  ],
+  ".rego": [
+   "Open Policy Agent"
+  ],
+  ".rei": [
+   "Reason"
+  ],
+  ".religo": [
+   "ReasonLIGO"
+  ],
+  ".renviron": [
+   "R",
+   "s"
+  ],
+  ".res": [
+   "ReScript",
+   "XML"
+  ],
+  ".resi": [
+   "ReScript"
+  ],
+  ".resource": [
+   "RobotFramework"
+  ],
+  ".rest": [
+   "reStructuredText",
+   "rest"
+  ],
+  ".resx": [
+   "XML"
+  ],
+  ".rex": [
+   "REXX"
+  ],
+  ".rexx": [
+   "REXX"
+  ],
+  ".rg": [
+   "Rouge"
+  ],
+  ".rgb": [
+   "Iris"
+  ],
+  ".rgba": [
+   "Iris"
+  ],
+  ".rhai": [
+   "Rhai"
+  ],
+  ".rhistory": [
+   "R",
+   "s"
+  ],
+  ".rhtm": [
+   "HTML+ERB"
+  ],
+  ".rhtml": [
+   "HTML+ERB"
+  ],
+  ".riff": [
+   "riff"
+  ],
+  ".ring": [
+   "Ring"
+  ],
+  ".riot": [
+   "Riot"
+  ],
+  ".rita": [
+   "rita"
+  ],
+  ".rkt": [
+   "Racket"
+  ],
+  ".rktd": [
+   "Racket"
+  ],
+  ".rktl": [
+   "Racket"
+  ],
+  ".rl": [
+   "Ragel"
+  ],
+  ".rlib": [
+   "Rust"
+  ],
+  ".rmd": [
+   "RMarkdown"
+  ],
+  ".rmiss": [
+   "GLSL"
+  ],
+  ".rml": [
+   "Redline Markup Language"
+  ],
+  ".rnh": [
+   "RUNOFF"
+  ],
+  ".rno": [
+   "RUNOFF",
+   "Roff"
+  ],
+  ".rnw": [
+   "Sweave"
+  ],
+  ".robot": [
+   "RobotFramework"
+  ],
+  ".roc": [
+   "Roc"
+  ],
+  ".rockspec": [
+   "Lua"
+  ],
+  ".roff": [
+   "Roff"
+  ],
+  ".rom": [
+   "Uxntal"
+  ],
+  ".ron": [
+   "RON"
+  ],
+  ".ronn": [
+   "Markdown"
+  ],
+  ".rpgle": [
+   "RPGLE"
+  ],
+  ".rprofile": [
+   "R",
+   "s"
+  ],
+  ".rpy": [
+   "Python",
+   "Ren'Py"
+  ],
+  ".rq": [
+   "SPARQL"
+  ],
+  ".rqg": [
+   "SPARQL-Generate"
+  ],
+  ".rql": [
+   "rql"
+  ],
+  ".rs": [
+   "RenderScript",
+   "Rust",
+   "XML"
+  ],
+  ".rsc": [
+   "Rascal",
+   "RouterOS Script"
+  ],
+  ".rsh": [
+   "RenderScript"
+  ],
+  ".rsl": [
+   "rsl"
+  ],
+  ".rsm": [
+   "Geometric Description Language"
+  ],
+  ".rss": [
+   "XML"
+  ],
+  ".rst": [
+   "reStructuredText",
+   "rest"
+  ],
+  ".rsx": [
+   "R"
+  ],
+  ".rtf": [
+   "Rich Text Format"
+  ],
+  ".ru": [
+   "Ruby"
+  ],
+  ".ruby": [
+   "Ruby"
+  ],
+  ".run": [
+   "AMPL"
+  ],
+  ".rviz": [
+   "YAML"
+  ],
+  ".rvt": [
+   "Tcl"
+  ],
+  ".rx": [
+   "REXX"
+  ],
+  ".rxs": [
+   "Object REXX"
+  ],
+  ".s": [
+   "Assembly",
+   "Motorola 68K Assembly",
+   "R",
+   "Unix Assembly",
+   "promal",
+   "s"
+  ],
+  ".s7i": [
+   "seed7"
+  ],
+  ".sage": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".sagews": [
+   "Sage"
+  ],
+  ".sail": [
+   "Sail"
+  ],
+  ".sal": [
+   "nyquist"
+  ],
+  ".sarif": [
+   "JSON"
+  ],
+  ".sarl": [
+   "sarl"
+  ],
+  ".sas": [
+   "SAS"
+  ],
+  ".sass": [
+   "Sass"
+  ],
+  ".sat": [
+   "sat"
+  ],
+  ".sats": [
+   "ATS"
+  ],
+  ".saty": [
+   "satysfi"
+  ],
+  ".satyh": [
+   "satysfi"
+  ],
+  ".savi": [
+   "savi"
+  ],
+  ".sb": [
+   "scratch"
+  ],
+  ".sb2": [
+   "scratch"
+  ],
+  ".sb3": [
+   "scratch"
+  ],
+  ".sbatch": [
+   "Shell"
+  ],
+  ".sbml": [
+   "sbml"
+  ],
+  ".sbt": [
+   "Scala"
+  ],
+  ".sc": [
+   "Python",
+   "Sage",
+   "Scala",
+   "Starlark",
+   "SuperCollider"
+  ],
+  ".scad": [
+   "OpenSCAD"
+  ],
+  ".scala": [
+   "Kojo (learning environment)",
+   "Scala"
+  ],
+  ".scaml": [
+   "Scaml"
+  ],
+  ".scd": [
+   "Markdown",
+   "SuperCollider"
+  ],
+  ".sce": [
+   "Scilab"
+  ],
+  ".scenic": [
+   "Scenic"
+  ],
+  ".sch": [
+   "Eagle",
+   "KiCad Schematic",
+   "Scheme",
+   "XML"
+  ],
+  ".schdoc": [
+   "Altium Designer"
+  ],
+  ".sci": [
+   "Scilab"
+  ],
+  ".scm": [
+   "Racket",
+   "Scheme",
+   "Tree-sitter Query",
+   "chicken",
+   "guile",
+   "scm",
+   "sxml"
+  ],
+  ".sco": [
+   "Csound Score"
+  ],
+  ".sconscript": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".sconstruct": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".scpt": [
+   "AppleScript"
+  ],
+  ".scptd": [
+   "AppleScript"
+  ],
+  ".scr": [
+   "Pe"
+  ],
+  ".scrbl": [
+   "Racket",
+   "scribble"
+  ],
+  ".script": [
+   "sensetalk"
+  ],
+  ".scss": [
+   "SCSS",
+   "Sass"
+  ],
+  ".scxml": [
+   "XML"
+  ],
+  ".sd": [
+   "Vespa Schema Definition"
+  ],
+  ".sd7": [
+   "seed7"
+  ],
+  ".sdc": [
+   "Tcl"
+  ],
+  ".sdl": [
+   "Alias Scene Description Language"
+  ],
+  ".sea": [
+   "Sea"
+  ],
+  ".sed": [
+   "sed"
+  ],
+  ".self": [
+   "Self"
+  ],
+  ".seq": [
+   "seq"
+  ],
+  ".service": [
+   "INI"
+  ],
+  ".sexp": [
+   "Common Lisp"
+  ],
+  ".sfd": [
+   "Spline Font Database"
+  ],
+  ".sfproj": [
+   "XML"
+  ],
+  ".sfv": [
+   "Simple File Verification"
+  ],
+  ".sgf": [
+   "smartgameformat"
+  ],
+  ".sgi": [
+   "Iris"
+  ],
+  ".sgm": [
+   "sgml"
+  ],
+  ".sgml": [
+   "sgml"
+  ],
+  ".sh": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".sh-session": [
+   "ShellSession"
+  ],
+  ".sha1": [
+   "Checksums"
+  ],
+  ".sha2": [
+   "Checksums"
+  ],
+  ".sha224": [
+   "Checksums"
+  ],
+  ".sha256": [
+   "Checksums"
+  ],
+  ".sha256sum": [
+   "Checksums"
+  ],
+  ".sha3": [
+   "Checksums"
+  ],
+  ".sha384": [
+   "Checksums"
+  ],
+  ".sha512": [
+   "Checksums"
+  ],
+  ".shader": [
+   "GLSL",
+   "ShaderLab"
+  ],
+  ".shen": [
+   "Shen"
+  ],
+  ".shex": [
+   "shex"
+  ],
+  ".shp": [
+   "shapefile"
+  ],
+  ".shproj": [
+   "XML"
+  ],
+  ".shx": [
+   "shapefile"
+  ],
+  ".sieve": [
+   "Sieve"
+  ],
+  ".sig": [
+   "Standard ML"
+  ],
+  ".sil": [
+   "silk"
+  ],
+  ".singularity": [
+   "Singularity"
+  ],
+  ".sip": [
+   "Quartus Simulation IP",
+   "SIP"
+  ],
+  ".siv": [
+   "Sieve"
+  ],
+  ".sj": [
+   "Objective-J"
+  ],
+  ".sjs": [
+   "JavaScript"
+  ],
+  ".sl": [
+   "Slash"
+  ],
+  ".sla": [
+   "Slash"
+  ],
+  ".slang": [
+   "Slang"
+  ],
+  ".sld": [
+   "Scheme"
+  ],
+  ".slim": [
+   "Slim"
+  ],
+  ".slint": [
+   "Slint"
+  ],
+  ".sln": [
+   "Microsoft Visual Studio Solution"
+  ],
+  ".slnlaunch": [
+   "JSON"
+  ],
+  ".slnx": [
+   "XML"
+  ],
+  ".sls": [
+   "Salt",
+   "Scheme"
+  ],
+  ".slurm": [
+   "Shell"
+  ],
+  ".sma": [
+   "Pawn",
+   "fjolnir"
+  ],
+  ".smali": [
+   "Smali"
+  ],
+  ".smi": [
+   "Synchronized Multimedia Integration Language"
+  ],
+  ".smil": [
+   "Synchronized Multimedia Integration Language"
+  ],
+  ".smithy": [
+   "Smithy"
+  ],
+  ".smk": [
+   "Snakemake"
+  ],
+  ".sml": [
+   "Standard ML"
+  ],
+  ".smt": [
+   "SMT"
+  ],
+  ".smt2": [
+   "SMT"
+  ],
+  ".snakefile": [
+   "Snakemake"
+  ],
+  ".snap": [
+   "Jest Snapshot"
+  ],
+  ".snbt": [
+   "snbt"
+  ],
+  ".snip": [
+   "Vim Snippet"
+  ],
+  ".snippet": [
+   "Vim Snippet"
+  ],
+  ".snippets": [
+   "Vim Snippet"
+  ],
+  ".snobol": [
+   "snobol"
+  ],
+  ".so": [
+   "elf"
+  ],
+  ".socket": [
+   "INI"
+  ],
+  ".sol": [
+   "Gerber Image",
+   "Solidity"
+  ],
+  ".sources": [
+   "Smalltalk"
+  ],
+  ".soy": [
+   "Closure Templates"
+  ],
+  ".sp": [
+   "SourcePawn"
+  ],
+  ".spad": [
+   "FriCAS"
+  ],
+  ".sparql": [
+   "SPARQL"
+  ],
+  ".spc": [
+   "PLSQL"
+  ],
+  ".spec": [
+   "Python",
+   "RPM Spec",
+   "Ruby",
+   "spec"
+  ],
+  ".spice": [
+   "spice"
+  ],
+  ".spin": [
+   "Propeller Spin"
+  ],
+  ".spmd": [
+   "Fountain script"
+  ],
+  ".sprite": [
+   "scratch"
+  ],
+  ".sprite2": [
+   "scratch"
+  ],
+  ".sprite3": [
+   "scratch"
+  ],
+  ".sps": [
+   "Scheme"
+  ],
+  ".spt": [
+   "Go Template",
+   "cheetah"
+  ],
+  ".sqf": [
+   "SQF"
+  ],
+  ".sql": [
+   "PLSQL",
+   "PLpgSQL",
+   "SQL",
+   "SQLPL",
+   "TSQL"
+  ],
+  ".sqlrpgle": [
+   "RPGLE"
+  ],
+  ".sra": [
+   "PowerBuilder"
+  ],
+  ".src": [
+   "Assembly"
+  ],
+  ".srdf": [
+   "XML"
+  ],
+  ".srt": [
+   "SRecode Template",
+   "SubRip Text"
+  ],
+  ".sru": [
+   "PowerBuilder"
+  ],
+  ".srv": [
+   "ROS Interface"
+  ],
+  ".srw": [
+   "PowerBuilder"
+  ],
+  ".ss": [
+   "Racket",
+   "Scheme",
+   "Tree-sitter Query",
+   "scm"
+  ],
+  ".ssjs": [
+   "JavaScript"
+  ],
+  ".ssml": [
+   "Speech Synthesis Markup Language"
+  ],
+  ".sss": [
+   "SugarSS"
+  ],
+  ".st": [
+   "Smalltalk",
+   "StringTemplate",
+   "sensetalk"
+  ],
+  ".stan": [
+   "Stan"
+  ],
+  ".stapl": [
+   "Standard Test and Programming Language"
+  ],
+  ".star": [
+   "STAR",
+   "Starlark"
+  ],
+  ".sthlp": [
+   "Stata"
+  ],
+  ".stl": [
+   "STL"
+  ],
+  ".stm": [
+   "stella"
+  ],
+  ".stmx": [
+   "stella"
+  ],
+  ".ston": [
+   "STON"
+  ],
+  ".story": [
+   "Gherkin"
+  ],
+  ".storyboard": [
+   "XML"
+  ],
+  ".sttheme": [
+   "XML Property List"
+  ],
+  ".sty": [
+   "TeX"
+  ],
+  ".styl": [
+   "Stylus"
+  ],
+  ".sublime-menu": [
+   "JSON with Comments"
+  ],
+  ".surql": [
+   "SurrealQL"
+  ],
+  ".sv": [
+   "SystemVerilog"
+  ],
+  ".svelte": [
+   "Svelte"
+  ],
+  ".svg": [
+   "SVG"
+  ],
+  ".svgz": [
+   "SVG"
+  ],
+  ".svh": [
+   "SystemVerilog"
+  ],
+  ".svr": [
+   "SystemVerilog"
+  ],
+  ".svx": [
+   "Survex data",
+   "mdsvex"
+  ],
+  ".sw": [
+   "Sway",
+   "XML"
+  ],
+  ".swf": [
+   "Shockwave flash"
+  ],
+  ".swg": [
+   "SWIG"
+  ],
+  ".swift": [
+   "Swift"
+  ],
+  ".swig": [
+   "SWIG"
+  ],
+  ".sxml": [
+   "sxml"
+  ],
+  ".syntax": [
+   "YAML"
+  ],
+  ".sys": [
+   "Pe"
+  ],
+  ".t": [
+   "Perl",
+   "Raku",
+   "Terra",
+   "Turing",
+   "tmg",
+   "tom"
+  ],
+  ".tab": [
+   "SQL",
+   "TSV"
+  ],
+  ".tac": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".tact": [
+   "JSON",
+   "Tact"
+  ],
+  ".tag": [
+   "Java Server Pages",
+   "Tag"
+  ],
+  ".tal": [
+   "Uxntal",
+   "tal"
+  ],
+  ".talon": [
+   "Talon"
+  ],
+  ".tap": [
+   "tap"
+  ],
+  ".tape": [
+   "Tape"
+  ],
+  ".target": [
+   "INI"
+  ],
+  ".targets": [
+   "XML"
+  ],
+  ".tasm": [
+   "Motorola 68K Assembly",
+   "tasm"
+  ],
+  ".tbc": [
+   "Tcl"
+  ],
+  ".tcc": [
+   "C++"
+  ],
+  ".tcl": [
+   "Tcl"
+  ],
+  ".tcsh": [
+   "Tcsh"
+  ],
+  ".td": [
+   "LLVM TableGen"
+  ],
+  ".te": [
+   "SELinux Policy"
+  ],
+  ".tea": [
+   "Tea"
+  ],
+  ".teal": [
+   "Teal"
+  ],
+  ".tei": [
+   "TEI P5 - Single Text File",
+   "TEI P5 XML - Corpus File"
+  ],
+  ".templ": [
+   "templ"
+  ],
+  ".tesc": [
+   "GLSL"
+  ],
+  ".tese": [
+   "GLSL"
+  ],
+  ".tex": [
+   "TeX"
+  ],
+  ".texi": [
+   "Texinfo"
+  ],
+  ".texinfo": [
+   "Texinfo"
+  ],
+  ".text": [
+   "txt"
+  ],
+  ".textgrid": [
+   "TextGrid"
+  ],
+  ".textile": [
+   "Textile"
+  ],
+  ".textproto": [
+   "Protocol Buffer Text Format"
+  ],
+  ".tf": [
+   "HCL",
+   "TF"
+  ],
+  ".tfstate": [
+   "JSON"
+  ],
+  ".tftpl": [
+   "Terraform Template"
+  ],
+  ".tfvars": [
+   "HCL"
+  ],
+  ".tgz": [
+   "gzip"
+  ],
+  ".thor": [
+   "Ruby"
+  ],
+  ".thrift": [
+   "Thrift"
+  ],
+  ".thy": [
+   "Isabelle"
+  ],
+  ".ti": [
+   "Ti!"
+  ],
+  ".timer": [
+   "INI"
+  ],
+  ".tl": [
+   "Teal",
+   "Type Language"
+  ],
+  ".tla": [
+   "TLA"
+  ],
+  ".tlv": [
+   "TL-Verilog"
+  ],
+  ".tm": [
+   "Tcl"
+  ],
+  ".tmac": [
+   "Roff"
+  ],
+  ".tmcommand": [
+   "XML Property List"
+  ],
+  ".tmdl": [
+   "TMDL"
+  ],
+  ".tml": [
+   "XML"
+  ],
+  ".tmlanguage": [
+   "XML Property List"
+  ],
+  ".tmpl": [
+   "Go Template",
+   "cheetah"
+  ],
+  ".tmsnippet": [
+   "XML Property List"
+  ],
+  ".tmtheme": [
+   "XML Property List"
+  ],
+  ".tmux": [
+   "Shell"
+  ],
+  ".toc": [
+   "TeX",
+   "World of Warcraft Addon Data"
+  ],
+  ".todotxt": [
+   "todotxt"
+  ],
+  ".tofu": [
+   "HCL"
+  ],
+  ".toit": [
+   "Toit"
+  ],
+  ".tolk": [
+   "Tolk"
+  ],
+  ".toml": [
+   "TOML"
+  ],
+  ".tool": [
+   "Shell"
+  ],
+  ".toon": [
+   "Token-Oriented Object Notation"
+  ],
+  ".topojson": [
+   "JSON"
+  ],
+  ".tpb": [
+   "PLSQL"
+  ],
+  ".tpl": [
+   "Go Template",
+   "Pan",
+   "Smarty"
+  ],
+  ".tpp": [
+   "C++"
+  ],
+  ".tps": [
+   "PLSQL"
+  ],
+  ".tpsi": [
+   "atlas"
+  ],
+  ".tres": [
+   "Godot Resource"
+  ],
+  ".trg": [
+   "PLSQL"
+  ],
+  ".trig": [
+   "TriG"
+  ],
+  ".trigger": [
+   "Apex",
+   "Shell"
+  ],
+  ".trs": [
+   "terse"
+  ],
+  ".ts": [
+   "ArkTS",
+   "Dirac",
+   "Tritium (programming language)",
+   "TypeScript",
+   "XML",
+   "assemblyscript"
+  ],
+  ".tscn": [
+   "Godot Resource"
+  ],
+  ".tsp": [
+   "Pe",
+   "TSPLIB data",
+   "TypeSpec"
+  ],
+  ".tst": [
+   "GAP",
+   "Scilab"
+  ],
+  ".tsv": [
+   "TSV"
+  ],
+  ".tsx": [
+   "TSX",
+   "TypeScript",
+   "XML"
+  ],
+  ".tt": [
+   "toontalk"
+  ],
+  ".ttbl": [
+   "TTPlayer Playlist"
+  ],
+  ".ttl": [
+   "Turtle",
+   "Web Ontology Language"
+  ],
+  ".ttml": [
+   "TTML",
+   "Timed Text Markup Language (UTF-8)",
+   "Timed Text Markup Language Version 2"
+  ],
+  ".ttpl": [
+   "TTPlayer Playlist"
+  ],
+  ".tu": [
+   "Turing"
+  ],
+  ".twig": [
+   "Twig"
+  ],
+  ".txi": [
+   "Texinfo"
+  ],
+  ".txl": [
+   "TXL"
+  ],
+  ".txt": [
+   "ASCII art",
+   "Adblock Filter List",
+   "AsciiDoc",
+   "BibTeX",
+   "Text",
+   "Vim Help File",
+   "txt"
+  ],
+  ".txtpb": [
+   "Protocol Buffer Text Format"
+  ],
+  ".txx": [
+   "C++"
+  ],
+  ".typ": [
+   "Typst",
+   "XML"
+  ],
+  ".typoscript": [
+   "typoscript"
+  ],
+  ".u": [
+   "ucode",
+   "urbiscript"
+  ],
+  ".u1": [
+   "ucode"
+  ],
+  ".u2": [
+   "ucode"
+  ],
+  ".ua": [
+   "uiua"
+  ],
+  ".ubj": [
+   "ubjson"
+  ],
+  ".uc": [
+   "UnrealScript",
+   "ucode"
+  ],
+  ".udeb": [
+   "deb"
+  ],
+  ".udf": [
+   "SQL"
+  ],
+  ".udl": [
+   "UDL"
+  ],
+  ".udo": [
+   "Csound"
+  ],
+  ".ui": [
+   "XML"
+  ],
+  ".ump": [
+   "umple"
+  ],
+  ".unity": [
+   "Unity3D Asset"
+  ],
+  ".uno": [
+   "Uno"
+  ],
+  ".upc": [
+   "Unified Parallel C"
+  ],
+  ".uplc": [
+   "Untyped Plutus Core"
+  ],
+  ".ur": [
+   "UrWeb"
+  ],
+  ".urdf": [
+   "XML"
+  ],
+  ".url": [
+   "INI"
+  ],
+  ".urp": [
+   "UrWeb"
+  ],
+  ".urs": [
+   "UrWeb"
+  ],
+  ".usd": [
+   "usd"
+  ],
+  ".usda": [
+   "usd"
+  ],
+  ".ux": [
+   "XML"
+  ],
+  ".v": [
+   "Rocq Prover",
+   "V",
+   "Verilog",
+   "x3d"
+  ],
+  ".vagrantfile": [
+   "Mirah",
+   "Ruby"
+  ],
+  ".vala": [
+   "Vala"
+  ],
+  ".vapi": [
+   "Vala"
+  ],
+  ".vark": [
+   "Genie",
+   "Gosu",
+   "Groovy Server Pages"
+  ],
+  ".vb": [
+   "B4X",
+   "FreeBASIC",
+   "QuickBASIC",
+   "VBA",
+   "Visual Basic .NET",
+   "Visual Basic 6.0",
+   "visual-basic"
+  ],
+  ".vba": [
+   "VBA",
+   "Vim script"
+  ],
+  ".vbe": [
+   "VBScript"
+  ],
+  ".vbg": [
+   "Visual Basic .NET"
+  ],
+  ".vbhtml": [
+   "Visual Basic .NET"
+  ],
+  ".vbp": [
+   "Visual Basic .NET"
+  ],
+  ".vbproj": [
+   "XML"
+  ],
+  ".vbs": [
+   "VBScript"
+  ],
+  ".vcard": [
+   "vCard"
+  ],
+  ".vcf": [
+   "TSV",
+   "vCard"
+  ],
+  ".vcl": [
+   "VCL"
+  ],
+  ".vcxproj": [
+   "XML"
+  ],
+  ".vdf": [
+   "Valve Data Format"
+  ],
+  ".veo": [
+   "Verilog"
+  ],
+  ".verse": [
+   "Verse"
+  ],
+  ".vert": [
+   "GLSL"
+  ],
+  ".vh": [
+   "SystemVerilog"
+  ],
+  ".vhd": [
+   "VHDL"
+  ],
+  ".vhdl": [
+   "VHDL"
+  ],
+  ".vhf": [
+   "VHDL"
+  ],
+  ".vhi": [
+   "VHDL"
+  ],
+  ".vho": [
+   "VHDL"
+  ],
+  ".vhost": [
+   "ApacheConf",
+   "Nginx"
+  ],
+  ".vhs": [
+   "VHDL"
+  ],
+  ".vht": [
+   "VHDL"
+  ],
+  ".vhw": [
+   "VHDL"
+  ],
+  ".vim": [
+   "Vim script"
+  ],
+  ".vimrc": [
+   "Vim script"
+  ],
+  ".viw": [
+   "SQL"
+  ],
+  ".vm": [
+   "Velocity Template Language"
+  ],
+  ".vmb": [
+   "Vim script"
+  ],
+  ".vmf": [
+   "Valve Data Format"
+  ],
+  ".volt": [
+   "Volt"
+  ],
+  ".vp": [
+   "verifpal"
+  ],
+  ".vrml": [
+   "vrml"
+  ],
+  ".vrx": [
+   "GLSL"
+  ],
+  ".vs": [
+   "GLSL"
+  ],
+  ".vsh": [
+   "GLSL",
+   "V"
+  ],
+  ".vshader": [
+   "GLSL"
+  ],
+  ".vsixmanifest": [
+   "XML"
+  ],
+  ".vsm": [
+   "vissim"
+  ],
+  ".vssettings": [
+   "XML"
+  ],
+  ".vstemplate": [
+   "XML"
+  ],
+  ".vtl": [
+   "Velocity Template Language"
+  ],
+  ".vtm": [
+   "Visual Tool Markup Language Document"
+  ],
+  ".vtml": [
+   "Visual Tool Markup Language File"
+  ],
+  ".vto": [
+   "Vento"
+  ],
+  ".vtt": [
+   "WebVTT"
+  ],
+  ".vue": [
+   "Vue"
+  ],
+  ".vw": [
+   "PLSQL"
+  ],
+  ".vxml": [
+   "XML"
+  ],
+  ".vy": [
+   "Vyper"
+  ],
+  ".w": [
+   "CWeb",
+   "OpenEdge ABL"
+  ],
+  ".wadl": [
+   "Web Application Description Language"
+  ],
+  ".war": [
+   "Java"
+  ],
+  ".wasm": [
+   "WebAssembly"
+  ],
+  ".wast": [
+   "WebAssembly"
+  ],
+  ".wat": [
+   "WebAssembly"
+  ],
+  ".watchr": [
+   "Ruby"
+  ],
+  ".wav": [
+   "Wave"
+  ],
+  ".wdl": [
+   "WDL"
+  ],
+  ".web": [
+   "WEB"
+  ],
+  ".webapp": [
+   "JSON"
+  ],
+  ".webidl": [
+   "WebIDL"
+  ],
+  ".webm": [
+   "webm"
+  ],
+  ".webmanifest": [
+   "JSON"
+  ],
+  ".webp": [
+   "webp"
+  ],
+  ".weechatlog": [
+   "IRC log"
+  ],
+  ".wgsl": [
+   "WGSL"
+  ],
+  ".whiley": [
+   "Whiley"
+  ],
+  ".wiki": [
+   "Wikitext",
+   "vimwiki"
+  ],
+  ".wikitext": [
+   "Wikitext"
+  ],
+  ".win": [
+   "Geometric Description Language"
+  ],
+  ".wisp": [
+   "wisp"
+  ],
+  ".wit": [
+   "WebAssembly Interface Type"
+  ],
+  ".wixproj": [
+   "XML"
+  ],
+  ".wl": [
+   "Wolfram Language"
+  ],
+  ".wla": [
+   "Assembly"
+  ],
+  ".wlk": [
+   "Wollok"
+  ],
+  ".wls": [
+   "Wolfram Language"
+  ],
+  ".wlt": [
+   "Wolfram Language"
+  ],
+  ".wlua": [
+   "Lua"
+  ],
+  ".wml": [
+   "wml"
+  ],
+  ".wmls": [
+   "wmlscript"
+  ],
+  ".workbook": [
+   "Markdown"
+  ],
+  ".workflow": [
+   "HCL",
+   "XML"
+  ],
+  ".workspace": [
+   "Python",
+   "Sage",
+   "Starlark"
+  ],
+  ".wpl": [
+   "Windows Media Player Playlist"
+  ],
+  ".wren": [
+   "Wren"
+  ],
+  ".wrl": [
+   "vrml"
+  ],
+  ".wrz": [
+   "vrml"
+  ],
+  ".ws": [
+   "Witcher Script"
+  ],
+  ".wsc": [
+   "VBScript",
+   "jscript"
+  ],
+  ".wsdl": [
+   "XML"
+  ],
+  ".wsf": [
+   "VBScript",
+   "XML",
+   "jscript"
+  ],
+  ".wsgi": [
+   "Python"
+  ],
+  ".wxi": [
+   "XML"
+  ],
+  ".wxl": [
+   "XML"
+  ],
+  ".wxs": [
+   "XML"
+  ],
+  ".x": [
+   "DirectX 3D File",
+   "Linker Script",
+   "Logos",
+   "RPC",
+   "xbasic"
+  ],
+  ".x10": [
+   "X10"
+  ],
+  ".x3d": [
+   "XML",
+   "x3d"
+  ],
+  ".x3db": [
+   "x3d"
+  ],
+  ".x3dbz": [
+   "x3d"
+  ],
+  ".x3dv": [
+   "x3d"
+  ],
+  ".x3dvz": [
+   "x3d"
+  ],
+  ".x3dz": [
+   "x3d"
+  ],
+  ".x68": [
+   "Motorola 68K Assembly"
+  ],
+  ".x_t": [
+   "parasolid"
+  ],
+  ".xacro": [
+   "XML"
+  ],
+  ".xaml": [
+   "XML",
+   "xaml"
+  ],
+  ".xbm": [
+   "X BitMap"
+  ],
+  ".xbrl": [
+   "xbrl"
+  ],
+  ".xc": [
+   "XC"
+  ],
+  ".xdc": [
+   "Tcl"
+  ],
+  ".xfd": [
+   "Extensible Forms Description Language"
+  ],
+  ".xfdl": [
+   "Extensible Forms Description Language"
+  ],
+  ".xgmml": [
+   "xgmml"
+  ],
+  ".xht": [
+   "HTML"
+  ],
+  ".xhtml": [
+   "Ecmarkup",
+   "HTML"
+  ],
+  ".xi": [
+   "Logos"
+  ],
+  ".xib": [
+   "XML"
+  ],
+  ".xlf": [
+   "XML"
+  ],
+  ".xliff": [
+   "XML"
+  ],
+  ".xlsm": [
+   "ooxml"
+  ],
+  ".xlsx": [
+   "ooxml"
+  ],
+  ".xltm": [
+   "ooxml"
+  ],
+  ".xltx": [
+   "ooxml"
+  ],
+  ".xm": [
+   "Logos"
+  ],
+  ".xmi": [
+   "Logos",
+   "XML",
+   "xmi"
+  ],
+  ".xml": [
+   "Maven POM",
+   "Osis",
+   "Powder",
+   "XML",
+   "musicxml",
+   "sbml",
+   "xbel",
+   "xbrl"
+  ],
+  ".xmp": [
+   "XML"
+  ],
+  ".xojo_code": [
+   "Xojo"
+  ],
+  ".xojo_menu": [
+   "Xojo"
+  ],
+  ".xojo_report": [
+   "Xojo"
+  ],
+  ".xojo_script": [
+   "Xojo"
+  ],
+  ".xojo_toolbar": [
+   "Xojo"
+  ],
+  ".xojo_window": [
+   "Xojo"
+  ],
+  ".xpl": [
+   "XProc",
+   "XSLT"
+  ],
+  ".xpm": [
+   "X PixMap"
+  ],
+  ".xpp": [
+   "X++"
+  ],
+  ".xproc": [
+   "XProc"
+  ],
+  ".xproj": [
+   "XML"
+  ],
+  ".xpy": [
+   "Python"
+  ],
+  ".xq": [
+   "XQuery",
+   "xql"
+  ],
+  ".xql": [
+   "XQuery",
+   "xql"
+  ],
+  ".xqm": [
+   "XQuery",
+   "xql"
+  ],
+  ".xquery": [
+   "XQuery",
+   "xql"
+  ],
+  ".xqy": [
+   "XQuery",
+   "xql"
+  ],
+  ".xrl": [
+   "Erlang"
+  ],
+  ".xs": [
+   "Perl",
+   "XS"
+  ],
+  ".xsd": [
+   "XML"
+  ],
+  ".xsh": [
+   "Xonsh"
+  ],
+  ".xsjs": [
+   "JavaScript"
+  ],
+  ".xsjslib": [
+   "JavaScript"
+  ],
+  ".xsl": [
+   "XML",
+   "XProc",
+   "XSLT"
+  ],
+  ".xslt": [
+   "Ecmarkup",
+   "HTML",
+   "XML",
+   "XProc",
+   "XSLT"
+  ],
+  ".xsp-config": [
+   "XPages"
+  ],
+  ".xspec": [
+   "XML"
+  ],
+  ".xspf": [
+   "XML Shareable Playlist Format"
+  ],
+  ".xtend": [
+   "Xtend"
+  ],
+  ".xtm": [
+   "extempore"
+  ],
+  ".xul": [
+   "XML"
+  ],
+  ".xzap": [
+   "ZAP"
+  ],
+  ".y": [
+   "Yacc"
+  ],
+  ".yacc": [
+   "Yacc"
+  ],
+  ".yaml": [
+   "MiniYAML",
+   "OASv2-yaml",
+   "OASv3-yaml",
+   "YAML"
+  ],
+  ".yang": [
+   "YANG"
+  ],
+  ".yap": [
+   "Prolog"
+  ],
+  ".yar": [
+   "YARA"
+  ],
+  ".yara": [
+   "YARA"
+  ],
+  ".yasnippet": [
+   "YASnippet"
+  ],
+  ".ydl": [
+   "Yet Another Object Description Language"
+  ],
+  ".yml": [
+   "MiniYAML",
+   "OASv2-yaml",
+   "OASv3-yaml",
+   "YAML"
+  ],
+  ".ypr": [
+   "Snap!"
+  ],
+  ".yrl": [
+   "Erlang"
+  ],
+  ".ysp": [
+   "Snap!"
+  ],
+  ".yul": [
+   "Yul"
+  ],
+  ".yy": [
+   "JSON",
+   "Yacc"
+  ],
+  ".yyp": [
+   "JSON"
+  ],
+  ".z": [
+   "x3d",
+   "z"
+  ],
+  ".z3": [
+   "SMT"
+  ],
+  ".z5": [
+   "inform"
+  ],
+  ".z8": [
+   "inform"
+  ],
+  ".zap": [
+   "ZAP"
+  ],
+  ".zcml": [
+   "XML"
+  ],
+  ".zed": [
+   "SpiceDB Schema"
+  ],
+  ".zeek": [
+   "Zeek"
+  ],
+  ".zeno": [
+   "zeno"
+  ],
+  ".zep": [
+   "Zephir"
+  ],
+  ".zig": [
+   "Zig"
+  ],
+  ".zigr": [
+   "Zig"
+  ],
+  ".zil": [
+   "ZIL"
+  ],
+  ".zimpl": [
+   "Zimpl"
+  ],
+  ".zir": [
+   "Zig"
+  ],
+  ".zjs": [
+   "Zenographics ZjStream Page Description Language (big-endian)",
+   "Zenographics ZjStream Page Description Language (little-endian)"
+  ],
+  ".zml": [
+   "Zero Markup Language"
+  ],
+  ".zmodel": [
+   "Zmodel"
+  ],
+  ".zmpl": [
+   "Zimpl"
+  ],
+  ".zon": [
+   "Zig"
+  ],
+  ".zone": [
+   "DNS Zone",
+   "zone"
+  ],
+  ".zpl": [
+   "Zimpl"
+  ],
+  ".zs": [
+   "ZenScript"
+  ],
+  ".zsh": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ],
+  ".zsh-theme": [
+   "Shell"
+  ],
+  ".zshrc": [
+   "Gentoo Ebuild",
+   "Gentoo Eclass",
+   "OpenRC runscript",
+   "Shell"
+  ]
+ },
+ "languages": {
+  "ABNF": {
+   "grammars": [
+    {
+     "lang": "native:abnf@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "ActionScript": {
+   "grammars": [
+    {
+     "lang": "native:actionscript@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 37,
+      "clean": 31,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0085
+     }
+    }
+   ]
+  },
+  "Ada": {
+   "grammars": [
+    {
+     "lang": "native:ada@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 29,
+      "clean": 27,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0035
+     }
+    }
+   ]
+  },
+  "Agda": {
+   "grammars": [
+    {
+     "lang": "native:agda@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 23,
+      "clean": 15,
+      "within_1pct": 5,
+      "false_accept_rate": 0.4137
+     }
+    }
+   ]
+  },
+  "Aiken": {
+   "grammars": [
+    {
+     "lang": "native:aiken@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 0,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "AL": {
+   "grammars": [
+    {
+     "lang": "native:al@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0007
+     }
+    }
+   ]
+  },
+  "Alloy": {
+   "grammars": [
+    {
+     "lang": "native:alloy@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 23,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0015
+     }
+    }
+   ]
+  },
+  "AngelScript": {
+   "grammars": [
+    {
+     "lang": "native:actionscript@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 37,
+      "clean": 31,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0085
+     }
+    }
+   ]
+  },
+  "Apex": {
+   "grammars": [
+    {
+     "lang": "native:apex@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 36,
+      "clean": 34,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0026
+     }
+    },
+    {
+     "lang": "native:abl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 32,
+      "clean": 25,
+      "within_1pct": 3,
+      "false_accept_rate": 0.015
+     }
+    }
+   ]
+  },
+  "AppleScript": {
+   "grammars": [
+    {
+     "lang": "native:applescript@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 34,
+      "clean": 11,
+      "within_1pct": 11,
+      "false_accept_rate": 0.0334
+     }
+    }
+   ]
+  },
+  "arduino": {
+   "grammars": [
+    {
+     "lang": "native:arduino@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0252
+     }
+    }
+   ]
+  },
+  "AsciiDoc": {
+   "grammars": [
+    {
+     "lang": "native:asciidoc@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.8254
+     }
+    }
+   ]
+  },
+  "Assembly": {
+   "grammars": [
+    {
+     "lang": "native:nasm@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 38,
+      "clean": 15,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0314
+     }
+    },
+    {
+     "lang": "native:asm@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 38,
+      "clean": 1,
+      "within_1pct": 15,
+      "false_accept_rate": 0.0247
+     }
+    }
+   ]
+  },
+  "Astro": {
+   "grammars": [
+    {
+     "lang": "native:astro@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.4872
+     }
+    }
+   ]
+  },
+  "Awk": {
+   "grammars": [
+    {
+     "lang": "native:awk@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 27,
+      "clean": 24,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0716
+     }
+    }
+   ]
+  },
+  "Ballerina": {
+   "grammars": [
+    {
+     "lang": "native:ballerina@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 28,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0003
+     }
+    }
+   ]
+  },
+  "BAML": {
+   "grammars": [
+    {
+     "lang": "native:baml@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0013
+     }
+    }
+   ]
+  },
+  "BASIC": {
+   "grammars": [
+    {
+     "lang": "native:basic@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0061
+     }
+    }
+   ]
+  },
+  "Batchfile": {
+   "grammars": [
+    {
+     "lang": "native:batch@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0002
+     }
+    }
+   ]
+  },
+  "BibTeX": {
+   "grammars": [
+    {
+     "lang": "native:bibtex@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.7463
+     }
+    }
+   ]
+  },
+  "Bicep": {
+   "grammars": [
+    {
+     "lang": "native:bicep@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 5,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0024
+     }
+    }
+   ]
+  },
+  "BitBake": {
+   "grammars": [
+    {
+     "lang": "native:bitbake@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 7,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0038
+     }
+    }
+   ]
+  },
+  "Blade": {
+   "grammars": [
+    {
+     "lang": "native:blade@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.573
+     }
+    }
+   ]
+  },
+  "Brightscript": {
+   "grammars": [
+    {
+     "lang": "native:brightscript@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 23,
+      "clean": 11,
+      "within_1pct": 6,
+      "false_accept_rate": 0.0081
+     }
+    }
+   ]
+  },
+  "C": {
+   "grammars": [
+    {
+     "lang": "native:c@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 92,
+      "clean": 52,
+      "within_1pct": 21,
+      "false_accept_rate": 0.0154
+     }
+    }
+   ]
+  },
+  "C--": {
+   "grammars": [
+    {
+     "lang": "native:c@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 92,
+      "clean": 52,
+      "within_1pct": 21,
+      "false_accept_rate": 0.0154
+     }
+    }
+   ]
+  },
+  "C3": {
+   "grammars": [
+    {
+     "lang": "native:c3@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.001
+     }
+    }
+   ]
+  },
+  "Caddyfile": {
+   "grammars": [
+    {
+     "lang": "native:caddy@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0012
+     }
+    }
+   ]
+  },
+  "Cairo": {
+   "grammars": [
+    {
+     "lang": "native:cairo@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 5,
+      "clean": 0,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0054
+     }
+    }
+   ]
+  },
+  "Cap'n Proto": {
+   "grammars": [
+    {
+     "lang": "native:capnp@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0015
+     }
+    }
+   ]
+  },
+  "ChucK": {
+   "grammars": [
+    {
+     "lang": "native:chuck@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 21,
+      "clean": 19,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0046
+     }
+    }
+   ]
+  },
+  "Circom": {
+   "grammars": [
+    {
+     "lang": "native:circom@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Clarity": {
+   "grammars": [
+    {
+     "lang": "native:clarity@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.003
+     }
+    }
+   ]
+  },
+  "Clojure": {
+   "grammars": [
+    {
+     "lang": "native:clojure@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 39,
+      "clean": 38,
+      "within_1pct": 1,
+      "false_accept_rate": 0.4347
+     }
+    }
+   ]
+  },
+  "CMake": {
+   "grammars": [
+    {
+     "lang": "native:cmake@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 34,
+      "clean": 33,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0071
+     }
+    }
+   ]
+  },
+  "COBOL": {
+   "grammars": [
+    {
+     "lang": "native:ibmi_cobol@ibmi",
+     "verdict": "near",
+     "measured": {
+      "own_files": 578,
+      "clean": 246,
+      "within_1pct": 206,
+      "false_accept_rate": 0.0052
+     }
+    },
+    {
+     "lang": "native:cobol@seidon",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 413,
+      "clean": 76,
+      "within_1pct": 30,
+      "false_accept_rate": 0.0032
+     }
+    },
+    {
+     "lang": "native:cobol@yutaro",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 413,
+      "clean": 71,
+      "within_1pct": 25,
+      "false_accept_rate": 0.0032
+     }
+    },
+    {
+     "lang": "native:cobol@pack-2.1.0",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 413,
+      "clean": 71,
+      "within_1pct": 25,
+      "false_accept_rate": 0.0032
+     }
+    }
+   ]
+  },
+  "CodeQL": {
+   "grammars": [
+    {
+     "lang": "native:ql@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0007
+     }
+    }
+   ]
+  },
+  "ColdFusion": {
+   "grammars": [
+    {
+     "lang": "native:cfml@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 17,
+      "clean": 17,
+      "within_1pct": 0,
+      "false_accept_rate": 0.8841
+     }
+    }
+   ]
+  },
+  "Common Lisp": {
+   "grammars": [
+    {
+     "lang": "native:commonlisp@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 31,
+      "clean": 25,
+      "within_1pct": 3,
+      "false_accept_rate": 0.1977
+     }
+    },
+    {
+     "lang": "native:ibmi_cl@ibmi",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0002
+     }
+    }
+   ]
+  },
+  "Cooklang": {
+   "grammars": [
+    {
+     "lang": "native:cooklang@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.4563
+     }
+    }
+   ]
+  },
+  "C++": {
+   "grammars": [
+    {
+     "lang": "native:cpp@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 89,
+      "clean": 60,
+      "within_1pct": 20,
+      "false_accept_rate": 0.0215
+     }
+    }
+   ]
+  },
+  "CQL": {
+   "grammars": [
+    {
+     "lang": "native:cypher@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0001
+     }
+    }
+   ]
+  },
+  "Crystal": {
+   "grammars": [
+    {
+     "lang": "native:crystal@clt",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 29,
+      "clean": 24,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0505
+     }
+    },
+    {
+     "lang": "native:crystal@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 14,
+      "clean": 8,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0592
+     }
+    }
+   ]
+  },
+  "CSV": {
+   "grammars": [
+    {
+     "lang": "native:csv@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.925
+     }
+    }
+   ]
+  },
+  "Cuda": {
+   "grammars": [
+    {
+     "lang": "native:cuda@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 26,
+      "clean": 21,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0257
+     }
+    }
+   ]
+  },
+  "CUE": {
+   "grammars": [
+    {
+     "lang": "native:cue@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0837
+     }
+    }
+   ]
+  },
+  "Cylc": {
+   "grammars": [
+    {
+     "lang": "native:cylc@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0023
+     }
+    }
+   ]
+  },
+  "Cypher": {
+   "grammars": [
+    {
+     "lang": "native:cypher@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0001
+     }
+    }
+   ]
+  },
+  "Cython": {
+   "grammars": [
+    {
+     "lang": "native:cython@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0384
+     }
+    }
+   ]
+  },
+  "D": {
+   "grammars": [
+    {
+     "lang": "native:d@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 37,
+      "clean": 33,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0088
+     }
+    }
+   ]
+  },
+  "D2": {
+   "grammars": [
+    {
+     "lang": "native:d2@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.1093
+     }
+    }
+   ]
+  },
+  "Dart": {
+   "grammars": [
+    {
+     "lang": "native:dart@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 32,
+      "clean": 30,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0047
+     }
+    }
+   ]
+  },
+  "Debian Package Control File": {
+   "grammars": [
+    {
+     "lang": "native:debian@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.01
+     }
+    }
+   ]
+  },
+  "desktop": {
+   "grammars": [
+    {
+     "lang": "native:desktop@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0017
+     }
+    }
+   ]
+  },
+  "devicetree": {
+   "grammars": [
+    {
+     "lang": "native:devicetree@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Dhall": {
+   "grammars": [
+    {
+     "lang": "native:dhall@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0471
+     }
+    }
+   ]
+  },
+  "Diff": {
+   "grammars": [
+    {
+     "lang": "native:diff@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9666
+     }
+    }
+   ]
+  },
+  "djot": {
+   "grammars": [
+    {
+     "lang": "native:djot@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9074
+     }
+    }
+   ]
+  },
+  "docker": {
+   "grammars": [
+    {
+     "lang": "native:dockerfile@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 7,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Dockerfile": {
+   "grammars": [
+    {
+     "lang": "native:dockerfile@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 7,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "dot": {
+   "grammars": [
+    {
+     "lang": "native:dot@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0002
+     }
+    }
+   ]
+  },
+  "Dotenv": {
+   "grammars": [
+    {
+     "lang": "native:dotenv@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 15,
+      "clean": 14,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0031
+     }
+    }
+   ]
+  },
+  "dtd": {
+   "grammars": [
+    {
+     "lang": "native:dtd@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "dts": {
+   "grammars": [
+    {
+     "lang": "native:devicetree@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "E-mail": {
+   "grammars": [
+    {
+     "lang": "native:mail@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0097
+     }
+    }
+   ]
+  },
+  "Earthly": {
+   "grammars": [
+    {
+     "lang": "native:earthfile@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0009
+     }
+    }
+   ]
+  },
+  "EBNF": {
+   "grammars": [
+    {
+     "lang": "native:ebnf@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 5,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "ECLiPSe": {
+   "grammars": [
+    {
+     "lang": "native:prolog@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 32,
+      "clean": 16,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0022
+     }
+    }
+   ]
+  },
+  "Ecmarkup": {
+   "grammars": [
+    {
+     "lang": "native:html@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 25,
+      "clean": 15,
+      "within_1pct": 5,
+      "false_accept_rate": 0.4094
+     }
+    }
+   ]
+  },
+  "EditorConfig": {
+   "grammars": [
+    {
+     "lang": "native:editorconfig@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0159
+     }
+    }
+   ]
+  },
+  "Eiffel": {
+   "grammars": [
+    {
+     "lang": "native:eiffel@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 36,
+      "clean": 21,
+      "within_1pct": 6,
+      "false_accept_rate": 0.0004
+     }
+    }
+   ]
+  },
+  "Elixir": {
+   "grammars": [
+    {
+     "lang": "native:elixir@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 34,
+      "clean": 32,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0507
+     }
+    }
+   ]
+  },
+  "Elm": {
+   "grammars": [
+    {
+     "lang": "native:elm@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 30,
+      "clean": 20,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0024
+     }
+    }
+   ]
+  },
+  "Elvish": {
+   "grammars": [
+    {
+     "lang": "native:elvish@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.1338
+     }
+    }
+   ]
+  },
+  "Emacs Lisp": {
+   "grammars": [
+    {
+     "lang": "native:elisp@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 36,
+      "clean": 35,
+      "within_1pct": 1,
+      "false_accept_rate": 0.479
+     }
+    }
+   ]
+  },
+  "Erlang": {
+   "grammars": [
+    {
+     "lang": "native:erlang@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 44,
+      "clean": 40,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0652
+     }
+    }
+   ]
+  },
+  "Euphoria": {
+   "grammars": [
+    {
+     "lang": "native:elixir@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 34,
+      "clean": 32,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0507
+     }
+    }
+   ]
+  },
+  "F#": {
+   "grammars": [
+    {
+     "lang": "native:fsharp@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 35,
+      "clean": 29,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0962
+     }
+    },
+    {
+     "lang": "native:fsharp_signature@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 35,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Faust": {
+   "grammars": [
+    {
+     "lang": "native:faust@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Fennel": {
+   "grammars": [
+    {
+     "lang": "native:fennel@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 6,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.1559
+     }
+    }
+   ]
+  },
+  "Filterscript": {
+   "grammars": [
+    {
+     "lang": "native:forth@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 36,
+      "clean": 35,
+      "within_1pct": 1,
+      "false_accept_rate": 0.7823
+     }
+    }
+   ]
+  },
+  "FIRRTL": {
+   "grammars": [
+    {
+     "lang": "native:firrtl@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0004
+     }
+    }
+   ]
+  },
+  "fish": {
+   "grammars": [
+    {
+     "lang": "native:fish@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 9,
+      "clean": 7,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3031
+     }
+    }
+   ]
+  },
+  "FlatBuffers": {
+   "grammars": [
+    {
+     "lang": "native:flatbuffers@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "Fluent": {
+   "grammars": [
+    {
+     "lang": "native:fluent@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0038
+     }
+    }
+   ]
+  },
+  "Forth": {
+   "grammars": [
+    {
+     "lang": "native:forth@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 36,
+      "clean": 35,
+      "within_1pct": 1,
+      "false_accept_rate": 0.7823
+     }
+    }
+   ]
+  },
+  "Fortran": {
+   "grammars": [
+    {
+     "lang": "native:fortran@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 37,
+      "clean": 21,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0018
+     }
+    }
+   ]
+  },
+  "Fortran Free Form": {
+   "grammars": [
+    {
+     "lang": "native:fortran@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 37,
+      "clean": 21,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0018
+     }
+    }
+   ]
+  },
+  "FreeBASIC": {
+   "grammars": [
+    {
+     "lang": "native:freebasic@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 6,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0069
+     }
+    }
+   ]
+  },
+  "Func": {
+   "grammars": [
+    {
+     "lang": "native:func@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0016
+     }
+    }
+   ]
+  },
+  "G-code": {
+   "grammars": [
+    {
+     "lang": "native:gcode@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 7,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0041
+     }
+    }
+   ]
+  },
+  "GAP": {
+   "grammars": [
+    {
+     "lang": "native:gap@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 20,
+      "clean": 15,
+      "within_1pct": 2,
+      "false_accept_rate": 0.005
+     }
+    }
+   ]
+  },
+  "GCC Machine Description": {
+   "grammars": [
+    {
+     "lang": "native:markdown_inline@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 36,
+      "clean": 36,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9826
+     }
+    },
+    {
+     "lang": "native:markdown@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 36,
+      "clean": 35,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9968
+     }
+    }
+   ]
+  },
+  "GDScript": {
+   "grammars": [
+    {
+     "lang": "native:gdscript@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 12,
+      "clean": 9,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0295
+     }
+    }
+   ]
+  },
+  "GDShader": {
+   "grammars": [
+    {
+     "lang": "native:gdshader@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0025
+     }
+    }
+   ]
+  },
+  "Gemini": {
+   "grammars": [
+    {
+     "lang": "native:gemini@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.1882
+     }
+    }
+   ]
+  },
+  "Gentoo Ebuild": {
+   "grammars": [
+    {
+     "lang": "native:bash@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 1,
+      "false_accept_rate": 0.1598
+     }
+    },
+    {
+     "lang": "native:zsh@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 2,
+      "false_accept_rate": 0.2238
+     }
+    }
+   ]
+  },
+  "Gentoo Eclass": {
+   "grammars": [
+    {
+     "lang": "native:bash@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 1,
+      "false_accept_rate": 0.1598
+     }
+    },
+    {
+     "lang": "native:zsh@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 2,
+      "false_accept_rate": 0.2238
+     }
+    }
+   ]
+  },
+  "Gerber Image": {
+   "grammars": [
+    {
+     "lang": "native:solidity@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0013
+     }
+    }
+   ]
+  },
+  "Gettext Catalog": {
+   "grammars": [
+    {
+     "lang": "native:po@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Gherkin": {
+   "grammars": [
+    {
+     "lang": "native:gherkin@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 6,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Git Attributes": {
+   "grammars": [
+    {
+     "lang": "native:gitattributes@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0144
+     }
+    }
+   ]
+  },
+  "Git Commit": {
+   "grammars": [
+    {
+     "lang": "native:gitcommit@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3408
+     }
+    }
+   ]
+  },
+  "Git Config": {
+   "grammars": [
+    {
+     "lang": "native:git_config@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0015
+     }
+    }
+   ]
+  },
+  "Gleam": {
+   "grammars": [
+    {
+     "lang": "native:gleam@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 6,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0345
+     }
+    }
+   ]
+  },
+  "GLSL": {
+   "grammars": [
+    {
+     "lang": "native:glsl@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 45,
+      "clean": 25,
+      "within_1pct": 14,
+      "false_accept_rate": 0.0165
+     }
+    }
+   ]
+  },
+  "GN": {
+   "grammars": [
+    {
+     "lang": "native:gn@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 11,
+      "clean": 11,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0419
+     }
+    }
+   ]
+  },
+  "Gnuplot": {
+   "grammars": [
+    {
+     "lang": "native:gnuplot@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 29,
+      "clean": 17,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0073
+     }
+    }
+   ]
+  },
+  "Go": {
+   "grammars": [
+    {
+     "lang": "native:go@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 35,
+      "clean": 34,
+      "within_1pct": 0,
+      "false_accept_rate": 0.015
+     }
+    }
+   ]
+  },
+  "Go Checksums": {
+   "grammars": [
+    {
+     "lang": "native:gosum@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Go Module": {
+   "grammars": [
+    {
+     "lang": "native:gomod@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Go Template": {
+   "grammars": [
+    {
+     "lang": "native:gotmpl@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 7,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9768
+     }
+    }
+   ]
+  },
+  "Go Workspace": {
+   "grammars": [
+    {
+     "lang": "native:gowork@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Godot Resource": {
+   "grammars": [
+    {
+     "lang": "native:godot_resource@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0009
+     }
+    }
+   ]
+  },
+  "Golo": {
+   "grammars": [
+    {
+     "lang": "native:golo@synth",
+     "verdict": "good",
+     "measured": {
+      "own_files": 53,
+      "clean": 51,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Gradle": {
+   "grammars": [
+    {
+     "lang": "native:groovy@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 36,
+      "clean": 12,
+      "within_1pct": 8,
+      "false_accept_rate": 0.0979
+     }
+    }
+   ]
+  },
+  "GraphQL": {
+   "grammars": [
+    {
+     "lang": "native:graphql@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 22,
+      "clean": 19,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Graphviz (DOT)": {
+   "grammars": [
+    {
+     "lang": "native:dot@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0002
+     }
+    }
+   ]
+  },
+  "Groovy": {
+   "grammars": [
+    {
+     "lang": "native:groovy@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 36,
+      "clean": 12,
+      "within_1pct": 8,
+      "false_accept_rate": 0.0979
+     }
+    }
+   ]
+  },
+  "Hack": {
+   "grammars": [
+    {
+     "lang": "native:hack@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 48,
+      "clean": 42,
+      "within_1pct": 3,
+      "false_accept_rate": 0.007
+     }
+    },
+    {
+     "lang": "native:php@pack-2.1.0",
+     "verdict": "permissive",
+     "require": "(php_tag)",
+     "measured": {
+      "own_files": 48,
+      "clean": 45,
+      "within_1pct": 1,
+      "false_accept_rate": 0.9703
+     }
+    }
+   ]
+  },
+  "Haml": {
+   "grammars": [
+    {
+     "lang": "native:haml@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 6,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.788
+     }
+    }
+   ]
+  },
+  "Handlebars": {
+   "grammars": [
+    {
+     "lang": "native:glimmer@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 20,
+      "clean": 7,
+      "within_1pct": 0,
+      "false_accept_rate": 0.4197
+     }
+    }
+   ]
+  },
+  "HAProxy": {
+   "grammars": [
+    {
+     "lang": "native:ini@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 43,
+      "clean": 15,
+      "within_1pct": 19,
+      "false_accept_rate": 0.0106
+     }
+    }
+   ]
+  },
+  "Hare": {
+   "grammars": [
+    {
+     "lang": "native:hare@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 5,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Haskell": {
+   "grammars": [
+    {
+     "lang": "native:haskell@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 33,
+      "clean": 29,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0683
+     }
+    }
+   ]
+  },
+  "Haxe": {
+   "grammars": [
+    {
+     "lang": "native:haxe@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 28,
+      "clean": 10,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0115
+     }
+    }
+   ]
+  },
+  "HCL": {
+   "grammars": [
+    {
+     "lang": "native:hcl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 14,
+      "clean": 11,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0117
+     }
+    },
+    {
+     "lang": "native:terraform@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 14,
+      "clean": 11,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0117
+     }
+    }
+   ]
+  },
+  "hjson": {
+   "grammars": [
+    {
+     "lang": "native:hjson@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0104
+     }
+    }
+   ]
+  },
+  "HLSL": {
+   "grammars": [
+    {
+     "lang": "native:hlsl@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0258
+     }
+    }
+   ]
+  },
+  "HOCON": {
+   "grammars": [
+    {
+     "lang": "native:hocon@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 5,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0133
+     }
+    }
+   ]
+  },
+  "hoon": {
+   "grammars": [
+    {
+     "lang": "native:hoon@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0061
+     }
+    }
+   ]
+  },
+  "Hosts File": {
+   "grammars": [
+    {
+     "lang": "native:hosts@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0025
+     }
+    }
+   ]
+  },
+  "HS": {
+   "grammars": [
+    {
+     "lang": "native:haskell@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 33,
+      "clean": 29,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0683
+     }
+    }
+   ]
+  },
+  "HTML": {
+   "grammars": [
+    {
+     "lang": "native:html@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 25,
+      "clean": 15,
+      "within_1pct": 5,
+      "false_accept_rate": 0.4094
+     }
+    }
+   ]
+  },
+  "HTML+EEX": {
+   "grammars": [
+    {
+     "lang": "native:elixir@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 34,
+      "clean": 32,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0507
+     }
+    },
+    {
+     "lang": "native:eex@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9941
+     }
+    },
+    {
+     "lang": "native:heex@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 5,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.4995
+     }
+    }
+   ]
+  },
+  "HTML+Razor": {
+   "grammars": [
+    {
+     "lang": "native:razor@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0044
+     }
+    }
+   ]
+  },
+  "HTTP": {
+   "grammars": [
+    {
+     "lang": "native:http@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 5,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.5347
+     }
+    }
+   ]
+  },
+  "Hurl": {
+   "grammars": [
+    {
+     "lang": "native:hurl@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.045
+     }
+    }
+   ]
+  },
+  "IDL": {
+   "grammars": [
+    {
+     "lang": "native:idl@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 24,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0018
+     }
+    }
+   ]
+  },
+  "Idris": {
+   "grammars": [
+    {
+     "lang": "native:idris@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 25,
+      "clean": 10,
+      "within_1pct": 9,
+      "false_accept_rate": 0.0282
+     }
+    }
+   ]
+  },
+  "Ignore List": {
+   "grammars": [
+    {
+     "lang": "native:gitignore@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 25,
+      "clean": 21,
+      "within_1pct": 4,
+      "false_accept_rate": 0.1517
+     }
+    }
+   ]
+  },
+  "INI": {
+   "grammars": [
+    {
+     "lang": "native:ini@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 43,
+      "clean": 15,
+      "within_1pct": 19,
+      "false_accept_rate": 0.0106
+     }
+    }
+   ]
+  },
+  "ISPC": {
+   "grammars": [
+    {
+     "lang": "native:ispc@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0205
+     }
+    }
+   ]
+  },
+  "jade": {
+   "grammars": [
+    {
+     "lang": "native:pug@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0643
+     }
+    }
+   ]
+  },
+  "Jai": {
+   "grammars": [
+    {
+     "lang": "native:jai@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0046
+     }
+    }
+   ]
+  },
+  "Janet": {
+   "grammars": [
+    {
+     "lang": "native:janet@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 7,
+      "clean": 7,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3958
+     }
+    }
+   ]
+  },
+  "Java Properties": {
+   "grammars": [
+    {
+     "lang": "native:properties@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9488
+     }
+    }
+   ]
+  },
+  "Jinja": {
+   "grammars": [
+    {
+     "lang": "native:htmldjango@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 8,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9691
+     }
+    },
+    {
+     "lang": "native:jinja2@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 8,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9695
+     }
+    }
+   ]
+  },
+  "jq": {
+   "grammars": [
+    {
+     "lang": "native:jq@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 6,
+      "clean": 2,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0171
+     }
+    }
+   ]
+  },
+  "JSON": {
+   "grammars": [
+    {
+     "lang": "native:json@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 52,
+      "clean": 48,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0081
+     }
+    }
+   ]
+  },
+  "JSON5": {
+   "grammars": [
+    {
+     "lang": "native:json5@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0109
+     }
+    }
+   ]
+  },
+  "Jsonnet": {
+   "grammars": [
+    {
+     "lang": "native:jsonnet@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 24,
+      "clean": 21,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0189
+     }
+    }
+   ]
+  },
+  "Julia": {
+   "grammars": [
+    {
+     "lang": "native:julia@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 27,
+      "clean": 22,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0337
+     }
+    }
+   ]
+  },
+  "Just": {
+   "grammars": [
+    {
+     "lang": "native:just@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0056
+     }
+    }
+   ]
+  },
+  "KCL": {
+   "grammars": [
+    {
+     "lang": "native:kcl@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0233
+     }
+    }
+   ]
+  },
+  "KDL": {
+   "grammars": [
+    {
+     "lang": "native:kdl@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 7,
+      "clean": 7,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0545
+     }
+    }
+   ]
+  },
+  "Koka": {
+   "grammars": [
+    {
+     "lang": "native:koka@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 7,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Kotlin": {
+   "grammars": [
+    {
+     "lang": "native:kotlin@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 29,
+      "clean": 26,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0261
+     }
+    }
+   ]
+  },
+  "Kusto": {
+   "grammars": [
+    {
+     "lang": "native:kusto@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 5,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0074
+     }
+    }
+   ]
+  },
+  "Lean": {
+   "grammars": [
+    {
+     "lang": "native:lean@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Lean 4": {
+   "grammars": [
+    {
+     "lang": "native:lean@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Leo": {
+   "grammars": [
+    {
+     "lang": "native:leo@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 3,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Less": {
+   "grammars": [
+    {
+     "lang": "native:less@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0019
+     }
+    }
+   ]
+  },
+  "Linker Script": {
+   "grammars": [
+    {
+     "lang": "native:ld@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0003
+     }
+    },
+    {
+     "lang": "native:linkerscript@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Liquid": {
+   "grammars": [
+    {
+     "lang": "native:liquid@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 25,
+      "clean": 17,
+      "within_1pct": 1,
+      "false_accept_rate": 0.9751
+     }
+    }
+   ]
+  },
+  "Literate Haskell": {
+   "grammars": [
+    {
+     "lang": "native:haskell_literate@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.8297
+     }
+    }
+   ]
+  },
+  "LLVM": {
+   "grammars": [
+    {
+     "lang": "native:llvm@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 25,
+      "clean": 20,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0004
+     }
+    }
+   ]
+  },
+  "LLVM TableGen": {
+   "grammars": [
+    {
+     "lang": "native:tablegen@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 8,
+      "clean": 8,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Lua": {
+   "grammars": [
+    {
+     "lang": "native:lua@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 37,
+      "clean": 34,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0221
+     }
+    }
+   ]
+  },
+  "Luau": {
+   "grammars": [
+    {
+     "lang": "native:luau@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 9,
+      "clean": 7,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0242
+     }
+    }
+   ]
+  },
+  "M": {
+   "grammars": [
+    {
+     "lang": "native:objectscript_routine@intersystems",
+     "verdict": "good",
+     "measured": {
+      "own_files": 37,
+      "clean": 27,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0116
+     }
+    },
+    {
+     "lang": "native:c@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 92,
+      "clean": 52,
+      "within_1pct": 21,
+      "false_accept_rate": 0.0154
+     }
+    }
+   ]
+  },
+  "magma": {
+   "grammars": [
+    {
+     "lang": "native:magma@edgarcosta",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0047
+     }
+    }
+   ]
+  },
+  "Makefile": {
+   "grammars": [
+    {
+     "lang": "native:make@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 41,
+      "clean": 28,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0098
+     }
+    },
+    {
+     "lang": "native:make@tsg",
+     "verdict": "near",
+     "measured": {
+      "own_files": 41,
+      "clean": 28,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0102
+     }
+    }
+   ]
+  },
+  "Markdown": {
+   "grammars": [
+    {
+     "lang": "native:markdown_inline@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 36,
+      "clean": 36,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9826
+     }
+    },
+    {
+     "lang": "native:markdown@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 36,
+      "clean": 35,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9968
+     }
+    }
+   ]
+  },
+  "MATLAB": {
+   "grammars": [
+    {
+     "lang": "native:matlab@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 106,
+      "clean": 100,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0584
+     }
+    }
+   ]
+  },
+  "mawk": {
+   "grammars": [
+    {
+     "lang": "native:awk@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 27,
+      "clean": 24,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0716
+     }
+    }
+   ]
+  },
+  "Mercury": {
+   "grammars": [
+    {
+     "lang": "native:mercury@nadia",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 25,
+      "clean": 1,
+      "within_1pct": 6,
+      "false_accept_rate": 0.0608
+     }
+    }
+   ]
+  },
+  "Mermaid": {
+   "grammars": [
+    {
+     "lang": "native:mermaid@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 11,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Meson": {
+   "grammars": [
+    {
+     "lang": "native:meson@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0028
+     }
+    }
+   ]
+  },
+  "MiniYAML": {
+   "grammars": [
+    {
+     "lang": "native:yaml@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 46,
+      "clean": 44,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3173
+     }
+    }
+   ]
+  },
+  "Mirah": {
+   "grammars": [
+    {
+     "lang": "native:ruby@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 75,
+      "clean": 69,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0891
+     }
+    }
+   ]
+  },
+  "MLIR": {
+   "grammars": [
+    {
+     "lang": "native:mlir@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Mojo": {
+   "grammars": [
+    {
+     "lang": "native:mojo@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0374
+     }
+    }
+   ]
+  },
+  "MoonBit": {
+   "grammars": [
+    {
+     "lang": "native:moonbit@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 9,
+      "clean": 8,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0013
+     }
+    }
+   ]
+  },
+  "Motoko": {
+   "grammars": [
+    {
+     "lang": "native:motoko@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0469
+     }
+    }
+   ]
+  },
+  "Motorola 68K Assembly": {
+   "grammars": [
+    {
+     "lang": "native:m68k@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 11,
+      "clean": 8,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0133
+     }
+    }
+   ]
+  },
+  "Move": {
+   "grammars": [
+    {
+     "lang": "native:move@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "nawk": {
+   "grammars": [
+    {
+     "lang": "native:awk@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 27,
+      "clean": 24,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0716
+     }
+    }
+   ]
+  },
+  "NB": {
+   "grammars": [
+    {
+     "lang": "native:wolfram@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 36,
+      "clean": 10,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0442
+     }
+    }
+   ]
+  },
+  "Nearley": {
+   "grammars": [
+    {
+     "lang": "native:nearley@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 14,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "NetLinx": {
+   "grammars": [
+    {
+     "lang": "native:netlinx@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 22,
+      "clean": 15,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0108
+     }
+    }
+   ]
+  },
+  "Nginx": {
+   "grammars": [
+    {
+     "lang": "native:nginx@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 7,
+      "clean": 1,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0124
+     }
+    }
+   ]
+  },
+  "Nickel": {
+   "grammars": [
+    {
+     "lang": "native:nickel@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0794
+     }
+    }
+   ]
+  },
+  "Nim": {
+   "grammars": [
+    {
+     "lang": "native:nim@pack-2.1.0",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 34,
+      "clean": 9,
+      "within_1pct": 9,
+      "false_accept_rate": 0.1156
+     }
+    }
+   ]
+  },
+  "nimrod": {
+   "grammars": [
+    {
+     "lang": "native:nim@pack-2.1.0",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 34,
+      "clean": 9,
+      "within_1pct": 9,
+      "false_accept_rate": 0.1156
+     }
+    }
+   ]
+  },
+  "Ninja": {
+   "grammars": [
+    {
+     "lang": "native:ninja@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0024
+     }
+    }
+   ]
+  },
+  "Nix": {
+   "grammars": [
+    {
+     "lang": "native:nix@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 25,
+      "clean": 21,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0775
+     }
+    }
+   ]
+  },
+  "OASv2-json": {
+   "grammars": [
+    {
+     "lang": "native:json@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 52,
+      "clean": 48,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0081
+     }
+    }
+   ]
+  },
+  "OASv2-yaml": {
+   "grammars": [
+    {
+     "lang": "native:yaml@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 46,
+      "clean": 44,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3173
+     }
+    }
+   ]
+  },
+  "OASv3-json": {
+   "grammars": [
+    {
+     "lang": "native:json@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 52,
+      "clean": 48,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0081
+     }
+    }
+   ]
+  },
+  "OASv3-yaml": {
+   "grammars": [
+    {
+     "lang": "native:yaml@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 46,
+      "clean": 44,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3173
+     }
+    }
+   ]
+  },
+  "Object Data Instance Notation": {
+   "grammars": [
+    {
+     "lang": "native:odin@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 7,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0147
+     }
+    }
+   ]
+  },
+  "Objective-C": {
+   "grammars": [
+    {
+     "lang": "native:objc@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 56,
+      "clean": 40,
+      "within_1pct": 7,
+      "false_accept_rate": 0.0199
+     }
+    }
+   ]
+  },
+  "ObjectScript": {
+   "grammars": [
+    {
+     "lang": "native:abl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 32,
+      "clean": 25,
+      "within_1pct": 3,
+      "false_accept_rate": 0.015
+     }
+    },
+    {
+     "lang": "native:objectscript_routine@intersystems",
+     "verdict": "good",
+     "measured": {
+      "own_files": 37,
+      "clean": 27,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0116
+     }
+    }
+   ]
+  },
+  "OCaml": {
+   "grammars": [
+    {
+     "lang": "native:ocaml@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 29,
+      "clean": 27,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0698
+     }
+    },
+    {
+     "lang": "native:ocaml_interface@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 29,
+      "clean": 5,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0002
+     }
+    },
+    {
+     "lang": "native:ocamllex@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 29,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    },
+    {
+     "lang": "native:menhir@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 29,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Odin": {
+   "grammars": [
+    {
+     "lang": "native:odin@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 7,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0147
+     }
+    }
+   ]
+  },
+  "Open Policy Agent": {
+   "grammars": [
+    {
+     "lang": "native:rego@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0016
+     }
+    }
+   ]
+  },
+  "OpenCL": {
+   "grammars": [
+    {
+     "lang": "native:opencl@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0161
+     }
+    }
+   ]
+  },
+  "OpenEdge ABL": {
+   "grammars": [
+    {
+     "lang": "native:abl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 32,
+      "clean": 25,
+      "within_1pct": 3,
+      "false_accept_rate": 0.015
+     }
+    }
+   ]
+  },
+  "OpenRC runscript": {
+   "grammars": [
+    {
+     "lang": "native:bash@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 1,
+      "false_accept_rate": 0.1598
+     }
+    },
+    {
+     "lang": "native:zsh@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 2,
+      "false_accept_rate": 0.2238
+     }
+    }
+   ]
+  },
+  "OpenSCAD": {
+   "grammars": [
+    {
+     "lang": "native:openscad@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 24,
+      "clean": 23,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0032
+     }
+    }
+   ]
+  },
+  "Org": {
+   "grammars": [
+    {
+     "lang": "native:org@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.9865
+     }
+    }
+   ]
+  },
+  "Pascal": {
+   "grammars": [
+    {
+     "lang": "native:pascal@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 49,
+      "clean": 25,
+      "within_1pct": 7,
+      "false_accept_rate": 0.0027
+     }
+    }
+   ]
+  },
+  "Perl": {
+   "grammars": [
+    {
+     "lang": "native:perl@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 58,
+      "clean": 55,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0504
+     }
+    }
+   ]
+  },
+  "PHP": {
+   "grammars": [
+    {
+     "lang": "native:php@pack-2.1.0",
+     "verdict": "permissive",
+     "require": "(php_tag)",
+     "measured": {
+      "own_files": 48,
+      "clean": 45,
+      "within_1pct": 1,
+      "false_accept_rate": 0.9703
+     }
+    }
+   ]
+  },
+  "Pip Requirements": {
+   "grammars": [
+    {
+     "lang": "native:requirements@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0045
+     }
+    }
+   ]
+  },
+  "Pkl": {
+   "grammars": [
+    {
+     "lang": "native:pkl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0021
+     }
+    }
+   ]
+  },
+  "PlantUML": {
+   "grammars": [
+    {
+     "lang": "native:plantuml@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 7,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "PLpgSQL": {
+   "grammars": [
+    {
+     "lang": "native:postgres@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 65,
+      "clean": 31,
+      "within_1pct": 5,
+      "false_accept_rate": 0.001
+     }
+    }
+   ]
+  },
+  "PLSQL": {
+   "grammars": [
+    {
+     "lang": "native:tsql@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 16,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0028
+     }
+    }
+   ]
+  },
+  "po": {
+   "grammars": [
+    {
+     "lang": "native:po@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Pony": {
+   "grammars": [
+    {
+     "lang": "native:pony@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 33,
+      "clean": 30,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0019
+     }
+    }
+   ]
+  },
+  "Portable Game Notation": {
+   "grammars": [
+    {
+     "lang": "native:pgn@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0114
+     }
+    }
+   ]
+  },
+  "PostScript": {
+   "grammars": [
+    {
+     "lang": "native:postscript@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 18,
+      "clean": 18,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3186
+     }
+    }
+   ]
+  },
+  "PowerShell": {
+   "grammars": [
+    {
+     "lang": "native:powershell@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 29,
+      "clean": 20,
+      "within_1pct": 5,
+      "false_accept_rate": 0.1068
+     }
+    }
+   ]
+  },
+  "Prisma": {
+   "grammars": [
+    {
+     "lang": "native:prisma@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Prolog": {
+   "grammars": [
+    {
+     "lang": "native:prolog@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 32,
+      "clean": 16,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0022
+     }
+    }
+   ]
+  },
+  "Promela": {
+   "grammars": [
+    {
+     "lang": "native:promela@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 10,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0035
+     }
+    }
+   ]
+  },
+  "promql": {
+   "grammars": [
+    {
+     "lang": "native:promql@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0086
+     }
+    }
+   ]
+  },
+  "Protocol Buffer": {
+   "grammars": [
+    {
+     "lang": "native:proto@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Protocol Buffer Text Format": {
+   "grammars": [
+    {
+     "lang": "native:textproto@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "prql": {
+   "grammars": [
+    {
+     "lang": "native:prql@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "ptx": {
+   "grammars": [
+    {
+     "lang": "native:ptx@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "Public Key": {
+   "grammars": [
+    {
+     "lang": "native:pem@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 8,
+      "clean": 5,
+      "within_1pct": 2,
+      "false_accept_rate": 0.987
+     }
+    }
+   ]
+  },
+  "Pug": {
+   "grammars": [
+    {
+     "lang": "native:pug@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0643
+     }
+    }
+   ]
+  },
+  "Puppet": {
+   "grammars": [
+    {
+     "lang": "native:puppet@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 9,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0265
+     }
+    }
+   ]
+  },
+  "PureScript": {
+   "grammars": [
+    {
+     "lang": "native:purescript@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 26,
+      "clean": 17,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0031
+     }
+    }
+   ]
+  },
+  "Python": {
+   "grammars": [
+    {
+     "lang": "native:starlark@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 12,
+      "clean": 12,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0322
+     }
+    }
+   ]
+  },
+  "QML": {
+   "grammars": [
+    {
+     "lang": "native:qmljs@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 24,
+      "clean": 23,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0001
+     }
+    }
+   ]
+  },
+  "Quint": {
+   "grammars": [
+    {
+     "lang": "native:quint@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0019
+     }
+    }
+   ]
+  },
+  "R": {
+   "grammars": [
+    {
+     "lang": "native:r@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 39,
+      "clean": 36,
+      "within_1pct": 1,
+      "false_accept_rate": 0.134
+     }
+    }
+   ]
+  },
+  "Racket": {
+   "grammars": [
+    {
+     "lang": "native:racket@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 28,
+      "clean": 27,
+      "within_1pct": 0,
+      "false_accept_rate": 0.4521
+     }
+    }
+   ]
+  },
+  "RBS": {
+   "grammars": [
+    {
+     "lang": "native:rbs@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0054
+     }
+    }
+   ]
+  },
+  "Readline Config": {
+   "grammars": [
+    {
+     "lang": "native:readline@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0007
+     }
+    }
+   ]
+  },
+  "Reason": {
+   "grammars": [
+    {
+     "lang": "native:reason@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 18,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0257
+     }
+    }
+   ]
+  },
+  "Regular Expression": {
+   "grammars": [
+    {
+     "lang": "native:regex@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3174
+     }
+    }
+   ]
+  },
+  "ReScript": {
+   "grammars": [
+    {
+     "lang": "native:rescript@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 7,
+      "clean": 7,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0295
+     }
+    }
+   ]
+  },
+  "rest": {
+   "grammars": [
+    {
+     "lang": "native:rst@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.403
+     }
+    }
+   ]
+  },
+  "reStructuredText": {
+   "grammars": [
+    {
+     "lang": "native:rst@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.403
+     }
+    }
+   ]
+  },
+  "Rich Text Format": {
+   "grammars": [
+    {
+     "lang": "native:rtf@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "RobotFramework": {
+   "grammars": [
+    {
+     "lang": "native:robot@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Robots Exclusion Rules": {
+   "grammars": [
+    {
+     "lang": "native:robots_txt@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Roc": {
+   "grammars": [
+    {
+     "lang": "native:roc@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 6,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0723
+     }
+    }
+   ]
+  },
+  "RON": {
+   "grammars": [
+    {
+     "lang": "native:ron@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0162
+     }
+    }
+   ]
+  },
+  "RPGLE": {
+   "grammars": [
+    {
+     "lang": "native:ibmi_rpgle@ibmi",
+     "verdict": "near",
+     "measured": {
+      "own_files": 765,
+      "clean": 391,
+      "within_1pct": 146,
+      "false_accept_rate": 0.0172
+     }
+    },
+    {
+     "lang": "native:ibmi_rpg400@ibmi",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 765,
+      "clean": 761,
+      "within_1pct": 1,
+      "false_accept_rate": 0.9977
+     }
+    }
+   ]
+  },
+  "RPM Spec": {
+   "grammars": [
+    {
+     "lang": "native:rpmspec@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 4,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Ruby": {
+   "grammars": [
+    {
+     "lang": "native:ruby@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 75,
+      "clean": 69,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0891
+     }
+    }
+   ]
+  },
+  "s": {
+   "grammars": [
+    {
+     "lang": "native:r@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 39,
+      "clean": 36,
+      "within_1pct": 1,
+      "false_accept_rate": 0.134
+     }
+    }
+   ]
+  },
+  "Sage": {
+   "grammars": [
+    {
+     "lang": "native:starlark@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 12,
+      "clean": 12,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0322
+     }
+    }
+   ]
+  },
+  "SAS": {
+   "grammars": [
+    {
+     "lang": "native:sas@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 29,
+      "clean": 15,
+      "within_1pct": 9,
+      "false_accept_rate": 0.0746
+     }
+    }
+   ]
+  },
+  "Scala": {
+   "grammars": [
+    {
+     "lang": "native:scala@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 59,
+      "clean": 48,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0803
+     }
+    }
+   ]
+  },
+  "Scheme": {
+   "grammars": [
+    {
+     "lang": "native:scheme@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 35,
+      "clean": 31,
+      "within_1pct": 3,
+      "false_accept_rate": 0.2239
+     }
+    }
+   ]
+  },
+  "scm": {
+   "grammars": [
+    {
+     "lang": "native:scheme@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 35,
+      "clean": 31,
+      "within_1pct": 3,
+      "false_accept_rate": 0.2239
+     }
+    }
+   ]
+  },
+  "SCSS": {
+   "grammars": [
+    {
+     "lang": "native:scss@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 8,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0019
+     }
+    }
+   ]
+  },
+  "Shell": {
+   "grammars": [
+    {
+     "lang": "native:bash@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 1,
+      "false_accept_rate": 0.1598
+     }
+    },
+    {
+     "lang": "native:zsh@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 101,
+      "clean": 89,
+      "within_1pct": 2,
+      "false_accept_rate": 0.2238
+     }
+    }
+   ]
+  },
+  "ShellCheck Config": {
+   "grammars": [
+    {
+     "lang": "native:shellcheckrc@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Slang": {
+   "grammars": [
+    {
+     "lang": "native:slang@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 6,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.037
+     }
+    }
+   ]
+  },
+  "Slim": {
+   "grammars": [
+    {
+     "lang": "native:slim@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3898
+     }
+    }
+   ]
+  },
+  "Slint": {
+   "grammars": [
+    {
+     "lang": "native:slint@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Smali": {
+   "grammars": [
+    {
+     "lang": "native:smali@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 10,
+      "clean": 10,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Smalltalk": {
+   "grammars": [
+    {
+     "lang": "native:smalltalk@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 35,
+      "clean": 6,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0215
+     }
+    }
+   ]
+  },
+  "Smithy": {
+   "grammars": [
+    {
+     "lang": "native:smithy@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Snakemake": {
+   "grammars": [
+    {
+     "lang": "native:snakemake@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.037
+     }
+    }
+   ]
+  },
+  "Solidity": {
+   "grammars": [
+    {
+     "lang": "native:solidity@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0013
+     }
+    }
+   ]
+  },
+  "SourcePawn": {
+   "grammars": [
+    {
+     "lang": "native:sourcepawn@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 4,
+      "clean": 2,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0127
+     }
+    }
+   ]
+  },
+  "SPARQL": {
+   "grammars": [
+    {
+     "lang": "native:sparql@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 6,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "SQL": {
+   "grammars": [
+    {
+     "lang": "native:postgres@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 65,
+      "clean": 31,
+      "within_1pct": 5,
+      "false_accept_rate": 0.001
+     }
+    },
+    {
+     "lang": "native:sql@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 41,
+      "clean": 13,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0016
+     }
+    },
+    {
+     "lang": "native:sql_bigquery@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 41,
+      "clean": 10,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0022
+     }
+    }
+   ]
+  },
+  "SQLPL": {
+   "grammars": [
+    {
+     "lang": "native:tsql@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 16,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0028
+     }
+    }
+   ]
+  },
+  "Squirrel": {
+   "grammars": [
+    {
+     "lang": "native:squirrel@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 24,
+      "clean": 17,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0764
+     }
+    }
+   ]
+  },
+  "SSH Config": {
+   "grammars": [
+    {
+     "lang": "native:ssh_config@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 8,
+      "clean": 1,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0007
+     }
+    }
+   ]
+  },
+  "Stan": {
+   "grammars": [
+    {
+     "lang": "native:stan@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 7,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "Standard ML": {
+   "grammars": [
+    {
+     "lang": "native:sml@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 15,
+      "clean": 13,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0908
+     }
+    }
+   ]
+  },
+  "Starlark": {
+   "grammars": [
+    {
+     "lang": "native:starlark@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 12,
+      "clean": 12,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0322
+     }
+    }
+   ]
+  },
+  "StringTemplate": {
+   "grammars": [
+    {
+     "lang": "native:smalltalk@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 35,
+      "clean": 6,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0215
+     }
+    }
+   ]
+  },
+  "Svelte": {
+   "grammars": [
+    {
+     "lang": "native:svelte@pack-2.1.0",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.471
+     }
+    }
+   ]
+  },
+  "Sway": {
+   "grammars": [
+    {
+     "lang": "native:sway@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 5,
+      "clean": 3,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0054
+     }
+    }
+   ]
+  },
+  "Swift": {
+   "grammars": [
+    {
+     "lang": "native:swift@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 69,
+      "clean": 63,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0226
+     }
+    }
+   ]
+  },
+  "SystemVerilog": {
+   "grammars": [
+    {
+     "lang": "native:systemverilog@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 28,
+      "clean": 25,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0067
+     }
+    }
+   ]
+  },
+  "Tact": {
+   "grammars": [
+    {
+     "lang": "native:tact@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "tal": {
+   "grammars": [
+    {
+     "lang": "native:uxntal@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.016
+     }
+    }
+   ]
+  },
+  "Tape": {
+   "grammars": [
+    {
+     "lang": "native:vhs@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Tcl": {
+   "grammars": [
+    {
+     "lang": "native:tcl@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 331,
+      "clean": 311,
+      "within_1pct": 15,
+      "false_accept_rate": 0.194
+     }
+    }
+   ]
+  },
+  "Teal": {
+   "grammars": [
+    {
+     "lang": "native:teal@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0208
+     }
+    }
+   ]
+  },
+  "templ": {
+   "grammars": [
+    {
+     "lang": "native:templ@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0177
+     }
+    }
+   ]
+  },
+  "TeX": {
+   "grammars": [
+    {
+     "lang": "native:latex@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 16,
+      "clean": 12,
+      "within_1pct": 0,
+      "false_accept_rate": 0.5105
+     }
+    }
+   ]
+  },
+  "TF": {
+   "grammars": [
+    {
+     "lang": "native:hcl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 14,
+      "clean": 11,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0117
+     }
+    },
+    {
+     "lang": "native:terraform@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 14,
+      "clean": 11,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0117
+     }
+    }
+   ]
+  },
+  "Thrift": {
+   "grammars": [
+    {
+     "lang": "native:thrift@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0028
+     }
+    }
+   ]
+  },
+  "TLA": {
+   "grammars": [
+    {
+     "lang": "native:tlaplus@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 22,
+      "clean": 20,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "todotxt": {
+   "grammars": [
+    {
+     "lang": "native:todotxt@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.8537
+     }
+    }
+   ]
+  },
+  "TOML": {
+   "grammars": [
+    {
+     "lang": "native:toml@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 14,
+      "clean": 12,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0012
+     }
+    }
+   ]
+  },
+  "Tree-sitter Query": {
+   "grammars": [
+    {
+     "lang": "native:scheme@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 35,
+      "clean": 31,
+      "within_1pct": 3,
+      "false_accept_rate": 0.2239
+     }
+    }
+   ]
+  },
+  "TSQL": {
+   "grammars": [
+    {
+     "lang": "native:tsql@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 16,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0028
+     }
+    }
+   ]
+  },
+  "TSV": {
+   "grammars": [
+    {
+     "lang": "native:tsv@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9757
+     }
+    }
+   ]
+  },
+  "TSX": {
+   "grammars": [
+    {
+     "lang": "native:tsx@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 11,
+      "clean": 10,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0465
+     }
+    }
+   ]
+  },
+  "Turtle": {
+   "grammars": [
+    {
+     "lang": "native:turtle@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 4,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "Twig": {
+   "grammars": [
+    {
+     "lang": "native:twig@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9699
+     }
+    }
+   ]
+  },
+  "TypeScript": {
+   "grammars": [
+    {
+     "lang": "native:typescript@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 32,
+      "clean": 30,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0404
+     }
+    }
+   ]
+  },
+  "TypeSpec": {
+   "grammars": [
+    {
+     "lang": "native:typespec@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "typoscript": {
+   "grammars": [
+    {
+     "lang": "native:typoscript@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.009
+     }
+    }
+   ]
+  },
+  "Typst": {
+   "grammars": [
+    {
+     "lang": "native:typst@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3465
+     }
+    }
+   ]
+  },
+  "Uxntal": {
+   "grammars": [
+    {
+     "lang": "native:uxntal@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.016
+     }
+    }
+   ]
+  },
+  "V": {
+   "grammars": [
+    {
+     "lang": "native:verilog@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 43,
+      "clean": 24,
+      "within_1pct": 9,
+      "false_accept_rate": 0.0015
+     }
+    },
+    {
+     "lang": "native:v@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 11,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0461
+     }
+    },
+    {
+     "lang": "native:hdl@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 43,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Vala": {
+   "grammars": [
+    {
+     "lang": "native:vala@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 26,
+      "clean": 15,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0105
+     }
+    }
+   ]
+  },
+  "Vento": {
+   "grammars": [
+    {
+     "lang": "native:vento@pack-2.1.0",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9818
+     }
+    }
+   ]
+  },
+  "Verilog": {
+   "grammars": [
+    {
+     "lang": "native:verilog@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 43,
+      "clean": 24,
+      "within_1pct": 9,
+      "false_accept_rate": 0.0015
+     }
+    },
+    {
+     "lang": "native:v@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 11,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0461
+     }
+    },
+    {
+     "lang": "native:hdl@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 43,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "VHDL": {
+   "grammars": [
+    {
+     "lang": "native:vhdl@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 26,
+      "clean": 23,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0033
+     }
+    }
+   ]
+  },
+  "Vim Help File": {
+   "grammars": [
+    {
+     "lang": "native:vimdoc@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0689
+     }
+    }
+   ]
+  },
+  "Vim script": {
+   "grammars": [
+    {
+     "lang": "native:vim@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 37,
+      "clean": 23,
+      "within_1pct": 9,
+      "false_accept_rate": 0.1004
+     }
+    }
+   ]
+  },
+  "Vue": {
+   "grammars": [
+    {
+     "lang": "native:vue@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 6,
+      "clean": 6,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0159
+     }
+    }
+   ]
+  },
+  "WDL": {
+   "grammars": [
+    {
+     "lang": "native:wdl@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0014
+     }
+    }
+   ]
+  },
+  "WebAssembly": {
+   "grammars": [
+    {
+     "lang": "native:wast@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 8,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0002
+     }
+    },
+    {
+     "lang": "native:wat@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 3,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0002
+     }
+    }
+   ]
+  },
+  "WebAssembly Interface Type": {
+   "grammars": [
+    {
+     "lang": "native:wit@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "WGSL": {
+   "grammars": [
+    {
+     "lang": "native:wgsl@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0008
+     }
+    }
+   ]
+  },
+  "Wikitext": {
+   "grammars": [
+    {
+     "lang": "native:wikitext@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 4,
+      "clean": 2,
+      "within_1pct": 1,
+      "false_accept_rate": 0.4164
+     }
+    }
+   ]
+  },
+  "Wolfram Language": {
+   "grammars": [
+    {
+     "lang": "native:wolfram@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 36,
+      "clean": 10,
+      "within_1pct": 5,
+      "false_accept_rate": 0.0442
+     }
+    }
+   ]
+  },
+  "X PixMap": {
+   "grammars": [
+    {
+     "lang": "native:promela@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 10,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0035
+     }
+    }
+   ]
+  },
+  "XCompose": {
+   "grammars": [
+    {
+     "lang": "native:xcompose@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0007
+     }
+    }
+   ]
+  },
+  "XML": {
+   "grammars": [
+    {
+     "lang": "native:xml@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 171,
+      "clean": 163,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0123
+     }
+    }
+   ]
+  },
+  "xql": {
+   "grammars": [
+    {
+     "lang": "native:xquery@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 14,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0127
+     }
+    }
+   ]
+  },
+  "XQuery": {
+   "grammars": [
+    {
+     "lang": "native:xquery@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 14,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0127
+     }
+    }
+   ]
+  },
+  "YAML": {
+   "grammars": [
+    {
+     "lang": "native:yaml@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 46,
+      "clean": 44,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3173
+     }
+    }
+   ]
+  },
+  "YANG": {
+   "grammars": [
+    {
+     "lang": "native:yang@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "YARA": {
+   "grammars": [
+    {
+     "lang": "native:yara@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 4,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "Yul": {
+   "grammars": [
+    {
+     "lang": "native:yul@pack-2.1.0",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Zig": {
+   "grammars": [
+    {
+     "lang": "native:zig@pack-2.1.0",
+     "verdict": "good",
+     "measured": {
+      "own_files": 10,
+      "clean": 7,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0082
+     }
+    }
+   ]
+  }
+ }
+}

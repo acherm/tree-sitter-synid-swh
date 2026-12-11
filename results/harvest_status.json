@@ -1,0 +1,1329 @@
+[
+ {
+  "language": "barq",
+  "url": "https://github.com/barqlang/tree-sitter-barq",
+  "revision": "f065394ed8fb493a6993190d9be1bc3f93c0fc7c",
+  "status": "no committed parser"
+ },
+ {
+  "language": "bluespec",
+  "url": "https://github.com/panther03/tree-sitter-bluespec",
+  "revision": "cde372702a38b369ff9998ed9939f7f87840af68",
+  "status": "no committed parser"
+ },
+ {
+  "language": "ca65",
+  "url": "https://github.com/babasbot/tree-sitter-ca65",
+  "revision": "fe4d6ccb849c8bc42096f9855aba6dc7cdf5d270",
+  "status": "no committed parser"
+ },
+ {
+  "language": "carbon",
+  "url": "https://github.com/carbon-language/carbon-lang",
+  "revision": "b39a0f0c8c6a3e821160f693d4f5df1ed9d60a3d",
+  "status": "no committed parser"
+ },
+ {
+  "language": "cfhtml",
+  "url": "https://github.com/cfmleditor/tree-sitter-cfml",
+  "revision": null,
+  "status": "built",
+  "symbols": [
+   "cfquery",
+   "cfscript"
+  ]
+ },
+ {
+  "language": "cgsql",
+  "url": "https://github.com/ricomariani/tree-sitter-cgsql",
+  "revision": "a52fd004e5977b886b931a54b1bdcbd91101d862",
+  "status": "no committed parser"
+ },
+ {
+  "language": "cpp2",
+  "url": "https://github.com/tsoj/tree-sitter-cpp2",
+  "revision": null,
+  "status": "built",
+  "symbols": [
+   "cpp2",
+   "help"
+  ]
+ },
+ {
+  "language": "djot_inline",
+  "url": "https://github.com/treeman/tree-sitter-djot",
+  "revision": "5e654beb9437e832490d07b4c4128c887a10269d",
+  "status": "built",
+  "symbols": [
+   "djot_inline"
+  ]
+ },
+ {
+  "language": "dune",
+  "url": "https://github.com/emillon/tree-sitter-dune",
+  "revision": "209dc5de55f58c12dbccf021410b3430e55d44d0",
+  "status": "no committed parser"
+ },
+ {
+  "language": "effekt",
+  "url": "https://github.com/leonfuss/tree-sitter-effekt",
+  "revision": "edc8e8bdbf7b2a5a1e9e2514e2d9018cd2dbac80",
+  "status": "built",
+  "symbols": [
+   "effekt"
+  ]
+ },
+ {
+  "language": "epics_cmd",
+  "url": "https://github.com/epics-extensions/tree-sitter-epics",
+  "revision": "971a7f53d7f784d583ad1675a11315cb9c5177f6",
+  "status": "built",
+  "symbols": [
+   "epics_db",
+   "epics_cmd",
+   "epics_msi_template",
+   "streamdevice_proto",
+   "epics_msi_substitution"
+  ]
+ },
+ {
+  "language": "epics_db",
+  "url": "https://github.com/epics-extensions/tree-sitter-epics",
+  "revision": "971a7f53d7f784d583ad1675a11315cb9c5177f6",
+  "status": "built",
+  "symbols": [
+   "epics_db",
+   "epics_cmd",
+   "epics_msi_template",
+   "streamdevice_proto",
+   "epics_msi_substitution"
+  ]
+ },
+ {
+  "language": "epics_msi_substitution",
+  "url": "https://github.com/epics-extensions/tree-sitter-epics",
+  "revision": "971a7f53d7f784d583ad1675a11315cb9c5177f6",
+  "status": "built",
+  "symbols": [
+   "epics_db",
+   "epics_cmd",
+   "epics_msi_template",
+   "streamdevice_proto",
+   "epics_msi_substitution"
+  ]
+ },
+ {
+  "language": "epics_msi_template",
+  "url": "https://github.com/epics-extensions/tree-sitter-epics",
+  "revision": "971a7f53d7f784d583ad1675a11315cb9c5177f6",
+  "status": "built",
+  "symbols": [
+   "epics_cmd",
+   "epics_msi_template",
+   "streamdevice_proto",
+   "epics_msi_substitution"
+  ]
+ },
+ {
+  "language": "factor",
+  "url": "https://github.com/erochest/tree-sitter-factor",
+  "revision": "554d8b705df61864eb41a0ecf3741e94eb9f0c54",
+  "status": "built",
+  "symbols": [
+   "factor"
+  ]
+ },
+ {
+  "language": "familymarkup",
+  "url": "https://github.com/redexp/tree-sitter-familymarkup",
+  "revision": "8c092d1f0243f9d4cda184826120852a855b08d9",
+  "status": "built",
+  "symbols": [
+   "familymarkup"
+  ]
+ },
+ {
+  "language": "fastbuild",
+  "url": "https://github.com/pinbraerts/tree-sitter-fastbuild",
+  "revision": "45ed66266574f35511c7bd461bc777c07933cabf",
+  "status": "built",
+  "symbols": [
+   "fastbuild"
+  ]
+ },
+ {
+  "language": "fe",
+  "url": "https://github.com/fe-lang/tree-sitter-fe",
+  "revision": "0c43c601f6abdb69e13b260b45b77c6c63fa4e7a",
+  "status": "built",
+  "symbols": [
+   "fe"
+  ]
+ },
+ {
+  "language": "fin",
+  "url": "https://github.com/fin-org/tree-sitter-fin",
+  "revision": "33a570c1fd5118b0c00137b143d0e7e0e184bdef",
+  "status": "built",
+  "symbols": [
+   "fin"
+  ]
+ },
+ {
+  "language": "flamingo",
+  "url": "https://github.com/inobulles/tree-sitter-flamingo",
+  "revision": "7995d7d8002d262c86f630e929dfeefc1a0ff07b",
+  "status": "built",
+  "symbols": [
+   "flamingo"
+  ]
+ },
+ {
+  "language": "fluentbit",
+  "url": "https://github.com/sh-cho/tree-sitter-fluentbit",
+  "revision": "97a49fa6619565d2d41dea89de6732c9a955fae8",
+  "status": "built",
+  "symbols": [
+   "fluentbit"
+  ]
+ },
+ {
+  "language": "frostlang",
+  "url": "https://github.com/oriollinan/tree-sitter-frostlang",
+  "revision": "18c3655a316df137f1ff97b2c7a36bfe584d0393",
+  "status": "built",
+  "symbols": [
+   "frostlang"
+  ]
+ },
+ {
+  "language": "fsh",
+  "url": "https://github.com/mgramigna/tree-sitter-fsh",
+  "revision": "fad2e175099a45efbc98f000cc196d3674cc45e0",
+  "status": "built",
+  "symbols": [
+   "fsh"
+  ]
+ },
+ {
+  "language": "gab",
+  "url": "https://github.com/TeddyRandby/tree-sitter-gab",
+  "revision": "e7c0b3a98e03e0606a266950d468af6a33be6716",
+  "status": "built",
+  "symbols": [
+   "gab"
+  ]
+ },
+ {
+  "language": "galvan",
+  "url": "https://github.com/antoniusnaumann/tree-sitter-galvan",
+  "revision": "18cc0d198f338c518a41745d87736411081eb1ea",
+  "status": "built",
+  "symbols": [
+   "galvan"
+  ]
+ },
+ {
+  "language": "gemfilelock",
+  "url": "https://github.com/fluidattacks/tree-sitter-gemfilelock",
+  "revision": "a0c57ba1edbe39ec0327838995d104aab2ed16c3",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/fluidattacks/tree-sitter-gemfilelock/' not found"
+ },
+ {
+  "language": "glimmer_javascript",
+  "url": "https://github.com/NullVoxPopuli/tree-sitter-glimmer-javascript",
+  "revision": "babba3fc0c822a633261ce9e96a4d7986050eb0c",
+  "status": "built",
+  "symbols": [
+   "glimmer_javascript"
+  ]
+ },
+ {
+  "language": "glimmer_typescript",
+  "url": "https://github.com/NullVoxPopuli/tree-sitter-glimmer-typescript",
+  "revision": "12d98944c1d5077b957cbdb90d663a7c4d50118c",
+  "status": "built",
+  "symbols": [
+   "glimmer_typescript"
+  ]
+ },
+ {
+  "language": "glint",
+  "url": "https://github.com/LensPlaysGames/tree-sitter-glint",
+  "revision": "c6cf1fb6479f4412bd390aa3366a57f9cd0d67cd",
+  "status": "built",
+  "symbols": [
+   "glint"
+  ]
+ },
+ {
+  "language": "gobra",
+  "url": "https://github.com/HSMF/tree-sitter-gobra",
+  "revision": "fc0d8be6169ef296b031e65a8d9ebcad6a974cdf",
+  "status": "built",
+  "symbols": [
+   "gobra"
+  ]
+ },
+ {
+  "language": "gooscript",
+  "url": "https://github.com/bishan-batel/tree-sitter-gooscript",
+  "revision": "56edb211944f955bf7325384f036feb5a688614c",
+  "status": "built",
+  "symbols": [
+   "gooscript"
+  ]
+ },
+ {
+  "language": "gram",
+  "url": "https://github.com/gram-data/tree-sitter-gram",
+  "revision": "8a4b2837c00a5af745354b9cbd5bb3e32ddf3388",
+  "status": "built",
+  "symbols": [
+   "gram"
+  ]
+ },
+ {
+  "language": "gritql",
+  "url": "https://github.com/getgrit/tree-sitter-gritql",
+  "revision": "f9d98660bd7ae78c9211cb52e295bcd6531a8121",
+  "status": "built",
+  "symbols": [
+   "gritql"
+  ]
+ },
+ {
+  "language": "helm",
+  "url": "https://github.com/ngalaiko/tree-sitter-go-template",
+  "revision": "5f19a36bb1eebb30454e277b222b278ceafed0dd",
+  "status": "built",
+  "symbols": [
+   "helm"
+  ]
+ },
+ {
+  "language": "hl7",
+  "url": "https://github.com/hamaluik/tree-sitter-hl7",
+  "revision": "420753abfe3873ec9e31b0c9640741756671292c",
+  "status": "built",
+  "symbols": [
+   "hl7"
+  ]
+ },
+ {
+  "language": "hlsplaylist",
+  "url": "https://github.com/Freed-Wu/tree-sitter-hlsplaylist",
+  "revision": "3bfda9271e3adb08d35f47a2102fe957009e1c55",
+  "status": "built",
+  "symbols": [
+   "hlsplaylist"
+  ]
+ },
+ {
+  "language": "htmlaskama",
+  "url": "https://github.com/juliamertz/tree-sitter-htmlaskama",
+  "revision": "d5b082de842b19ba290cb1796674377bda57a76f",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/juliamertz/tree-sitter-htmlaskama/' not found"
+ },
+ {
+  "language": "http2",
+  "url": "https://github.com/rstcruzo/tree-sitter-http2",
+  "revision": "82bca7f0d12a850da674b339be79b77fd7303b88",
+  "status": "built",
+  "symbols": [
+   "http2"
+  ]
+ },
+ {
+  "language": "hungarian",
+  "url": "https://github.com/jpt13653903/tree-sitter-hungarian",
+  "revision": "9e0092bfae9d9dfc44e91ea4220b5ff068a1d4cb",
+  "status": "built",
+  "symbols": [
+   "hungarian"
+  ]
+ },
+ {
+  "language": "hy",
+  "url": "https://github.com/MinmusxMinmus/tree-sitter-hy",
+  "revision": "384ac9ad1a795b835d98a99d40db04a5f99b95e7",
+  "status": "built",
+  "symbols": [
+   "hy"
+  ]
+ },
+ {
+  "language": "hygen_template",
+  "url": "https://github.com/Hdoc1509/tree-sitter-hygen-template",
+  "revision": "247782ae40c726d4416bebb8e85fd2f250d8247f",
+  "status": "built",
+  "symbols": [
+   "hygen_template"
+  ]
+ },
+ {
+  "language": "hylo",
+  "url": "https://github.com/natsukagami/tree-sitter-hylo",
+  "revision": "494cbdff0d13cbc67348316af2efa0286dbddf6f",
+  "status": "built",
+  "symbols": [
+   "hylo"
+  ]
+ },
+ {
+  "language": "i3config",
+  "url": "https://github.com/abdellatif-temsamani/tree-sitter-i3config",
+  "revision": "9015225204774ec16ae9679b0fa465fa55d1c336",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/abdellatif-temsamani/tree-sitter-i3config/' not found"
+ },
+ {
+  "language": "ignis",
+  "url": "https://github.com/Ignis-lang/tree-sitter-ignis",
+  "revision": "b071a650ca0dca29723693e7e0be04581c61cd4b",
+  "status": "built",
+  "symbols": [
+   "ignis"
+  ]
+ },
+ {
+  "language": "ink",
+  "url": "https://github.com/wldmr/tree-sitter-ink",
+  "revision": "f632cbc87cb7b4790fd9289784d787b3ba727839",
+  "status": "built",
+  "symbols": [
+   "ink"
+  ]
+ },
+ {
+  "language": "inko",
+  "url": "https://github.com/inko-lang/tree-sitter-inko",
+  "revision": "f58a87ac4dc6a7955c64c9e4408fbd693e804686",
+  "status": "built",
+  "symbols": [
+   "inko"
+  ]
+ },
+ {
+  "language": "integerbasic",
+  "url": "https://github.com/dfgordon/tree-sitter-integerbasic",
+  "revision": "59d0c5f61e9c352584f378109cf364e68490c82e",
+  "status": "built",
+  "symbols": [
+   "integerbasic"
+  ]
+ },
+ {
+  "language": "ipkg",
+  "url": "https://github.com/srghma/tree-sitter-ipkg",
+  "revision": "8d3e9782f2d091d0cd39c13bfb3068db0c675960",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/srghma/tree-sitter-ipkg/' not found"
+ },
+ {
+  "language": "jasmin",
+  "url": "https://github.com/y4cer/tree-sitter-jasmin",
+  "revision": "1639ed2eeaa3364f6df47bad4e3fc946ffc55a67",
+  "status": "built",
+  "symbols": [
+   "jasmin"
+  ]
+ },
+ {
+  "language": "jinja",
+  "url": "https://github.com/cathaysia/tree-sitter-jinja2",
+  "revision": "9af6ce9380fabd3d5b19d0254b8c8936e879c471",
+  "status": "built",
+  "symbols": [
+   "jinja",
+   "jinja_inline"
+  ]
+ },
+ {
+  "language": "jinja_inline",
+  "url": "https://github.com/cathaysia/tree-sitter-jinja2",
+  "revision": "9af6ce9380fabd3d5b19d0254b8c8936e879c471",
+  "status": "built",
+  "symbols": [
+   "jinja_inline"
+  ]
+ },
+ {
+  "language": "jsonc",
+  "url": "https://gitlab.com/WhyNotHugo/tree-sitter-jsonc",
+  "revision": "02b01653c8a1c198ae7287d566efa86a135b30d5",
+  "status": "built",
+  "symbols": [
+   "jsonc"
+  ]
+ },
+ {
+  "language": "jule",
+  "url": "https://github.com/TheLooped/tree-sitter-jule",
+  "revision": "fd932ed8524d7dbcbb84c885f13e84b241f49c04",
+  "status": "built",
+  "symbols": [
+   "jule"
+  ]
+ },
+ {
+  "language": "kamailio_cfg",
+  "url": "https://github.com/IbrahimShahzad/tree-sitter-kamailio-cfg",
+  "revision": "2d2db9d1780a23ae15457d1d3b10ed3bd1e7c358",
+  "status": "built",
+  "symbols": [
+   "kamailio_cfg"
+  ]
+ },
+ {
+  "language": "kanshi",
+  "url": "https://github.com/marcelarie/tree-sitter-kanshi",
+  "revision": "14826e4c4b034efb0850c27562860822cd34610e",
+  "status": "built",
+  "symbols": [
+   "kanshi"
+  ]
+ },
+ {
+  "language": "kappa",
+  "url": "https://github.com/Spyderisk/tree-sitter-kappa",
+  "revision": "45fcd46d3769f45421c2a5d9651bf8621de8ff86",
+  "status": "built",
+  "symbols": [
+   "kappa"
+  ]
+ },
+ {
+  "language": "koan",
+  "url": "https://github.com/TogarashiPepper/tree-sitter-koan",
+  "revision": "3f097e5c54a41bd64e5af877516d1fab7fdc6b80",
+  "status": "built",
+  "symbols": [
+   "koan"
+  ]
+ },
+ {
+  "language": "kon",
+  "url": "https://github.com/akonwi/tree-sitter-kon",
+  "revision": "0e907dcd099358087c44e6b0e96d882fa9ab049a",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/akonwi/tree-sitter-kon/' not found"
+ },
+ {
+  "language": "kos",
+  "url": "https://github.com/kos-lang/tree-sitter-kos",
+  "revision": "eff4e8a6e3b5ac283b17fa8df5a67f6e024b4150",
+  "status": "built",
+  "symbols": [
+   "kos"
+  ]
+ },
+ {
+  "language": "lart",
+  "url": "https://github.com/frefolli/tree-sitter-lart",
+  "revision": "b9237791d284bfd9a578bad47832d05db695a505",
+  "status": "built",
+  "symbols": [
+   "lart"
+  ]
+ },
+ {
+  "language": "lat",
+  "url": "https://github.com/vilarfg/tree-sitter-lat",
+  "revision": "b6f2b459884252c9a4110c4258865dd62b1aa151",
+  "status": "built",
+  "symbols": [
+   "lat"
+  ]
+ },
+ {
+  "language": "latte",
+  "url": "https://github.com/daun/tree-sitter-latte",
+  "revision": "721a5023a4e53457ea1ff6b0b700787dac420f30",
+  "status": "built",
+  "symbols": [
+   "latte"
+  ]
+ },
+ {
+  "language": "ldg",
+  "url": "https://github.com/lesserfish/tree-sitter-ldg",
+  "revision": "9966830abfd4e040bcbc95e5d2a4370197db5dcc",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/lesserfish/tree-sitter-ldg/' not found"
+ },
+ {
+  "language": "lilypond",
+  "url": "https://github.com/nwhetsell/tree-sitter-lilypond",
+  "revision": "c24ae14502e119222816620564f59ef116726129",
+  "status": "built",
+  "symbols": [
+   "lilypond"
+  ]
+ },
+ {
+  "language": "lilypond_scheme",
+  "url": "https://github.com/nwhetsell/tree-sitter-lilypond-scheme",
+  "revision": "adaeff343863ffd697f204a8715f035dbf216a38",
+  "status": "built",
+  "symbols": [
+   "lilypond_scheme"
+  ]
+ },
+ {
+  "language": "liquidsoap",
+  "url": "https://github.com/savonet/tree-sitter-liquidsoap",
+  "revision": "68e6b247c880d1521f7b454663fb3735609eacf2",
+  "status": "built",
+  "symbols": [
+   "liquidsoap"
+  ]
+ },
+ {
+  "language": "lithia",
+  "url": "https://github.com/vknabel/tree-sitter-lithia",
+  "revision": "de4a310cbabdb67fe4c106116006c386ab6b5896",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/vknabel/tree-sitter-lithia/' not found"
+ },
+ {
+  "language": "lookml",
+  "url": "https://github.com/aclementev/tree-sitter-lookml",
+  "revision": "7b66b2d0bc502bda45f614cc00a46faa0f690291",
+  "status": "no committed parser"
+ },
+ {
+  "language": "lox",
+  "url": "https://github.com/marcuscaisey/lox",
+  "revision": "9017228884111d9c17b0bb92d094d19e429cd5f1",
+  "status": "built",
+  "symbols": [
+   "lox"
+  ]
+ },
+ {
+  "language": "mandbconfig",
+  "url": "https://github.com/TornaxO7/tree-sitter-man-db-config",
+  "revision": "d6eb82027c355e70f8186a47d17e6afd97fc7c81",
+  "status": "no committed parser"
+ },
+ {
+  "language": "marte",
+  "url": "https://github.com/andretun/tree-sitter-marte",
+  "revision": "72f5ad69f7352b2643fd3239b3f270236780c751",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/andretun/tree-sitter-marte/' not found"
+ },
+ {
+  "language": "mcfuncx",
+  "url": "https://github.com/PFiS1737/tree-sitter-mcfuncx",
+  "revision": "ebbf6d87ae8d70f4b691ccffc1ce8acb313ab831",
+  "status": "built",
+  "symbols": [
+   "mcfuncx"
+  ]
+ },
+ {
+  "language": "merlin6502",
+  "url": "https://github.com/dfgordon/tree-sitter-merlin6502",
+  "revision": "c46aab78ce10d0335e1f59b0139af00bbe6b42c4",
+  "status": "built",
+  "symbols": [
+   "merlin6502"
+  ]
+ },
+ {
+  "language": "mips",
+  "url": "https://github.com/omeyenburg/tree-sitter-mips",
+  "revision": "a21f319b967e713b5c3a5ef96ae9a6481912baa7",
+  "status": "built",
+  "symbols": [
+   "mips"
+  ]
+ },
+ {
+  "language": "modelica",
+  "url": "https://github.com/modelicahub/tree-sitter-modelica",
+  "revision": "cf20fb1e68401d1c18825b82802101b3ad1d3f3b",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/modelicahub/tree-sitter-modelica/' not found"
+ },
+ {
+  "language": "moonscript",
+  "url": "https://github.com/kmafeni04/tree-sitter-moonscript",
+  "revision": "7c594e6501f046c52250e17095a1cf925069b4af",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/kmafeni04/tree-sitter-moonscript/' not found"
+ },
+ {
+  "language": "move_on_aptos",
+  "url": "https://github.com/aptos-labs/tree-sitter-move-on-aptos",
+  "revision": "c820eb4716e16393fa10f6a800ec00d506e22c34",
+  "status": "built",
+  "symbols": [
+   "move_on_aptos"
+  ]
+ },
+ {
+  "language": "mustache",
+  "url": "https://github.com/TheLeoP/tree-sitter-mustache",
+  "revision": "c59d74305c870acc8817c3b23258fad96647c914",
+  "status": "built",
+  "symbols": [
+   "mustache"
+  ]
+ },
+ {
+  "language": "muttrc",
+  "url": "https://github.com/neomutt/tree-sitter-muttrc",
+  "revision": "173b0ab53a9c07962c9777189c4c70e90f1c1837",
+  "status": "built",
+  "symbols": [
+   "muttrc"
+  ]
+ },
+ {
+  "language": "mxml",
+  "url": "https://github.com/AmigaAbattoir/tree-sitter-mxml",
+  "revision": "fa4e0d1f0a0c35de3d03825d443897316cbc4cc9",
+  "status": "built",
+  "symbols": [
+   "mxml"
+  ]
+ },
+ {
+  "language": "mylang",
+  "url": "https://github.com/marc9622/tree-sitter-mylang",
+  "revision": "72bbf026b26e08aa283984f197ebd9febc394b93",
+  "status": "built",
+  "symbols": [
+   "mylang"
+  ]
+ },
+ {
+  "language": "nelua",
+  "url": "https://github.com/kmafeni04/tree-sitter-nelua",
+  "revision": "74dcbf15925abcc47e9152bd0e33e002fec5610b",
+  "status": "built",
+  "symbols": [
+   "nelua",
+   "corpus"
+  ]
+ },
+ {
+  "language": "nesfab",
+  "url": "https://github.com/hnd2/tree-sitter-nesfab",
+  "revision": "07fc0f4204510b3522654f3f5fdf62f250c7094d",
+  "status": "built",
+  "symbols": [
+   "nesfab"
+  ]
+ },
+ {
+  "language": "nftables",
+  "url": "https://github.com/EinYakAmNil/tree-sitter-nftables",
+  "revision": "5c76278e9b26d6d8b779ced7cb4f481540841705",
+  "status": "built",
+  "symbols": [
+   "nftables"
+  ]
+ },
+ {
+  "language": "note",
+  "url": "https://github.com/gsuuon/tree-sitter-note",
+  "revision": "ab5aecbfe639213817f7d8f49633ba8aa97343cf",
+  "status": "built",
+  "symbols": [
+   "note"
+  ]
+ },
+ {
+  "language": "nu",
+  "url": "https://github.com/nushell/tree-sitter-nu",
+  "revision": "b64f0d1c93a76d167fabb01271905f0d18c5f10c",
+  "status": "built",
+  "symbols": [
+   "nu"
+  ]
+ },
+ {
+  "language": "objdump",
+  "url": "https://github.com/ColinKennedy/tree-sitter-objdump",
+  "revision": "28d3b2e25a0b1881d1b47ed1924ca276c7003d45",
+  "status": "built",
+  "symbols": [
+   "objdump"
+  ]
+ },
+ {
+  "language": "ott",
+  "url": "https://github.com/armonjam/tree-sitter-ott",
+  "revision": "67df80de360e04efde264508ec496916e3ddbd4c",
+  "status": "built",
+  "symbols": [
+   "ott"
+  ]
+ },
+ {
+  "language": "pact",
+  "url": "https://github.com/kadena-community/tree-sitter-pact",
+  "revision": "f590bf2e43722fc81a8fc21a0370161739cda08f",
+  "status": "built",
+  "symbols": [
+   "pact"
+  ]
+ },
+ {
+  "language": "pdxinfo",
+  "url": "https://github.com/notpeter/tree-sitter-pdxinfo",
+  "revision": "f53aa27c0f93c0b89367894c8858528cf0b85e81",
+  "status": "built",
+  "symbols": [
+   "pdxinfo"
+  ]
+ },
+ {
+  "language": "perm",
+  "url": "https://github.com/theoriginalstove/tree-sitter-perm",
+  "revision": "15ee7b35e22f6ffae1b16f687acfb05eaa5eb60f",
+  "status": "built",
+  "symbols": [
+   "perm"
+  ]
+ },
+ {
+  "language": "php_only",
+  "url": "https://github.com/tree-sitter/tree-sitter-php",
+  "revision": "b2278dbac9d58b02653fe6a8530ccebc492e4ed4",
+  "status": "built",
+  "symbols": [
+   "php_only"
+  ]
+ },
+ {
+  "language": "pic",
+  "url": "https://github.com/smoeding/tree-sitter-pic",
+  "revision": "f8412a1a4fe20f85c07e74e4b3e75e5cc7333b1d",
+  "status": "built",
+  "symbols": [
+   "pic"
+  ]
+ },
+ {
+  "language": "pint",
+  "url": "https://github.com/essential-contributions/tree-sitter-pint",
+  "revision": "a2d3385c863765a6c94d0945482d91313d9ebee8",
+  "status": "built",
+  "symbols": [
+   "pint"
+  ]
+ },
+ {
+  "language": "pioasm",
+  "url": "https://github.com/leo60228/tree-sitter-pioasm",
+  "revision": "afece58efdb30440bddd151ef1347fa8d6f744a9",
+  "status": "built",
+  "symbols": [
+   "pioasm"
+  ]
+ },
+ {
+  "language": "pod",
+  "url": "https://github.com/tree-sitter-perl/tree-sitter-pod",
+  "revision": "71244084e61c9bb17b1730caefc232dd981b45c4",
+  "status": "no committed parser"
+ },
+ {
+  "language": "poweron",
+  "url": "https://github.com/phileagleson/tree-sitter-poweron",
+  "revision": "e82ab78f232c24e577e63fe348ed3c55566524a3",
+  "status": "no committed parser"
+ },
+ {
+  "language": "problog",
+  "url": "https://codeberg.org/foxy/tree-sitter-prolog",
+  "revision": "d8d415f6a1cf80ca138524bcc395810b176d40fa",
+  "status": "built",
+  "symbols": [
+   "problog"
+  ]
+ },
+ {
+  "language": "proxima",
+  "url": "https://github.com/vistormu/tree-sitter-proxima",
+  "revision": "38738f3394b21d252c387c302596ea97517efe7e",
+  "status": "built",
+  "symbols": [
+   "proxima"
+  ]
+ },
+ {
+  "language": "pyrope",
+  "url": "https://github.com/masc-ucsc/tree-sitter-pyrope",
+  "revision": "75ac0fb6577a5e0698722d9b1510c78741d389e3",
+  "status": "built",
+  "symbols": [
+   "pyrope"
+  ]
+ },
+ {
+  "language": "qbe",
+  "url": "https://github.com/bitterbloom/tree-sitter-qbe",
+  "revision": "20d1d194ee81c1a08d6681919d3cf09656c83b83",
+  "status": "built",
+  "symbols": [
+   "qbe"
+  ]
+ },
+ {
+  "language": "quakec",
+  "url": "https://github.com/vkazanov/tree-sitter-quakec",
+  "revision": "268be403609e944a45e5620c49cbbd6683b7f676",
+  "status": "built",
+  "symbols": [
+   "quakec"
+  ]
+ },
+ {
+  "language": "ralph",
+  "url": "https://github.com/alephium/tree-sitter-ralph",
+  "revision": "f6d81bf7a4599c77388035439cf5801cd461ff77",
+  "status": "built",
+  "symbols": [
+   "ralph"
+  ]
+ },
+ {
+  "language": "rcl",
+  "url": "https://github.com/rcl-lang/tree-sitter-rcl",
+  "revision": "e371920de7d1921a4ac9c6d78bd74ea3e94dfade",
+  "status": "built",
+  "symbols": [
+   "rcl"
+  ]
+ },
+ {
+  "language": "risor",
+  "url": "https://github.com/applejag/tree-sitter-risor",
+  "revision": "bec6f2e385597d0cae55b38f54515eee5f0ebffd",
+  "status": "built",
+  "symbols": [
+   "risor"
+  ]
+ },
+ {
+  "language": "rnoweb",
+  "url": "https://github.com/bamonroe/tree-sitter-rnoweb",
+  "revision": "1a74dc0ed731ad07db39f063e2c5a6fe528cae7f",
+  "status": "built",
+  "symbols": [
+   "rnoweb"
+  ]
+ },
+ {
+  "language": "robots",
+  "url": "https://github.com/opa-oz/tree-sitter-robots-txt",
+  "revision": "8e3a4205b76236bb6dbebdbee5afc262ce38bb62",
+  "status": "built",
+  "symbols": [
+   "robots"
+  ]
+ },
+ {
+  "language": "rstml",
+  "url": "https://github.com/rayliwell/tree-sitter-rstml",
+  "revision": "2d4c2bc84a40d99a4e099ff7c6cf7f1bc5dc7806",
+  "status": "built",
+  "symbols": [
+   "rstml",
+   "rust_with_rstml"
+  ]
+ },
+ {
+  "language": "rsx",
+  "url": "https://github.com/guobin211/tree-sitter-rsx",
+  "revision": "d1436a2dd7f70404c2f791437e1ed23b1809a975",
+  "status": "built",
+  "symbols": [
+   "rsx"
+  ]
+ },
+ {
+  "language": "runescript",
+  "url": "https://github.com/2004Scape/tree-sitter-runescript",
+  "revision": "cf85bbd5da0c5ad243301d889c7f84d790a4cae4",
+  "status": "built",
+  "symbols": [
+   "runescript"
+  ]
+ },
+ {
+  "language": "rust_with_rstml",
+  "url": "https://github.com/rayliwell/tree-sitter-rstml",
+  "revision": "2d4c2bc84a40d99a4e099ff7c6cf7f1bc5dc7806",
+  "status": "built",
+  "symbols": [
+   "rstml",
+   "rust_with_rstml"
+  ]
+ },
+ {
+  "language": "sage",
+  "url": "https://github.com/havarddj/tree-sitter-sage",
+  "revision": "de002c5abf9e14bf92a643b4af9057d0ceb612a5",
+  "status": "built",
+  "symbols": [
+   "sage"
+  ]
+ },
+ {
+  "language": "sdml",
+  "url": "https://github.com/sdm-lang/tree-sitter-sdml",
+  "revision": "83d68b835a99fe424da3cf613670523be36be1f7",
+  "status": "built",
+  "symbols": [
+   "sdml"
+  ]
+ },
+ {
+  "language": "shosts",
+  "url": "https://github.com/Smart-Hosts/tree-sitter-shosts",
+  "revision": "0b62b6e0fddb6ee7ac6940bbc967fa1956233c60",
+  "status": "built",
+  "symbols": [
+   "shosts"
+  ]
+ },
+ {
+  "language": "simula",
+  "url": "https://github.com/eirslett/tree-sitter-simula",
+  "revision": "9d91a20228d1bc6490f6723028cab97d03964fa6",
+  "status": "built",
+  "symbols": [
+   "simula"
+  ]
+ },
+ {
+  "language": "sincere",
+  "url": "https://github.com/vincentvanecchi/tree-sitter-sincere",
+  "revision": "4b64be244a64a2362740b3d83d74517f15ebc16d",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/vincentvanecchi/tree-sitter-sincere/' not found"
+ },
+ {
+  "language": "smith",
+  "url": "https://github.com/smith-lang/tree-sitter-smith",
+  "revision": "4cb3b1dac67ea9ef2f2acac4e6f25ed912f7a745",
+  "status": "fetch failed",
+  "detail": "remote: Repository not found.\nfatal: repository 'https://github.com/smith-lang/tree-sitter-smith/' not found"
+ },
+ {
+  "language": "sol",
+  "url": "https://github.com/mrpedrobraga/tree-sitter-sol",
+  "revision": "239ef18506e222955783218c7d9914b5dac62e7a",
+  "status": "built",
+  "symbols": [
+   "sol"
+  ]
+ },
+ {
+  "language": "sop",
+  "url": "https://github.com/idjoo/tree-sitter-sop",
+  "revision": "b0675f7aa3b3e57e7322cffc3dd3a73701096677",
+  "status": "built",
+  "symbols": [
+   "sop"
+  ]
+ },
+ {
+  "language": "spicy",
+  "url": "https://github.com/bbannier/tree-sitter-spicy",
+  "revision": "62280c1ef958b2f65f28f2d45d509c3cf9363892",
+  "status": "built",
+  "symbols": [
+   "spicy"
+  ]
+ },
+ {
+  "language": "sqlite",
+  "url": "https://github.com/johndoe-o/tree-sitter-sqlite",
+  "revision": "f9e7a2b3144bab5aca777606415a06f44f8d8aa2",
+  "status": "built",
+  "symbols": [
+   "sqlite"
+  ]
+ },
+ {
+  "language": "ssh_client_config",
+  "url": "https://github.com/metio/tree-sitter-ssh-client-config",
+  "revision": "b49a2286a25a114804e77d38f6ad8864a5dbc80b",
+  "status": "built",
+  "symbols": [
+   "ssh_client_config"
+  ]
+ },
+ {
+  "language": "streamdevice_proto",
+  "url": "https://github.com/epics-extensions/tree-sitter-epics",
+  "revision": "971a7f53d7f784d583ad1675a11315cb9c5177f6",
+  "status": "already known",
+  "symbols": []
+ },
+ {
+  "language": "structurizr",
+  "url": "https://github.com/josteink/tree-sitter-structurizr",
+  "revision": "f4e73672df094d424b5f9353931258238bc54a9e",
+  "status": "built",
+  "symbols": [
+   "structurizr"
+  ]
+ },
+ {
+  "language": "supercollider",
+  "url": "https://github.com/madskjeldgaard/tree-sitter-supercollider",
+  "revision": "1a8ee0da9a4f2df5a8a22f4d637ac863623a78a7",
+  "status": "built",
+  "symbols": [
+   "supercollider"
+  ]
+ },
+ {
+  "language": "surface",
+  "url": "https://github.com/connorlay/tree-sitter-surface",
+  "revision": "f4586b35ac8548667a9aaa4eae44456c1f43d032",
+  "status": "built",
+  "symbols": [
+   "surface"
+  ]
+ },
+ {
+  "language": "surrealql",
+  "url": "https://github.com/Ce11an/tree-sitter-surrealql",
+  "revision": "eb5be3e6c35e88e262b3aa9de581c975d4c2aaf1",
+  "status": "built",
+  "symbols": [
+   "surrealql"
+  ]
+ },
+ {
+  "language": "sus",
+  "url": "https://github.com/pc2/tree-sitter-sus",
+  "revision": "6d531e7965d81f0458618210c07c2f72b480f750",
+  "status": "built",
+  "symbols": [
+   "sus"
+  ]
+ },
+ {
+  "language": "syphon",
+  "url": "https://github.com/yhyadev/tree-sitter-syphon",
+  "revision": "16b2698841e0854dc1c13d8257f62618a954c7fd",
+  "status": "built",
+  "symbols": [
+   "syphon"
+  ]
+ },
+ {
+  "language": "talon",
+  "url": "https://github.com/wenkokke/tree-sitter-talon",
+  "revision": "e407adf2b0383191de3cb76aec5166c2b87bffe8",
+  "status": "built",
+  "symbols": [
+   "talon"
+  ]
+ },
+ {
+  "language": "terra",
+  "url": "https://github.com/tpkessler/tree-sitter-terra-rewrite",
+  "revision": "41d101ec87c0dbbbec63fa8a473dc909398d31c7",
+  "status": "built",
+  "symbols": [
+   "terra"
+  ]
+ },
+ {
+  "language": "tiger",
+  "url": "https://github.com/ambroisie/tree-sitter-tiger",
+  "revision": "4a77b2d7a004587646bddc4e854779044b6db459",
+  "status": "built",
+  "symbols": [
+   "tiger"
+  ]
+ },
+ {
+  "language": "tnsl",
+  "url": "https://github.com/CircleShift/tree-sitter-tnsl",
+  "revision": "f710acbab4bf75d75c5f24db5cff5ee308e41f7e",
+  "status": "no committed parser"
+ },
+ {
+  "language": "todolang",
+  "url": "https://github.com/Gnarus-G/tree-sitter-todolang",
+  "revision": "e61ce92769e03532f7a5ddf2b0845e12a9e77335",
+  "status": "built",
+  "symbols": [
+   "todolang"
+  ]
+ },
+ {
+  "language": "tort",
+  "url": "https://github.com/quendimax/tree-sitter-tort",
+  "revision": "f9c1d393f2ff296d8ea4787a3f0c5e96d3bb803e",
+  "status": "built",
+  "symbols": [
+   "tort"
+  ]
+ },
+ {
+  "language": "tup",
+  "url": "https://github.com/RoBaertschi/tree-sitter-tup",
+  "revision": "f315d25a11f8bb25a6ccdf7fd0b8dead4d361695",
+  "status": "built",
+  "symbols": [
+   "tup"
+  ]
+ },
+ {
+  "language": "uiua",
+  "url": "https://github.com/shnarazk/tree-sitter-uiua",
+  "revision": "0da15357bc1179b187018131dc20c2395e77ce71",
+  "status": "built",
+  "symbols": [
+   "uiua"
+  ]
+ },
+ {
+  "language": "ursa",
+  "url": "https://github.com/ursalang/tree-sitter-ursa",
+  "revision": "d023d044590d461bf586c56854b2630fef0d17cc",
+  "status": "built",
+  "symbols": [
+   "ursa"
+  ]
+ },
+ {
+  "language": "usd",
+  "url": "https://github.com/ColinKennedy/tree-sitter-usd",
+  "revision": "4e0875f724d94d0c2ff36f9b8cb0b12f8b20d216",
+  "status": "built",
+  "symbols": [
+   "usd"
+  ]
+ },
+ {
+  "language": "virdant",
+  "url": "https://github.com/maloneymr/tree-sitter-virdant",
+  "revision": "cc3441d58e8487ac6a3f3ed07e9a3c40cb7ab272",
+  "status": "built",
+  "symbols": [
+   "virdant"
+  ]
+ },
+ {
+  "language": "virgil",
+  "url": "https://github.com/btwj/tree-sitter-virgil",
+  "revision": "8e6907839b384af9019f4d52ee24d7b7cfb9cf70",
+  "status": "built",
+  "symbols": [
+   "virgil"
+  ]
+ },
+ {
+  "language": "walnut",
+  "url": "https://github.com/UserNobody14/tree-sitter-crystal-walnut",
+  "revision": "89e8f3a8dd025309301d0978b3843c7f4f39fcaa",
+  "status": "built",
+  "symbols": [
+   "cwal"
+  ]
+ },
+ {
+  "language": "wbproto",
+  "url": "https://github.com/acristoffers/tree-sitter-wbproto",
+  "revision": "fd7c99b141635d9e046a829d78961dcdcfdd3c59",
+  "status": "built",
+  "symbols": [
+   "wbproto"
+  ]
+ },
+ {
+  "language": "wing",
+  "url": "https://github.com/winglang/wing",
+  "revision": "43ec45981cbb3f08b19d882e86f068e7eebc6c66",
+  "status": "no committed parser"
+ },
+ {
+  "language": "woml",
+  "url": "https://github.com/0xWaleed/tree-sitter-woml",
+  "revision": "735993d036e6b010c5f9a10e5d21612435981818",
+  "status": "built",
+  "symbols": [
+   "woml"
+  ]
+ },
+ {
+  "language": "wtf",
+  "url": "https://github.com/antoniusnaumann/tree-sitter-wtf",
+  "revision": "3696dfcaef18408f643d50e3f62d5d00f7d673b8",
+  "status": "built",
+  "symbols": [
+   "wtf"
+  ]
+ },
+ {
+  "language": "yadl",
+  "url": "https://github.com/DeSc1998/tree-sitter-yadl",
+  "revision": "a8dd3df53ac21a936aafac9e0c09a95900c5a66b",
+  "status": "built",
+  "symbols": [
+   "yadl"
+  ]
+ },
+ {
+  "language": "yaral",
+  "url": "https://github.com/MXfive/tree-sitter-yaral",
+  "revision": "cfe781b121ad7dcb2e76c3e0f1043c4d03ad331b",
+  "status": "built",
+  "symbols": [
+   "yaral"
+  ]
+ },
+ {
+  "language": "yarnlock",
+  "url": "https://github.com/amaanq/tree-sitter-yarnlock",
+  "revision": "c55705c9357916f4283ae66d7e887e73a24b3ae8",
+  "status": "built",
+  "symbols": [
+   "yarnlock"
+  ]
+ },
+ {
+  "language": "zathurarc",
+  "url": "https://github.com/Freed-Wu/tree-sitter-zathurarc",
+  "revision": "0554b4a5d313244b7fc000cbb41c04afae4f4e31",
+  "status": "built",
+  "symbols": [
+   "zathurarc"
+  ]
+ },
+ {
+  "language": "zeek",
+  "url": "https://github.com/zeek/tree-sitter-zeek",
+  "revision": "6593b646692ea394fef256a7d287fa72c0187a7e",
+  "status": "built",
+  "symbols": [
+   "zeek"
+  ]
+ },
+ {
+  "language": "zoomba",
+  "url": "https://github.com/ajafri2001/tree-sitter-zoomba",
+  "revision": "43f523912403f9998979ece578bc6a85d104c395",
+  "status": "built",
+  "symbols": [
+   "zoomba"
+  ]
+ }
+]

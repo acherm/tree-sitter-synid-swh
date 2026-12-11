@@ -1,0 +1,2764 @@
+{
+ "generated": "2026-12-10",
+ "method": "GitHub REST API (repo search by name/description/README, code search of grammar.js, repo metadata, recursive git tree for src/parser.c, last commit), GitLab API, raw catalogue files, web search. 'verified': true means the repo was fetched via API and the listed fields read from it. parser_c_committed = a file ending in src/parser.c exists on the default branch. license = GitHub/GitLab licence detection. Parse quality was NOT measured; maturity notes are inferred from grammar/parser size, corpus tests, activity and editor adoption. Codeberg search API was rate-blocked and sourcehut has no global search, so those hosts were covered only through the wiki/sogaiu/Helix catalogues and web search.",
+ "baseline": {
+  "pack": "tree-sitter-language-pack 2.1.0",
+  "grammar_count": 426,
+  "definitions_url": "https://raw.githubusercontent.com/xberg-io/tree-sitter-language-pack/main/sources/language_definitions.json"
+ },
+ "catalogue_gap_estimate": {
+  "distinct_grammar_names_across_wiki_nvim_helix_tsl_forest_zed": 866,
+  "names_not_in_pack": 452,
+  "note": "Name-normalised comparison across six catalogues; inflated by aliases and sub-grammars (e.g. caddyfile vs caddy, *_inline, php_only). Realistic estimate: roughly 300-400 additional distinct languages/formats, the majority config/DSL/niche formats rather than mainstream programming languages. Adding the GitHub long tail brings in the Part A languages, most of which are in no catalogue."
+ },
+ "missing": [
+  {
+   "language": "RPGLE (IBM RPG, free-form and fixed-form)",
+   "repos": [
+    {
+     "url": "https://github.com/barrettotte/treesitter-ibmi",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial but real: monorepo with 4 generated parsers (RPGLE, RPG/400, CL, DDS), 51 corpus files. Hobby project, not used by an editor. Best available starting point; parsers live in subdirectories.",
+     "verified": true,
+     "stars": 3,
+     "parser_c_bytes": 1174598,
+     "grammar_js_bytes": 22252,
+     "corpus_files": 51,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/mayflower/rpg-explainer",
+     "parser_c_committed": false,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Partial: small RPG grammar (7 KB grammar.js) embedded in tree-sitter-rpg/ of an LLM explainer tool; needs tree-sitter generate.",
+     "verified": true,
+     "stars": 10,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 7580,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/YoungVoid/tree-sitter-rpgle",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Toy/scaffold: grammar.js under 1 KB, no generated parser.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 0,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Golo",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "Nit",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing. (Large-Guy/tree-sitter-nitrogen is an unrelated language.)"
+  },
+  {
+   "language": "Rocq Prover / Coq",
+   "repos": [
+    {
+     "url": "https://github.com/aruzdh/tree-sitter-rocq",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial-to-good: most complete (16 MB parser.c, 49 corpus files), active Nov 2026. No license file - ask author before redistributing.",
+     "verified": true,
+     "stars": 16,
+     "parser_c_bytes": 16861608,
+     "grammar_js_bytes": 33116,
+     "corpus_files": 49,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/uargos/tree-sitter-rocq",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Partial: large grammar (91 KB grammar.js, 35 MB parser.c) but no tests, no license, single-author 2025.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 36405731,
+     "grammar_js_bytes": 93570,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/smirnov-in/tree-sitter-rocq",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial/small, MIT licensed (the only clearly licensed one).",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 408211,
+     "grammar_js_bytes": 8857,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/lamg/tree-sitter-rocq",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Toy/partial: 4 KB grammar.",
+     "verified": true,
+     "stars": 5,
+     "parser_c_bytes": 168190,
+     "grammar_js_bytes": 5049,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/recursiveforte/tree-sitter-rocq-zed",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Toy: small grammar for a Zed extension.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 170773,
+     "grammar_js_bytes": 5363,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Raku (Perl 6)",
+   "repos": [
+    {
+     "url": "https://gitlab.com/nimala/raku/tree-sitter-raku-grammar",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial, active (Nov 2026); src/parser.c + scanner.c committed. Verified via GitLab API; quality not assessed.",
+     "verified": true
+    },
+    {
+     "url": "https://github.com/exercism/tree-sitter-raku",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: self-described 'VIBE CODED' grammar used by Exercism's representer (33 KB grammar.js); parser.c not committed -> needs tree-sitter generate. rexylic/tree-sitter-raku carries the same description (likely the origin).",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 34332,
+     "corpus_files": 6,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/acrion/tree-sitter-raku",
+     "parser_c_committed": false,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Partial: fork of tree-sitter-perl adapted to Raku (highlighting-grade); needs generate.",
+     "verified": true,
+     "stars": 3,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 46492,
+     "corpus_files": 0,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Grammatical Framework",
+   "repos": [
+    {
+     "url": "https://github.com/z-alias/tree-sitter-gf",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "no license file detected",
+     "note": "Partial: single-author 2024, 13 KB grammar, no tests, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 882877,
+     "grammar_js_bytes": 13705,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "CoffeeScript",
+   "repos": [
+    {
+     "url": "https://github.com/exercism/tree-sitter-coffeescript",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: used by Exercism's representer; MIT; 68 MB parser.c (slow to compile).",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 70269801,
+     "grammar_js_bytes": 14452,
+     "corpus_files": 8,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/svkozak/tree-sitter-coffeescript",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Partial ('WIP' per author) but used by the Zed coffeescript extension; 28 corpus files; 47 MB parser.c.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 48994767,
+     "grammar_js_bytes": 16262,
+     "corpus_files": 28,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "ATS",
+   "repos": [
+    {
+     "url": "https://github.com/mageOfstructs/tree-sitter-ats",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: 14 corpus files, active Nov 2026, no license. Check it targets ATS2/Postiats (not verified).",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1036343,
+     "grammar_js_bytes": 9859,
+     "corpus_files": 14,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "xpe/tree-sitter-ats is a different 'ATS format', not the ATS language."
+  },
+  {
+   "language": "M / MUMPS",
+   "repos": [
+    {
+     "url": "https://github.com/intersystems/tree-sitter-objectscript",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Production-grade, vendor-maintained (InterSystems), 278 corpus files, used by Zed/Emacs/VS Code extensions. Targets ObjectScript (.cls/.mac/.int routines) - a superset dialect of M; classic GT.M/YottaDB/VistA MUMPS may not parse cleanly. Multi-grammar repo (4 parsers in subdirs).",
+     "verified": true,
+     "stars": 14,
+     "parser_c_bytes": 39383051,
+     "grammar_js_bytes": 40313,
+     "corpus_files": 278,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/janus-llm/tree-sitter-mumps",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "Apache-2.0",
+     "note": "Partial: plain MUMPS grammar (19 KB), Apache-2.0, last commit 2024.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 1068564,
+     "grammar_js_bytes": 20465,
+     "corpus_files": 6,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/CoreStory-Frontier/tree-sitter-mumps",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "Apache-2.0",
+     "note": "Patched snapshot of janus-llm/tree-sitter-mumps (2026) with working build.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1068564,
+     "grammar_js_bytes": 20465,
+     "corpus_files": 6,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "xBase (Clipper/Harbour/FoxPro)",
+   "repos": [
+    {
+     "url": "https://github.com/APerricone/tree-sitter-harbour",
+     "parser_c_committed": false,
+     "last_commit_year": 2019,
+     "license": "no license file detected",
+     "note": "Toy/abandoned: 4 KB Harbour grammar from 2019, no generated parser, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 4191,
+     "corpus_files": 4,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "Effectively none usable. pauloo0/tree-sitter-foxpro is an empty repo."
+  },
+  {
+   "language": "Brainfuck",
+   "repos": [
+    {
+     "url": "https://github.com/reo101/tree-sitter-brainfuck",
+     "parser_c_committed": true,
+     "last_commit_year": 2022,
+     "license": "MIT",
+     "note": "Complete for the (trivial) language; used by the Zed brainfuck extension.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 28927,
+     "grammar_js_bytes": 1152,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/hrmorley34/tree-sitter-brainfuck",
+     "parser_c_committed": true,
+     "last_commit_year": 2021,
+     "license": "MIT",
+     "note": "Complete/toy, 2021.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 28828,
+     "grammar_js_bytes": 1000,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/roycrippen4/tree-sitter-bf",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "no license file detected",
+     "note": "Toy.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 14757,
+     "grammar_js_bytes": 595,
+     "corpus_files": 2,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Hy",
+   "repos": [
+    {
+     "url": "https://github.com/MinmusxMinmus/tree-sitter-hy",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "GPL-3.0",
+     "note": "Partial-to-good: most complete (24 KB grammar, scanner), 2026, but GPL-3.0.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 845221,
+     "grammar_js_bytes": 25053,
+     "corpus_files": 5,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/kwshi/tree-sitter-hy",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "no license file detected",
+     "note": "Minimal s-expression-level grammar; listed in go-sitter-forest; no license.",
+     "verified": true,
+     "stars": 9,
+     "parser_c_bytes": 63352,
+     "grammar_js_bytes": 1958,
+     "corpus_files": 3,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/elladunbar/tree-sitter-hy",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Partial, 2025, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 516278,
+     "grammar_js_bytes": 7144,
+     "corpus_files": 6,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "SuperCollider",
+   "repos": [
+    {
+     "url": "https://github.com/madskjeldgaard/tree-sitter-supercollider",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Mature: used by nvim-treesitter and Helix; 61 stars; active 2026. No LICENSE file detected by GitHub (check package.json).",
+     "verified": true,
+     "stars": 61,
+     "parser_c_bytes": 1244045,
+     "grammar_js_bytes": 14926,
+     "corpus_files": 10,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "JSON with Comments (JSONC)",
+   "repos": [
+    {
+     "url": "https://gitlab.com/WhyNotHugo/tree-sitter-jsonc",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Mature/small: the canonical JSONC grammar (was in nvim-treesitter; listed in tree-sitter wiki and go-sitter-forest). Verified via GitLab API.",
+     "verified": true
+    },
+    {
+     "url": "https://github.com/lymansix/tree-sitter-jsonc",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "GitHub mirror/fork of the GitLab grammar.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 27506,
+     "grammar_js_bytes": 346,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "The pack's json5 or hjson grammars also accept JSON with comments."
+  },
+  {
+   "language": "AutoHotkey",
+   "repos": [
+    {
+     "url": "https://github.com/holy-tao/tree-sitter-autohotkey",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "Unlicense",
+     "note": "AHK v2. Most complete (71 KB grammar, 32 corpus files), Unlicense, active 2026.",
+     "verified": true,
+     "stars": 8,
+     "parser_c_bytes": 13607637,
+     "grammar_js_bytes": 73677,
+     "corpus_files": 32,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/alfredomtx/tree-sitter-autohotkey",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "AHK v1. Used by the Zed autohotkey extension; MIT; 19 corpus files.",
+     "verified": true,
+     "stars": 9,
+     "parser_c_bytes": 3398855,
+     "grammar_js_bytes": 29208,
+     "corpus_files": 19,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/bhaules/tree-sitter-autohotkey",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "AHK v2, MIT, active Nov 2026, partial.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 2041783,
+     "grammar_js_bytes": 14250,
+     "corpus_files": 19,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Rebol",
+   "repos": [],
+   "status": "none found",
+   "comment": "No Rebol-specific grammar. Closest: red/tree-sitter-red (Red is a Rebol descendant with near-identical lexical syntax) - see Red."
+  },
+  {
+   "language": "Stata",
+   "repos": [
+    {
+     "url": "https://github.com/tumarkin/tree-sitter-stata",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "Unlicense",
+     "note": "Partial: largest parser (4.6 MB), Unlicense, no tests.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 4722075,
+     "grammar_js_bytes": 19020,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/jbearak/tree-sitter-stata",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "GPL-3.0",
+     "note": "Partial: 15 KB grammar + scanner, GPL-3.0.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 371668,
+     "grammar_js_bytes": 15745,
+     "corpus_files": 1,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/codedthinking/tree-sitter-stata",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: clean-room MIT grammar for .do/.ado, small.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 194642,
+     "grammar_js_bytes": 8821,
+     "corpus_files": 3,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/SimonMTaye/tree-sitter-stata",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: 8 corpus files, no license.",
+     "verified": true,
+     "stars": 3,
+     "parser_c_bytes": 153846,
+     "grammar_js_bytes": 8137,
+     "corpus_files": 8,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Xojo",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "Ceylon",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "LiveScript",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "Modula-2",
+   "repos": [
+    {
+     "url": "https://github.com/catink123/zed-adw-modula2",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: grammar for the ADW Modula-2 dialect inside a Zed extension (grammar/ subdir, 16 KB grammar.js + scanner), MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 934722,
+     "grammar_js_bytes": 16887,
+     "corpus_files": 0,
+     "external_scanner": true
+    }
+   ],
+   "status": "found",
+   "comment": "viegasfh/tree-sitter-modula-2 is an empty repo. Oberon grammars exist (geekstakulus/tree-sitter-oberon-07) but are a different language."
+  },
+  {
+   "language": "PL/SQL",
+   "repos": [
+    {
+     "url": "https://github.com/njank/tree-sitter-plsql",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: largest and most recent (140 KB grammar.js, 41 MB parser.c), MIT, Oct 2026; no corpus tests.",
+     "verified": true,
+     "stars": 4,
+     "parser_c_bytes": 42102630,
+     "grammar_js_bytes": 144056,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/iliasaz/tree-sitter-sql-orcl",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: Oracle SQL + PL/SQL, MIT, 44 corpus files, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 30087085,
+     "grammar_js_bytes": 3073,
+     "corpus_files": 44,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/andreasmaierde/tree-sitter-plsql",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "MIT",
+     "note": "Partial: ANTLR-derived, 13 stars, unmaintained since 2023.",
+     "verified": true,
+     "stars": 13,
+     "parser_c_bytes": 9192000,
+     "grammar_js_bytes": 105305,
+     "corpus_files": 1,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/vinicius-toshiyuki/tree-sitter-plsqloracle",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 7753143,
+     "grammar_js_bytes": 18311,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/zerabba/tree-sitter-plsql",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Partial, 2025, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1224661,
+     "grammar_js_bytes": 48900,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Pike",
+   "repos": [
+    {
+     "url": "https://github.com/TheSmuks/tree-sitter-pike",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: claims coverage of Pike 8.0.1116, MIT, 11 corpus files, single author 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 3436885,
+     "grammar_js_bytes": 0,
+     "corpus_files": 11,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Monkey (Monkey X / Cerberus)",
+   "repos": [],
+   "status": "none found",
+   "comment": "None for the BlitzResearch Monkey X language. All 'tree-sitter-monkey' repos (e.g. jamestrew/tree-sitter-monkey, listed in the wiki) target the toy Monkey language from 'Writing an Interpreter in Go'; 'monkeyc' repos target Garmin Monkey C. Do not use them."
+  },
+  {
+   "language": "Chapel",
+   "repos": [
+    {
+     "url": "https://github.com/ghbrown/tree-sitter-chapel",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "MIT",
+     "note": "Toy/partial: 8 KB grammar, 2023, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 97883,
+     "grammar_js_bytes": 8706,
+     "corpus_files": 3,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Dylan",
+   "repos": [
+    {
+     "url": "https://github.com/ganderzz/tree-sitter-dylan",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: used by the Zed open-dylan extension; no license file.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 261705,
+     "grammar_js_bytes": 6235,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/indika-dev/tree-sitter-dylan",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: 8 KB grammar, 3 corpus files, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 122720,
+     "grammar_js_bytes": 8910,
+     "corpus_files": 3,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "J",
+   "repos": [
+    {
+     "url": "https://github.com/exercism/tree-sitter-j",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: used by Exercism's representer, MIT, active Dec 2026, 7 corpus files.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1629776,
+     "grammar_js_bytes": 7070,
+     "corpus_files": 7,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "LSL (Linden Scripting Language)",
+   "repos": [
+    {
+     "url": "https://github.com/MdONeilsl/tree-sitter-lsl-slua",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: LSL and SLua grammars (2 parsers), MIT, active Nov 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 10115959,
+     "grammar_js_bytes": 0,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/GuduleLapointe/tree-sitter-lsl-ossl",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "GPL-3.0",
+     "note": "Partial-to-good: LSL + OpenSim OSSL, backs a Zed extension; GPL-3.0.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 9402935,
+     "grammar_js_bytes": 45488,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/dcsmith926/tree-sitter-lslx",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Partial: LSL extension dialect, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 378216,
+     "grammar_js_bytes": 12757,
+     "corpus_files": 6,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/Jomik/tree-sitter-lsl2",
+     "parser_c_committed": false,
+     "last_commit_year": 2018,
+     "license": "MIT",
+     "note": "Abandoned 2018, no generated parser. [archived]",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 5787,
+     "corpus_files": 5,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "REXX",
+   "repos": [
+    {
+     "url": "https://github.com/stcarmi/tree-sitter-rexx",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: IBM mainframe REXX, 5 KB grammar + scanner, no tests, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 339452,
+     "grammar_js_bytes": 5784,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/dhineshaps/rexx-tree-sitter",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Toy (1 KB grammar).",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 11408,
+     "grammar_js_bytes": 1121,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Ring",
+   "repos": [
+    {
+     "url": "https://github.com/ysdragon/tree-sitter-ring",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Good: 27 KB grammar, 21 MB parser.c, 10 corpus files, MIT, 2026.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 21848802,
+     "grammar_js_bytes": 27846,
+     "corpus_files": 10,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "ABAP",
+   "repos": [
+    {
+     "url": "https://github.com/kennyhml/tree-sitter-abap",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Best: 200 corpus files, active 2026, 16 stars; parser.c NOT committed (needs tree-sitter generate); no license file.",
+     "verified": true,
+     "stars": 16,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 20420,
+     "corpus_files": 200,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/mkoval1/tree-sitter-abap",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "no license file detected",
+     "note": "Partial: listed in go-sitter-forest; 31 corpus files; last commit 2024; no license.",
+     "verified": true,
+     "stars": 4,
+     "parser_c_bytes": 2253914,
+     "grammar_js_bytes": 24143,
+     "corpus_files": 31,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/plotnetan/tree-sitter-zray",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: ABAP + CDS + RAP BDL grammars, MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 765733,
+     "grammar_js_bytes": 10859,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/zooloo303/tree-sitter-abap",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "'Highlight-grade' small grammar, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 296963,
+     "grammar_js_bytes": 10080,
+     "corpus_files": 2,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "APL",
+   "repos": [
+    {
+     "url": "https://github.com/dyalog-labs/tree-sitter-apl",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Good: vendor-affiliated (Dyalog), MIT, 13 corpus files, active Oct 2026.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 8906510,
+     "grammar_js_bytes": 28522,
+     "corpus_files": 13,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/asherbhs/tree-sitter-apl",
+     "parser_c_committed": false,
+     "last_commit_year": 2024,
+     "license": "no license file detected",
+     "note": "Toy, no parser.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 2603,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Fantom",
+   "repos": [
+    {
+     "url": "https://github.com/afrankvt/zed-fantom",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: grammar lives inside the Zed extension repo ; 13 corpus files, MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1110128,
+     "grammar_js_bytes": 18139,
+     "corpus_files": 13,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Red",
+   "repos": [
+    {
+     "url": "https://github.com/red/tree-sitter-red",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "Apache-2.0",
+     "note": "Official (Red language org), Apache-2.0, 2026; used by the Zed red extension via the qtxie/tree-sitter-red fork.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 939321,
+     "grammar_js_bytes": 13257,
+     "corpus_files": 1,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Shen",
+   "repos": [
+    {
+     "url": "https://github.com/luizdemilon/tree-sitter-shen",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: 7 corpus files, MIT, 2026.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 123743,
+     "grammar_js_bytes": 8395,
+     "corpus_files": 7,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/raw1z/tree-sitter-shen",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "MIT",
+     "note": "Toy/partial, 2023.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 163743,
+     "grammar_js_bytes": 2916,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "XSLT",
+   "repos": [],
+   "status": "none found",
+   "comment": "No XSLT-specific grammar. XSLT is XML: use the pack's xml grammar (tree-sitter-grammars/tree-sitter-xml). XPath-only grammars exist (eyelidlessness/tree-sitter-xpath, 2022; getodk/tree-sitter-xpath)."
+  },
+  {
+   "language": "NSIS",
+   "repos": [
+    {
+     "url": "https://github.com/idleberg/tree-sitter-nsis",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: used by the Zed nsis extension; MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 487074,
+     "grammar_js_bytes": 6476,
+     "corpus_files": 2,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "AspectJ",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing. tree-sitter-java will parse .java-style AspectJ annotation syntax only."
+  },
+  {
+   "language": "AutoIt",
+   "repos": [
+    {
+     "url": "https://github.com/sumit-m/tree-sitter-autoit",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Good: AutoIt v3, 25 corpus files, MIT, used by the Zed autoit extension.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 670692,
+     "grammar_js_bytes": 22781,
+     "corpus_files": 25,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Clean",
+   "repos": [
+    {
+     "url": "https://github.com/ishaq2321/tree-sitter-clean",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Good: 130 KB grammar, 55 MB parser.c, MIT, 2026; listed in the tree-sitter wiki.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 56227839,
+     "grammar_js_bytes": 133188,
+     "corpus_files": 9,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Factor",
+   "repos": [
+    {
+     "url": "https://github.com/erochest/tree-sitter-factor",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Partial: 10 corpus files, 2025, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 1073661,
+     "grammar_js_bytes": 5947,
+     "corpus_files": 10,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/razetime/tree-sitter-factor",
+     "parser_c_committed": true,
+     "last_commit_year": 2022,
+     "license": "no license file detected",
+     "note": "Partial: larger grammar (15 KB), 2022, listed in go-sitter-forest, no license.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 2971511,
+     "grammar_js_bytes": 15407,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Logtalk",
+   "repos": [
+    {
+     "url": "https://github.com/LogtalkDotOrg/tree-sitter-logtalk",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Official (Logtalk org), 29 KB grammar, MIT, 2026.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 890615,
+     "grammar_js_bytes": 29904,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "MAXScript",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "Processing",
+   "repos": [],
+   "status": "none found",
+   "comment": "No dedicated grammar (vaishnn/tree-sitter-processing is empty). The Zed Processing extension simply reuses tree-sitter-java, which is the practical choice for .pde files."
+  },
+  {
+   "language": "ECL (HPCC)",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing. (ekorchmar/tree-sitter-snomed-ecl is SNOMED Expression Constraint Language, unrelated.)"
+  },
+  {
+   "language": "IGOR Pro",
+   "repos": [
+    {
+     "url": "https://github.com/arafune/tree-sitter-igor",
+     "parser_c_committed": false,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Toy: 3 KB grammar, no generated parser, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 3904,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "Effectively none usable."
+  },
+  {
+   "language": "Wollok",
+   "repos": [
+    {
+     "url": "https://github.com/sebpb/zed-wollok",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: grammar in grammar/ subdir of a Zed extension, MIT, 2026, no tests.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 481663,
+     "grammar_js_bytes": 10046,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Limbo",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "PowerBuilder",
+   "repos": [
+    {
+     "url": "https://github.com/pb-shrugged/tree-sitter-powerscript",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial-to-good: successor of the archived pb-shrugged/tree-sitter-powerbuilder; 10 MB parser.c; no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 10309522,
+     "grammar_js_bytes": 43901,
+     "corpus_files": 7,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/sashazjukov/tree-sitter-powerbuilder",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: 29 KB grammar, 2026, no license.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 4975716,
+     "grammar_js_bytes": 30488,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/lMortimerl/tree-sitter-powerscript",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: 23 corpus files, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1306327,
+     "grammar_js_bytes": 18069,
+     "corpus_files": 23,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "q/kdb+",
+   "repos": [
+    {
+     "url": "https://github.com/Gchouchou/tree-sitter-q",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: 21 corpus files, MIT, active Oct 2026.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 2084868,
+     "grammar_js_bytes": 20015,
+     "corpus_files": 21,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/co-dh/tree-sitter-q",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: grammar + LSP, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 739610,
+     "grammar_js_bytes": 8213,
+     "corpus_files": 1,
+     "external_scanner": true
+    }
+   ],
+   "status": "found",
+   "comment": "qter-project/tree-sitter-q is a different 'Q' (Rubik's-cube language); do not use."
+  },
+  {
+   "language": "Zephir",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "BlitzMax",
+   "repos": [
+    {
+     "url": "https://github.com/EngiN33R/tree-sitter-blitzmax",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: small (5 KB grammar), MIT, Oct 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1039273,
+     "grammar_js_bytes": 5991,
+     "corpus_files": 1,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/antoniusnaumann/tree-sitter-blitz",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Unverified dialect ('blitz'); may not be BlitzMax.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 996645,
+     "grammar_js_bytes": 14208,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "QMake",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "CLIPS",
+   "repos": [
+    {
+     "url": "https://github.com/carologistics/Tree-Sitter-CLIPS",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial-to-good: 17 corpus files, active Dec 2026 (robotics lab), no license file.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 1630876,
+     "grammar_js_bytes": 20099,
+     "corpus_files": 17,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/adriangm10/tree-sitter-clips",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "no license file detected",
+     "note": "Partial, 2024, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 395950,
+     "grammar_js_bytes": 11329,
+     "corpus_files": 12,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Mercury",
+   "repos": [
+    {
+     "url": "https://github.com/NadiaYvette/tree-sitter-mercury",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Partial: 6 KB grammar, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 729146,
+     "grammar_js_bytes": 6599,
+     "corpus_files": 1,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/jacksonsamuelmoore/tree-sitter-mercury",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Toy/WIP.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 4810,
+     "grammar_js_bytes": 318,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "Both are weak; expect to extend."
+  },
+  {
+   "language": "Opa",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing. ('opa' hits are Open Policy Agent/Rego.)"
+  },
+  {
+   "language": "LFE",
+   "repos": [
+    {
+     "url": "https://github.com/exercism/tree-sitter-lfe",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: used by Exercism's representer (fork lineage of raw1z), no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 386891,
+     "grammar_js_bytes": 10424,
+     "corpus_files": 2,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/raw1z/tree-sitter-lfe",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Partial, 2025.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 314973,
+     "grammar_js_bytes": 8564,
+     "corpus_files": 2,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Oz",
+   "repos": [
+    {
+     "url": "https://github.com/scrmbld/tree-sitter-oz",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: 10 KB grammar, 2.4 MB parser.c, 2026, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 2522092,
+     "grammar_js_bytes": 10781,
+     "corpus_files": 2,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "ANTLR",
+   "repos": [
+    {
+     "url": "https://github.com/simonvic/tree-sitter-antlr4",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial: 8 KB grammar, 2026, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 274576,
+     "grammar_js_bytes": 8956,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/lakitu/tree-sitter-antlr4",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial, no license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 330096,
+     "grammar_js_bytes": 550,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "DM (BYOND)",
+   "repos": [
+    {
+     "url": "https://github.com/FeudeyTF/tree-sitter-dm",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: 21 KB grammar + scanner, MIT, active Nov 2026.",
+     "verified": true,
+     "stars": 6,
+     "parser_c_bytes": 4369297,
+     "grammar_js_bytes": 21971,
+     "corpus_files": 1,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/RandomDudeFromTheRim/tree-sitter-dreammaker",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Toy.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 107427,
+     "grammar_js_bytes": 2453,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Io",
+   "repos": [
+    {
+     "url": "https://github.com/robbielyman/tree-sitter-io",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "MIT",
+     "note": "Toy: 1 KB grammar, 2023. [archived]",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 171335,
+     "grammar_js_bytes": 1879,
+     "corpus_files": 1,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "Only an archived toy exists."
+  },
+  {
+   "language": "X10",
+   "repos": [],
+   "status": "none found",
+   "comment": "GitHub repo-name search, description/README search, grammar.js code search, GitLab search and all catalogues in Part C returned nothing."
+  },
+  {
+   "language": "Wolfram Language / Mathematica",
+   "repos": [
+    {
+     "url": "https://github.com/WolframResearch/tree-sitter-wolfram",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Official (Wolfram Research), MIT, active Dec 2026, 41 KB grammar.",
+     "verified": true,
+     "stars": 3,
+     "parser_c_bytes": 4025966,
+     "grammar_js_bytes": 42963,
+     "corpus_files": 11,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/LumaKernel/tree-sitter-wolfram",
+     "parser_c_committed": true,
+     "last_commit_year": 2022,
+     "license": "MIT",
+     "note": "Older community grammar (2022).",
+     "verified": true,
+     "stars": 8,
+     "parser_c_bytes": 4378421,
+     "grammar_js_bytes": 31119,
+     "corpus_files": 12,
+     "external_scanner": true
+    }
+   ],
+   "status": "found",
+   "comment": "Already in tree-sitter-language-pack as 'wolfram' (a vendored local grammar)."
+  },
+  {
+   "language": "Magma (computer algebra)",
+   "repos": [
+    {
+     "url": "https://github.com/edgarcosta/tree-sitter-magma",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Good: 31 corpus files, MIT, active Dec 2026.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 3146161,
+     "grammar_js_bytes": 26787,
+     "corpus_files": 31,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Fortran fixed-form",
+   "repos": [
+    {
+     "url": "https://github.com/stadelmanma/tree-sitter-fixed-form-fortran",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "no license file detected",
+     "note": "Partial: by the tree-sitter-fortran author; 5 MB parser.c, last commit 2023, no license file. The pack's free-form 'fortran' grammar does not handle column-6 continuation / C-comments.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 5197758,
+     "grammar_js_bytes": 173,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Visual Basic 6 / VBA",
+   "repos": [
+    {
+     "url": "https://github.com/harumiWeb/tree-sitter-vba",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Best: VBA and VB6, 113 KB grammar, 93 corpus files, MIT, active Dec 2026; parser.c NOT committed (needs generate).",
+     "verified": true,
+     "stars": 5,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 116367,
+     "corpus_files": 93,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/arrmee-wt/tree-sitter-vba",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Good: listed in the tree-sitter wiki; 16 corpus files; custom license - check.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 2642661,
+     "grammar_js_bytes": 10677,
+     "corpus_files": 16,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/Comet0322/tree-sitter-vb6",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial-to-good: VB6, 16 MB parser.c, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 17035364,
+     "grammar_js_bytes": 37919,
+     "corpus_files": 5,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/tmepple/tree-sitter-vba",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 836947,
+     "grammar_js_bytes": 19966,
+     "corpus_files": 6,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/SasaCetkovic/tree-sitter-vbscript",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "VBScript, MIT, 12 corpus files.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 765843,
+     "grammar_js_bytes": 19621,
+     "corpus_files": 12,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "The pack's 'vb' is VB.NET (CodeAnt-AI/tree-sitter-vb-dotnet), not VB6/VBA."
+  },
+  {
+   "language": "Delphi",
+   "repos": [
+    {
+     "url": "https://github.com/Isopod/tree-sitter-pascal",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Mature: already in the pack as 'pascal'; covers Delphi and FreePascal; used by nvim-treesitter/Helix.",
+     "verified": true,
+     "stars": 82,
+     "parser_c_bytes": 3695875,
+     "grammar_js_bytes": 37228,
+     "corpus_files": 13,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/Alexl-git/tree-sitter-delphi13",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Good: Delphi 13-specific, 97 KB grammar, 64 corpus files, companion tree-sitter-dfm for forms; custom license - check.",
+     "verified": true,
+     "stars": 4,
+     "parser_c_bytes": 22956462,
+     "grammar_js_bytes": 99683,
+     "corpus_files": 64,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/natan-sysview/tree-sitter-delphi-suite",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Partial-to-good: Delphi + DFM (2 parsers), custom license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 19993047,
+     "grammar_js_bytes": 70412,
+     "corpus_files": 3,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/sammedhi/tree-sitter-delphi",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Partial, active Dec 2026, no license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 5794272,
+     "grammar_js_bytes": 31198,
+     "corpus_files": 8,
+     "external_scanner": true
+    },
+    {
+     "url": "https://gitlab.com/gelli/tree-sitter-delphi",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial; verified via GitLab API, quality not assessed.",
+     "verified": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Assembly dialects (GAS/ARM)",
+   "repos": [
+    {
+     "url": "https://github.com/RubixDev/tree-sitter-asm",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Mature generic assembly grammar; already in the pack as 'asm' (rush-rs/tree-sitter-asm redirects here).",
+     "verified": true,
+     "stars": 58,
+     "parser_c_bytes": 136901,
+     "grammar_js_bytes": 4432,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/sirius94/tree-sitter-gas",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "GPL-3.0",
+     "note": "GNU as (AT&T) grammar used by Helix; GPL-3.0; last commit 2023.",
+     "verified": true,
+     "stars": 7,
+     "parser_c_bytes": 122502,
+     "grammar_js_bytes": 4117,
+     "corpus_files": 8,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/exercism/tree-sitter-arm64-assembly",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Partial: ARM64, MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 309735,
+     "grammar_js_bytes": 9105,
+     "corpus_files": 5,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/SethBarberee/tree-sitter-asm",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "MIT",
+     "note": "Partial: ARM/Thumb (WIP), MIT, 2024.",
+     "verified": true,
+     "stars": 3,
+     "parser_c_bytes": 134947,
+     "grammar_js_bytes": 5210,
+     "corpus_files": 5,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/omeyenburg/tree-sitter-riscv",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "RISC-V, MIT, 2026.",
+     "verified": true,
+     "stars": 5,
+     "parser_c_bytes": 1074822,
+     "grammar_js_bytes": 16138,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/omeyenburg/tree-sitter-mips",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "MIPS, MIT, 2026.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 1074811,
+     "grammar_js_bytes": 16133,
+     "corpus_files": 0,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Smalltalk variants",
+   "repos": [
+    {
+     "url": "https://github.com/tom95/tree-sitter-smalltalk",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Already in the pack as 'smalltalk'.",
+     "verified": true,
+     "stars": 7,
+     "parser_c_bytes": 169795,
+     "grammar_js_bytes": 5314,
+     "corpus_files": 10,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/mumez/tree-sitter-tonel-smalltalk",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Tonel-format .st files, MIT, 2026 (a tonel_smalltalk grammar is in the Zed registry).",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 258366,
+     "grammar_js_bytes": 8391,
+     "corpus_files": 3,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/kilian-kier/tree-sitter-pharo",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Pharo, 12 corpus files, MIT, 2025.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 475818,
+     "grammar_js_bytes": 9139,
+     "corpus_files": 12,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/exercism/tree-sitter-pharo-smalltalk",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Pharo, used by Exercism, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 159696,
+     "grammar_js_bytes": 7462,
+     "corpus_files": 5,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Tcl (alternatives)",
+   "repos": [
+    {
+     "url": "https://github.com/tree-sitter-grammars/tree-sitter-tcl",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Mature: already in the pack; nvim-treesitter/Helix.",
+     "verified": true,
+     "stars": 28,
+     "parser_c_bytes": 609571,
+     "grammar_js_bytes": 9655,
+     "corpus_files": 12,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/nawordar/tree-sitter-tcl",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "Apache-2.0",
+     "note": "Alternative, Apache-2.0, 2023.",
+     "verified": true,
+     "stars": 5,
+     "parser_c_bytes": 298480,
+     "grammar_js_bytes": 0,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/bhlr/tree-sitter-tcl",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Tcl + OpenACS, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 7837,
+     "corpus_files": 2,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  }
+ ],
+ "alternatives": [
+  {
+   "language": "COBOL",
+   "repos": [
+    {
+     "url": "https://github.com/yutaro-sakamoto/tree-sitter-cobol",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Upstream of the packaged grammar (pack ships the nolanlwin fork of this). COBOL85, NIST-suite tested, 39 stars, active Sep 2026. Same scanner design, so the hang is likely inherited - test before switching; mainly worth it for newer fixes.",
+     "verified": true,
+     "stars": 39,
+     "parser_c_bytes": 30660349,
+     "grammar_js_bytes": 106237,
+     "corpus_files": 13,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/Seidon1984/tree-sitter-cobol",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Fork of the yutaro lineage adding keyword nodes and EXEC SQL/CICS; MIT; active Dec 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 31147964,
+     "grammar_js_bytes": 109558,
+     "corpus_files": 13,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/Spantree/tree-sitter-cobol-enterprise",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "IBM Enterprise COBOL, fixed-form cols 1-80, EXEC CICS/SQL; derived from yutaro's; 8 stars; custom license; parser.c NOT committed (a prebuilt copy is in delibertarier/tree-sitter-cobol-enterprise-python).",
+     "verified": true,
+     "stars": 8,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 37009,
+     "corpus_files": 9,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/Tomatio13/tree-sitter-cobol",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Describes itself as a new implementation but grammar size matches the yutaro lineage (unverified); 19 corpus files, MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 23961116,
+     "grammar_js_bytes": 103460,
+     "corpus_files": 19,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/MatheusNSantiago/tree-sitter-cobol",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "no license file detected",
+     "note": "Appears to be a separate implementation (modular grammar, 95 MB parser.c; lineage unverified), no license; worth testing for the hang.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 97910081,
+     "grammar_js_bytes": 3523,
+     "corpus_files": 1,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/BloopAI/tree-sitter-cobol",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "MIT",
+     "note": "Older snapshot of the yutaro lineage (2024).",
+     "verified": true,
+     "stars": 6,
+     "parser_c_bytes": 20452295,
+     "grammar_js_bytes": 106909,
+     "corpus_files": 13,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/willswire/tree-sitter-cobol",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "MIT",
+     "note": "Toy; used by the Zed cobol extension. [archived]",
+     "verified": true,
+     "stars": 3,
+     "parser_c_bytes": 111786,
+     "grammar_js_bytes": 3487,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "Nearly every usable COBOL grammar descends from yutaro-sakamoto/tree-sitter-cobol (itself derived from opensource-cobol's yacc grammar). If the hang is in the shared external scanner/GLR conflicts, only MatheusNSantiago (and possibly Spantree) may behave differently - unverified."
+  },
+  {
+   "language": "Crystal",
+   "repos": [
+    {
+     "url": "https://github.com/crystal-lang-tools/tree-sitter-crystal",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Best: the maintained continuation of keidax's grammar (pack pins keidax@2024). 58 stars, active Dec 2026, used by Helix, Zed and emacs tree-sitter-langs. Scanner fixes since 2024 likely address the assertion abort.",
+     "verified": true,
+     "stars": 58,
+     "parser_c_bytes": 45156078,
+     "grammar_js_bytes": 79427,
+     "corpus_files": 7,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/exercism/tree-sitter-crystal",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Fork of crystal-lang-tools used by Exercism.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 46062699,
+     "grammar_js_bytes": 79610,
+     "corpus_files": 7,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/will/tree-sitter-crystal",
+     "parser_c_committed": true,
+     "last_commit_year": 2021,
+     "license": "MIT",
+     "note": "Abandoned 2021, small, no external scanner (cannot assert) but very incomplete.",
+     "verified": true,
+     "stars": 22,
+     "parser_c_bytes": 1969887,
+     "grammar_js_bytes": 15348,
+     "corpus_files": 3,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "SQL (generic and dialects)",
+   "repos": [
+    {
+     "url": "https://github.com/DerekStride/tree-sitter-sql",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Generic multi-dialect, the de-facto standard (250 stars; nvim-treesitter, Zed, emacs). Active Nov 2026.",
+     "verified": true,
+     "stars": 250,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 2187,
+     "corpus_files": 35,
+     "external_scanner": true,
+     "parser_c_note": "Not on main; generated src/parser.c is published on the gh-pages branch (verified) and in release artifacts. The pack's Goldziher/tree-sitter-sql is a fork of this."
+    },
+    {
+     "url": "https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot",
+     "parser_c_committed": false,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Generic multi-dialect fork lineage with 452 corpus files, MIT, active Nov 2026; needs generate; 2 stars.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 0,
+     "grammar_js_bytes": 48791,
+     "corpus_files": 452,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/m-novikov/tree-sitter-sql",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "MIT",
+     "note": "PostgreSQL-flavoured generic grammar, 127 stars, unmaintained since 2024.",
+     "verified": true,
+     "stars": 127,
+     "parser_c_bytes": 35756347,
+     "grammar_js_bytes": 38635,
+     "corpus_files": 6,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/gmr/tree-sitter-postgres",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "BSD-3-Clause",
+     "note": "PostgreSQL grammar (2 parsers in repo, 240 KB grammar.js); already in the pack as 'postgres'; best for PG.",
+     "verified": true,
+     "stars": 17,
+     "parser_c_bytes": 824791,
+     "grammar_js_bytes": 245802,
+     "corpus_files": 21,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/chrde/tree-sitter-plpgsql",
+     "parser_c_committed": true,
+     "last_commit_year": 2021,
+     "license": "no license file detected",
+     "note": "PL/pgSQL, 2021, no license.",
+     "verified": true,
+     "stars": 4,
+     "parser_c_bytes": 2626337,
+     "grammar_js_bytes": 26565,
+     "corpus_files": 29,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/Crary-Systems/tree-sitter-tsql",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "BSD-2-Clause",
+     "note": "T-SQL; already in the pack as 'tsql'; 47 corpus files; BSD-2.",
+     "verified": true,
+     "stars": 5,
+     "parser_c_bytes": 3637965,
+     "grammar_js_bytes": 20996,
+     "corpus_files": 47,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/wotjr1649/tree-sitter-mssql",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "T-SQL alternative: 54 corpus files, 27 MB parser.c, MIT, Dec 2026 (alfpricot/tree-sitter-mssql is a sibling).",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 27764842,
+     "grammar_js_bytes": 16523,
+     "corpus_files": 54,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/njank/tree-sitter-plsql",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Oracle PL/SQL: best available (see Part A).",
+     "verified": true,
+     "stars": 4,
+     "parser_c_bytes": 42102630,
+     "grammar_js_bytes": 144056,
+     "corpus_files": 0,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/iliasaz/tree-sitter-sql-orcl",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Oracle SQL + PL/SQL, 44 corpus files, MIT.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 30087085,
+     "grammar_js_bytes": 3073,
+     "corpus_files": 44,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/dhcmrlchtdj/tree-sitter-sqlite",
+     "parser_c_committed": true,
+     "last_commit_year": 2023,
+     "license": "MIT",
+     "note": "SQLite: 52 corpus files, listed in wiki and go-sitter-forest; archived 2023 but complete for SQLite syntax. [archived]",
+     "verified": true,
+     "stars": 23,
+     "parser_c_bytes": 5711023,
+     "grammar_js_bytes": 21324,
+     "corpus_files": 52,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/defin/tree-sitter-sqlite3",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "SQLite alternative, 76 KB grammar, 2026, custom license.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 5809039,
+     "grammar_js_bytes": 78800,
+     "corpus_files": 9,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/WillBooster/tree-sitter-sql",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "SQLite-focused multi-grammar repo, MIT, active Dec 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1534065,
+     "grammar_js_bytes": 51956,
+     "corpus_files": 36,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/takegue/tree-sitter-sql-bigquery",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "BigQuery/GoogleSQL; already in the pack as 'sql_bigquery'.",
+     "verified": true,
+     "stars": 31,
+     "parser_c_bytes": 33225028,
+     "grammar_js_bytes": 55030,
+     "corpus_files": 12,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/kitagry/tree-sitter-bigquery",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "BigQuery alternative, 32 corpus files, MIT, 2025.",
+     "verified": true,
+     "stars": 2,
+     "parser_c_bytes": 34551626,
+     "grammar_js_bytes": 22701,
+     "corpus_files": 32,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "No MySQL/MariaDB-specific grammar was found; DerekStride's grammar has the best MySQL coverage. Recommended: route by dialect (postgres / tsql / sql_bigquery from the pack, + njank plsql, + dhcmrlchtdj sqlite) and fall back to a fresh DerekStride build."
+  },
+  {
+   "language": "INI",
+   "repos": [
+    {
+     "url": "https://github.com/justinmk/tree-sitter-ini",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "Apache-2.0",
+     "note": "The packaged one and the only widely used INI grammar (nvim-treesitter, Helix, Zed). Very strict/minimal.",
+     "verified": true,
+     "stars": 35,
+     "parser_c_bytes": 25149,
+     "grammar_js_bytes": 949,
+     "corpus_files": 1,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/HannHank/tree-sitter-ini",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "OMNeT++ INI dialect, MIT, 2026 - more permissive but dialect-specific.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1057306,
+     "grammar_js_bytes": 7459,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found",
+   "comment": "No better general INI grammar exists. For dialects use the pack's git_config, editorconfig, desktop, properties, toml grammars; real improvement needs a patched fork of justinmk's."
+  },
+  {
+   "language": "Pascal/Delphi",
+   "repos": [
+    {
+     "url": "https://github.com/Isopod/tree-sitter-pascal",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Packaged; still the reference (82 stars, active Nov 2026).",
+     "verified": true,
+     "stars": 82,
+     "parser_c_bytes": 3695875,
+     "grammar_js_bytes": 37228,
+     "corpus_files": 13,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/ChemisTechlabs/tree-sitter-pascal",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Derived from Isopod (same description) with larger grammar (53 KB vs 36 KB), used by the Zed pascal extension, active Nov 2026; custom license.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 19334831,
+     "grammar_js_bytes": 54413,
+     "corpus_files": 15,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/Alexl-git/tree-sitter-delphi13",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Delphi-specific, 64 corpus files (see Part A).",
+     "verified": true,
+     "stars": 4,
+     "parser_c_bytes": 22956462,
+     "grammar_js_bytes": 99683,
+     "corpus_files": 64,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/natan-sysview/tree-sitter-delphi-suite",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Delphi + DFM.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 19993047,
+     "grammar_js_bytes": 70412,
+     "corpus_files": 3,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/pascalabcnet/tree-sitter-pascalabcnet",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "PascalABC.NET dialect, official, active Dec 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 48367078,
+     "grammar_js_bytes": 71283,
+     "corpus_files": 4,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Verilog/SystemVerilog",
+   "repos": [
+    {
+     "url": "https://github.com/gmlarumbe/tree-sitter-systemverilog",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Best: used by nvim-treesitter, Helix, Zed and Emacs verilog-ts-mode; active Nov 2026. Already in the pack as 'systemverilog' - use it for .v files too instead of 'verilog'.",
+     "verified": true,
+     "stars": 63,
+     "parser_c_bytes": 70316414,
+     "grammar_js_bytes": 235525,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/tree-sitter/tree-sitter-verilog",
+     "parser_c_committed": true,
+     "last_commit_year": 2024,
+     "license": "MIT",
+     "note": "The packaged 'verilog'; stale (last commit 2024), weak preprocessor handling.",
+     "verified": true,
+     "stars": 125,
+     "parser_c_bytes": 46381071,
+     "grammar_js_bytes": 147340,
+     "corpus_files": 12,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/3brahimi/tree-sitter-verilog-ams",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "custom/unrecognized license file",
+     "note": "Verilog-AMS / Verilog-A extension, 2026.",
+     "verified": true,
+     "stars": 1,
+     "parser_c_bytes": 83908333,
+     "grammar_js_bytes": 227246,
+     "corpus_files": 15,
+     "external_scanner": true
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "GLSL",
+   "repos": [
+    {
+     "url": "https://github.com/tree-sitter-grammars/tree-sitter-glsl",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "The packaged one (theHamsta/tree-sitter-glsl redirects here); thin extension of tree-sitter-c; last commit Mar 2025.",
+     "verified": true,
+     "stars": 50,
+     "parser_c_bytes": 5515065,
+     "grammar_js_bytes": 5185,
+     "corpus_files": 1,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/Caellian/tree-sitter-glsl",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Independent specification-based GLSL grammar (89 KB grammar.js, 7 corpus files), MIT, 2026 - the only real alternative.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 9668808,
+     "grammar_js_bytes": 91403,
+     "corpus_files": 7,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/taekwombo/tree-sitter-glsl",
+     "parser_c_committed": true,
+     "last_commit_year": 2022,
+     "license": "Unlicense",
+     "note": "Independent, 13 corpus files, Unlicense, 2022.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 3597672,
+     "grammar_js_bytes": 43295,
+     "corpus_files": 13,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "C with heavy preprocessor use",
+   "repos": [
+    {
+     "url": "https://github.com/RemarkIt/tree-sitter-cpp-ai",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Purpose-built: fork of tree-sitter-cpp that parses C/C++ with unexpanded macros (attribute-like macros, macro statements, inline #if) and labels recovered regions; drop-in ('cpp', tree_sitter_cpp); MIT; Nov 2026; 0 stars, AI-developed - evaluate on your corpus.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 72386418,
+     "grammar_js_bytes": 92864,
+     "corpus_files": 22,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/mozilla/rust-code-analysis/tree/master/tree-sitter-mozcpp",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "not detected by API (check repo; unverified)",
+     "note": "Mozilla's relaxed C++ grammar (tree-sitter-cpp + Mozilla macro tolerance), with sibling tree-sitter-preproc (preprocessor-only grammar) and tree-sitter-ccomment. src/parser.c committed (verified). Used in production by rust-code-analysis.",
+     "verified": true
+    },
+    {
+     "url": "https://github.com/UW-HARVEST/tree-sitter-c_preproc",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "no license file detected",
+     "note": "Research grammar for the C preprocessor layer (12 KB grammar), no license, no README.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 1277720,
+     "grammar_js_bytes": 13075,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/tree-sitter/tree-sitter-c",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Baseline (packaged). Upstream treats macros via error recovery only.",
+     "verified": true,
+     "stars": 397,
+     "parser_c_bytes": 3872012,
+     "grammar_js_bytes": 38242,
+     "corpus_files": 8,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Objective-C",
+   "repos": [
+    {
+     "url": "https://github.com/tree-sitter-grammars/tree-sitter-objc",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Packaged; reference grammar (nvim-treesitter, Zed); last commit Jan 2025.",
+     "verified": true,
+     "stars": 42,
+     "parser_c_bytes": 28242603,
+     "grammar_js_bytes": 33686,
+     "corpus_files": 8,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/mulle-cc/tree-sitter-mulle-objc",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Actively maintained grammar for the mulle-objc dialect, 14 corpus files, MIT, Dec 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 26777313,
+     "grammar_js_bytes": 37038,
+     "corpus_files": 14,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/VladimirMakaev/tree-sitter-objcpp",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Objective-C++ (handles .mm and C++-in-headers), 32 corpus files, MIT, 2026.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 52849940,
+     "grammar_js_bytes": 23819,
+     "corpus_files": 32,
+     "external_scanner": true
+    },
+    {
+     "url": "https://github.com/jiyee/tree-sitter-objc",
+     "parser_c_committed": true,
+     "last_commit_year": 2022,
+     "license": "MIT",
+     "note": "Older independent repo, 31 stars, last commit 2022.",
+     "verified": true,
+     "stars": 31,
+     "parser_c_bytes": 25818949,
+     "grammar_js_bytes": 28048,
+     "corpus_files": 15,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/merico-ai/tree-sitter-objc",
+     "parser_c_committed": true,
+     "last_commit_year": 2022,
+     "license": "MIT",
+     "note": "Smaller independent grammar, 2022.",
+     "verified": true,
+     "stars": 19,
+     "parser_c_bytes": 6119971,
+     "grammar_js_bytes": 11795,
+     "corpus_files": 3,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  },
+  {
+   "language": "Makefile",
+   "repos": [
+    {
+     "url": "https://github.com/tree-sitter-grammars/tree-sitter-make",
+     "parser_c_committed": true,
+     "last_commit_year": 2026,
+     "license": "MIT",
+     "note": "Best: maintained fork of alemuller's (pack pins alemuller, last commit 2021); used by nvim-treesitter and Zed; commits through Feb 2026.",
+     "verified": true,
+     "stars": 18,
+     "parser_c_bytes": 945976,
+     "grammar_js_bytes": 13658,
+     "corpus_files": 0,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/make-language-server/tree-sitter-make",
+     "parser_c_committed": true,
+     "last_commit_year": 2025,
+     "license": "MIT",
+     "note": "Another maintained fork, 2025.",
+     "verified": true,
+     "stars": 0,
+     "parser_c_bytes": 981395,
+     "grammar_js_bytes": 13542,
+     "corpus_files": 1,
+     "external_scanner": false
+    },
+    {
+     "url": "https://github.com/alemuller/tree-sitter-make",
+     "parser_c_committed": true,
+     "last_commit_year": 2021,
+     "license": "MIT",
+     "note": "Packaged original; unmaintained.",
+     "verified": true,
+     "stars": 51,
+     "parser_c_bytes": 982138,
+     "grammar_js_bytes": 15930,
+     "corpus_files": 0,
+     "external_scanner": false
+    }
+   ],
+   "status": "found"
+  }
+ ],
+ "catalogues": [
+  {
+   "name": "go-sitter-forest grammars.json",
+   "url": "https://github.com/alexaandru/go-sitter-forest/blob/main/grammars.json",
+   "approx_count": 516,
+   "machine_readable": true,
+   "note": "Single JSON array with language, url, reference and pinned revision per grammar; auto-updated (pushed Dec 2026). 190 names not in the pack (e.g. abap, factor, hy, jsonc, supercollider, sqlite, mips). Best single file to parse."
+  },
+  {
+   "name": "tree-sitter wiki: List of parsers",
+   "url": "https://github.com/tree-sitter/tree-sitter/wiki/List-of-parsers",
+   "approx_count": 533,
+   "machine_readable": true,
+   "note": "Markdown table (raw: https://raw.githubusercontent.com/wiki/tree-sitter/tree-sitter/List-of-parsers.md) with name, repo URL, last commit date, ABI of committed parser.c ('-' if none), grammar.json presence, external scanner. 533 rows / 450 distinct names; ~114 names not in the pack. No pinned revision. Includes GitLab/Codeberg/sourcehut repos."
+  },
+  {
+   "name": "Zed extensions registry",
+   "url": "https://github.com/zed-industries/extensions",
+   "approx_count": 504,
+   "machine_readable": true,
+   "note": "extensions.toml + .gitmodules list ~1,600 extensions; each extension repo's extension.toml has [grammars.<name>] repository + commit. Needs a crawl of ~1,600 manifests (done here: 462 extensions declare grammars, 504 distinct grammar names, ~240 not in the pack). Best source for niche/new languages (autohotkey, autoit, nsis, red, dylan, objectscript, fantom, coffeescript)."
+  },
+  {
+   "name": "tree-sitter-language-pack sources (the pack itself)",
+   "url": "https://github.com/xberg-io/tree-sitter-language-pack/tree/main/sources",
+   "approx_count": 426,
+   "machine_readable": true,
+   "note": "language_definitions.json (repo + rev per language) and grammars.lock.json (license, ABI, hash). Repo moved from kreuzberg-dev/Goldziher to xberg-io. Use as the baseline to diff against."
+  },
+  {
+   "name": "nvim-treesitter parsers.lua",
+   "url": "https://github.com/nvim-treesitter/nvim-treesitter/blob/main/lua/nvim-treesitter/parsers.lua",
+   "approx_count": 319,
+   "machine_readable": true,
+   "note": "Lua table with url + pinned revision (+ location for monorepos) per parser; SUPPORTED_LANGUAGES.md is the human view. High quality bar, but only ~29 names not in the pack."
+  },
+  {
+   "name": "Helix languages.toml",
+   "url": "https://github.com/helix-editor/helix/blob/master/languages.toml",
+   "approx_count": 298,
+   "machine_readable": true,
+   "note": "TOML [[grammar]] entries with git URL + rev (+ subpath). ~26 names not in the pack (e.g. gas, supercollider)."
+  },
+  {
+   "name": "GitHub repository search (name prefix tree-sitter-, topics)",
+   "url": "https://github.com/search?q=tree-sitter-+in%3Aname+fork%3Afalse&type=repositories",
+   "approx_count": 6300,
+   "machine_readable": true,
+   "note": "REST search API: ~6,300 non-fork repos named tree-sitter-*; topic:tree-sitter 3,517; topic:tree-sitter-parser 104; topic:tree-sitter-grammar 94 (topics are sparsely used - name search is far more complete). Only way to reach the long tail (most Part A hits came from here); very noisy, no quality signal, 1,000-result cap per query so page by name prefix."
+  },
+  {
+   "name": "sogaiu/ts-questions grammar repository list",
+   "url": "https://github.com/sogaiu/ts-questions/blob/master/ts-grammar-repositories.txt",
+   "approx_count": 469,
+   "machine_readable": true,
+   "note": "Plain text, one repo URL per line (GitHub, GitLab, Codeberg, sourcehut). Last updated Jul 2025. ~80 not in the pack. No revisions."
+  },
+  {
+   "name": "tree-sitter-grammars GitHub org (+ tree-sitter org)",
+   "url": "https://github.com/tree-sitter-grammars",
+   "approx_count": 88,
+   "machine_readable": true,
+   "note": "88 public repos (tree-sitter org: 56, about 25 grammars). Enumerable via GitHub API. Curated, well maintained, but almost all already in the pack; useful mainly as the 'maintained fork' source (make, glsl, objc, tcl)."
+  },
+  {
+   "name": "Exercism tree-sitter-* repos",
+   "url": "https://github.com/orgs/exercism/repositories?q=tree-sitter",
+   "approx_count": 25,
+   "machine_readable": true,
+   "note": "~25 grammars maintained for Exercism's code representer, incl. rare ones: j, raku, coffeescript, lfe, pharo-smalltalk, arm64-assembly, cobol, crystal, euphoria, arturo, 8th, uiua, pyret, futhark."
+  },
+  {
+   "name": "Emacs tree-sitter-langs",
+   "url": "https://github.com/emacs-tree-sitter/tree-sitter-langs",
+   "approx_count": 117,
+   "machine_readable": true,
+   "note": ".gitmodules gives repo URL + pinned submodule commit for ~117 grammars; only ~5 not in the pack."
+  },
+  {
+   "name": "Emacs treesit-auto",
+   "url": "https://github.com/renzmann/treesit-auto",
+   "approx_count": 62,
+   "machine_readable": false,
+   "note": "~62 recipes embedded in elisp (treesit-auto.el) with URL and optional revision; regex-parseable; nothing beyond the pack."
+  },
+  {
+   "name": "arborium (Rust bundle)",
+   "url": "https://github.com/bearcove/arborium",
+   "approx_count": null,
+   "machine_readable": true,
+   "note": "Vendored grammar bundle with per-language arborium.kdl metadata under langs/group-*/; count not measured (unverified, roughly 100-200). Largely overlaps the pack."
+  },
+  {
+   "name": "PyPI tree-sitter-* packages",
+   "url": "https://pypi.org/simple/",
+   "approx_count": 328,
+   "machine_readable": true,
+   "note": "328 projects with the tree-sitter- prefix (simple index JSON); wheels ship compiled parsers so no generate step, but repo/revision must be read per project and many are bindings/dupes. E.g. tree-sitter-objectscript."
+  },
+  {
+   "name": "crates.io tree-sitter-* crates",
+   "url": "https://crates.io/search?q=tree-sitter-",
+   "approx_count": 3400,
+   "machine_readable": true,
+   "note": "~3,400 search hits for 'tree-sitter-' (includes non-grammar crates and re-vendored bundles such as arborium-*). API/db-dump is machine-readable; crates include src/parser.c. Noisy."
+  },
+  {
+   "name": "npm tree-sitter-* packages",
+   "url": "https://www.npmjs.com/search?q=tree-sitter-",
+   "approx_count": null,
+   "machine_readable": true,
+   "note": "Registry search API usable but count unreliable (text search returned an implausible total); many stale packages. Lowest priority. Count unverified."
+  }
+ ]
+}
