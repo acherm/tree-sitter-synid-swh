@@ -45,7 +45,8 @@ def main():
     gkeys = {g: keys(MANUAL.get(g, [g.split("@")[0]])) for g in grammars}
     local = OUT / "mapping.json"
     exts = json.load(open(local if local.exists() else paths.RESULTS / "mapping.json"))["extensions"]
-    usable = {g for g in grammars if stats[g]["verdict"] in ("good", "candidates", "near")}
+    also = tuple(sys.argv[sys.argv.index("--also") + 1].split(",")) if "--also" in sys.argv else ()  # try more verdicts
+    usable = {g for g in grammars if stats[g]["verdict"] in ("good", "candidates", "near") + also}
     strict = {g for g in grammars if stats[g]["verdict"] == "good"}
     by_key = collections.defaultdict(list)
     for g in usable:
@@ -92,7 +93,7 @@ def main():
     for b in benches:
         d = BENCH / "benchmarks" / b
         tier = json.loads((d / "card.json").read_text()).get("headline_tier")
-        _, syn = score.read_run(d / SYNID)
+        _, syn = score.read_run(d / (sys.argv[sys.argv.index("--synid") + 1] if "--synid" in sys.argv else SYNID))
         _, jev = score.read_run(d / JEV)
         for i, c in score.read_cases(d).items():
             if (tier and c.get("tier") != tier) or i not in M:
@@ -154,6 +155,8 @@ def main():
             L = loss[cause]
             L["n"] += 1; L["llm_right"] += step == "llm" and label_right; L["wrong"] += not label_right
             L["llm"] += step == "llm"; L[case] += 1
+            if cause == "no grammar":
+                L["lang:" + c["expected"]] += 1
 
     n = tot["n"]
     R = []
@@ -207,6 +210,11 @@ def main():
         w(f"| {label} | {L['n']:,} | {pct(L['n'], n)} | {L['llm_right']:,} | {L['wrong']:,} | {top} | {lever} |")
     allL = sum(L["n"] for L in loss.values())
     w(f"| **total** | **{allL:,}** | {pct(allL, n)} | {sum(L['llm_right'] for L in loss.values()):,} | {sum(L['wrong'] for L in loss.values()):,} | | |")
+    if also or "--synid" in sys.argv:
+        print(f"with {also}: workflow right {pct(tot['right'], n)}; tree-sitter settles {tot['tree-sitter']} → {pct(tot['tree-sitter:right'], tot['tree-sitter'])}; "
+              f"LLM for {pct(tot['llm'], n)}; no-grammar losses {loss['no grammar']['n']}; Synid alone {pct(tot['synid_alone'], n)}; "
+              f"no LLM at all {pct(tot['synid:right'] + tot['tree-sitter:right'] + sum(T[k]['llm:fallback'] for k, _, _ in CASES), n)}")
+        return
     json.dump({"kinds": K, "n": n, "total": tot, "cases": T, "losses": loss,
                "causes": [{"key": k, "label": l, "lever": v} for k, l, v in CAUSES]}, open(OUT / "pipeline.json", "w"), indent=1)
     (OUT / "PIPELINE.md").write_text("\n".join(R) + "\n")
