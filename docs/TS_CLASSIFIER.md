@@ -15,7 +15,10 @@ tool's authors; it has not been formatted or linted. Ask for access.
 - **`check --mapping <json> [--claim <language>]`**: uses a mapping — extension → candidate
   languages → grammars with a measured verdict — to decide among candidates, or to confirm or
   question a claimed language. A broken grammar is not run; a permissive one only counts with a
-  `require` query.
+  `require` query; a clean parse counts only if its tree has some structure (`min_kinds`, 5 in the
+  mapping exported here); a claim that the extension does not propose is reported as a *clash*,
+  and the extension's languages are then tested too; errors under a weak grammar still question a
+  claim.
 
 The existing commands are unchanged.
 
@@ -28,4 +31,4 @@ languages with at least one grammar, each grammar with its verdict (`good`, `can
 - Two candidate languages served by the same grammar (JSON and an OpenAPI document, both parsed by
   `json`) both "parse", and `check` answers "several parse" where it should group them.
 - Native grammars run in-process: a scanner that aborts ends the batch.
-- The thresholds (1 % of bytes in error for "near") are fixed in the mapping's making, not tuned per grammar.
+- The thresholds (1 % of bytes in error for "near", 5 kinds of nodes) are global, not tuned per grammar.

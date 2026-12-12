@@ -56,14 +56,17 @@ the scripts of `bench/`; `ts_pipeline.py` simulates the whole workflow and attri
 **2 · Diagnose.** Rank the causes of loss twice: by files still wrong (accuracy to gain) and by
 LLM calls spent (cost to save). Today:
 
-| cause | files | LLM calls it costs | still wrong | component |
-|---|---:|---:|---:|---|
-| extension unknown or absent | 21.9 % | 1,594 | 1,800 | mapping, context, rules |
-| no usable grammar for the true language | 8.7 % | 861 | 175 | grammars |
-| the mapping misses the true language | 4.5 % | 432 | 215 | mapping |
-| Synid's wrong answer is kept | 4.1 % | 0 | 425 | Synid, grammars |
-| the grammar leaves errors on its language | 2.2 % | 227 | 13 | grammars |
-| several candidates parse; a wrong one parses | 0.4 % | 33 | 11 | queries |
+<!-- gen:losses -->
+| # | cause | files | LLM calls it costs | the LLM rescues | still wrong | who can act |
+|---:|---|---:|---:|---:|---:|---|
+| 1 | The extension is unknown or absent | 22.0 % | 1,790 | 885 | 1,379 | mapping: new extensions; context; heuristics |
+| 2 | The true language has no usable grammar | 7.2 % | 707 | 656 | 88 | grammars: harvest, repair or synthesize |
+| 3 | The true language is not among the extension's candidates | 4.8 % | 458 | 183 | 309 | mapping: add the language, or weights |
+| 4 | The true language's grammar leaves errors on the file | 4.6 % | 474 | 458 | 16 | grammars: dialects, preprocessor, relax |
+| 5 | Synid's wrong answer was kept | 3.6 % | 0 | 0 | 370 | Synid; a refuting grammar |
+| 6 | Several candidates parse | 0.5 % | 55 | 44 | 11 | queries that tell them apart; nested languages |
+| 7 | A wrong language parses (and the right one does not) | 0.1 % | 0 | 0 | 6 | content check; stricter grammar |
+<!-- /gen -->
 
 **3 · Propose.** One agent, one component, one change — small enough to be judged alone.
 
@@ -96,35 +99,44 @@ mapping, the registry and the thresholds that deployment uses are regenerated.
 
 ## Indicators: accuracy and cost together
 
-| indicator | today | from |
-|---|---:|---|
-| workflow right | 74.3 % | `results/PIPELINE.md` |
-| files sent to the LLM | 30.6 % | |
-| right with no LLM at all | 60.5 % | |
-| right with an LLM call for at most 15 % of files | 70.2 % | |
-| settled by tree-sitter, and right | 5.9 %, 88.6 % | |
-| losses by cause | table above | |
-| languages with a usable grammar (Linguist's 836) | 179 | `results/INVENTORY.md` |
-| grammars that hang, crash or time out | 267 of 606 | `results/REPORT.md` |
+<!-- gen:indicators -->
+| indicator | today |
+|---|---:|
+| workflow right | 78.8 % |
+| files sent to the LLM | 33.9 % |
+| right with no LLM at all | 60.9 % |
+| right with an LLM for about 13 % of files | 70.4 % |
+| settled by tree-sitter, and right | 6.3 %, 88.2 % |
+| files not settled rightly without an LLM | 42.9 % |
+<!-- /gen -->
+
+Coverage (languages and extensions with a usable grammar) and robustness (hangs, crashes,
+timeouts) are in [results/INVENTORY.md](../results/INVENTORY.md) and
+[results/REPORT.md](../results/REPORT.md).
 
 The cost curve is the thing to move, not one number:
 
+<!-- gen:cost -->
 | LLM asked for | files sent to the LLM | right | gain per 100 calls |
 |---|---:|---:|---:|
-| nothing | 0 % | 60.5 % | |
-| + ambiguous extension and no answer from Synid | 8.4 % | 66.9 % | +76 |
-| + ambiguous extension and Synid outside the candidates | 10.3 % | 68.3 % | +76 |
-| + single-language extension and no answer, or a clash | 13.4 % | 70.2 % | +58 to +68 |
-| + no candidate | 28.9 % | 74.3 % | +26 |
-| + Synid's pick refuted by its grammar | 30.6 % | 74.3 % | +3 |
-| every file (Jev alone) | 100 % | 73.3 % | |
+| nothing: Synid, the mapping and tree-sitter only | 0 % | 60.9 % | |
+| + single-language extension, Synid gives none | 1.7 % | 62.2 % | +80 |
+| + ambiguous extension, Synid gives none | 9.8 % | 68.3 % | +75 |
+| + ambiguous extension, Synid names a language outside it | 11.6 % | 69.6 % | +71 |
+| + single-language extension, Synid names another | 13.0 % | 70.4 % | +59 |
+| + no candidate, Synid's language refuted by its grammar | 18.9 % | 73.3 % | +49 |
+| + no candidate, Synid gives none | 30.4 % | 78.6 % | +45 |
+| + ambiguous extension, Synid's pick refuted by its grammar | 33.9 % | 78.8 % | +7 |
+| every file (Jev alone, among candidates) | 100 % | 80.5 % | |
+<!-- /gen -->
 
 An improvement is anything that lifts this curve: a grammar that settles files without a call
 moves it left; a better mapping moves it up.
 
-**Orders of magnitude for cost.** The LLM is the only step paid per file: at Jev's price, about
-$200 per million files with one call each, $1,000 with five (a search over 836 languages). The
-workflow asks for 31 % of files and can pass a handful of candidates: $60 to $300 per million.
+**Orders of magnitude for cost.** The LLM is the only step paid per file.
+<!-- gen:costnote -->
+At Jev's price (about $0.0002 a call), a million files cost $200 with one call each and $1,000 with five. The workflow costs $68 to $339 for 78.8 % right; stopping after the cases that gain most (13 % of files), $26 to $130 for 70.4 %. One call when the LLM chooses among a few candidates, more when it must search a long list.
+<!-- /gen -->
 Tree-sitter costs compute: 6.5 ms per parse on average here, for a few candidate grammars per file
 rather than hundreds; hangs are the risk, not the average. Synid's cost was not measured.
 

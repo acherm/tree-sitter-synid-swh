@@ -20,6 +20,7 @@ import paths
 HERE = str(paths.WORK)
 REG = os.path.join(HERE, "registry", "native")
 PACK = str(paths.PACK_CACHE)
+MIN_KINDS = 5  # a clean parse counts with at least this many kinds of named nodes (ts_content.py)
 REQUIRE = {"php": "(php_tag)"}  # grammar → a query that must match for a clean parse to count
 # the pack's grammars whose library is not named after them
 PACK_LIB = {"avro": "apache_avro", "csharp": "c_sharp", "css": "css_orchard", "embeddedtemplate": "embedded_template",
@@ -64,7 +65,9 @@ def main():
     for pid, l in cand["languages"].items():
         lk = keys([n for n in [l.get("linguist"), l.get("name"), *l.get("aliases", [])] if n])
         gs = [g for g in ref if keys(stats[g]["names"]) & lk]
-        gs.sort(key=lambda g: (RANK.index(stats[g]["verdict"]),
+        own_name = keys([l.get("linguist") or l["name"]])  # a grammar named after the language comes first
+        gs.sort(key=lambda g: (not (keys(stats[g]["names"][:1]) & own_name) or stats[g]["verdict"] in ("broken", "permissive"),
+                               RANK.index(stats[g]["verdict"]),
                                -(stats[g].get("own_ok", 0) / max(1, stats[g].get("own", 0))), stats[g]["far"]))
         if gs:
             languages[name(pid)] = {"grammars": [
@@ -74,7 +77,7 @@ def main():
                               "within_1pct": stats[g].get("own_near", 0), "false_accept_rate": round(stats[g]["far"], 4)}}
                 for g in gs]}
     extensions = {e: sorted({name(p) for p in pids}) for e, pids in cand["by_ext"].items()}
-    out = {"version": 1,
+    out = {"version": 2, "min_kinds": MIN_KINDS,
            "source": "synid-bench parses (ts_matrix.py, ts_coverage.py); candidates: " + cand["source"],
            "verdicts": {"good": "parses at least 70 % of its language's files and at most 2 % of the others",
                         "candidates": "parses its language, and more than 2 % of the other files",

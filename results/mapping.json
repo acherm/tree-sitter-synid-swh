@@ -1,5 +1,6 @@
 {
- "version": 1,
+ "version": 2,
+ "min_kinds": 5,
  "source": "synid-bench parses (ts_matrix.py, ts_coverage.py); candidates: PL-ultimate-llm 274fa4cc8 2026-10-03, data/derived/pl_taxonomy (ext_claim minus deprecated/disputed, ext_evidence) and Linguist's file names",
  "verdicts": {
   "good": "parses at least 70 % of its language's files and at most 2 % of the others",
@@ -8960,6 +8961,16 @@
   "HTML+EEX": {
    "grammars": [
     {
+     "lang": "native:heex@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 5,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.4995
+     }
+    },
+    {
      "lang": "native:elixir@pack-2.1.0",
      "verdict": "candidates",
      "measured": {
@@ -8977,16 +8988,6 @@
       "clean": 5,
       "within_1pct": 0,
       "false_accept_rate": 0.9941
-     }
-    },
-    {
-     "lang": "native:heex@pack-2.1.0",
-     "verdict": "weak",
-     "measured": {
-      "own_files": 5,
-      "clean": 3,
-      "within_1pct": 0,
-      "false_accept_rate": 0.4995
      }
     }
    ]
@@ -10813,6 +10814,16 @@
   "Python": {
    "grammars": [
     {
+     "lang": "native:python_orchard@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 54,
+      "clean": 51,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0339
+     }
+    },
+    {
      "lang": "native:starlark@pack-2.1.0",
      "verdict": "candidates",
      "measured": {
@@ -10830,16 +10841,6 @@
       "clean": 3,
       "within_1pct": 0,
       "false_accept_rate": 0.0381
-     }
-    },
-    {
-     "lang": "native:python_orchard@pack-2.1.0",
-     "verdict": "candidates",
-     "measured": {
-      "own_files": 54,
-      "clean": 51,
-      "within_1pct": 2,
-      "false_accept_rate": 0.0339
      }
     }
    ]
@@ -11189,16 +11190,6 @@
   "Sage": {
    "grammars": [
     {
-     "lang": "native:starlark@pack-2.1.0",
-     "verdict": "candidates",
-     "measured": {
-      "own_files": 12,
-      "clean": 12,
-      "within_1pct": 0,
-      "false_accept_rate": 0.0322
-     }
-    },
-    {
      "lang": "native:sage@forest",
      "verdict": "candidates",
      "measured": {
@@ -11206,6 +11197,16 @@
       "clean": 3,
       "within_1pct": 0,
       "false_accept_rate": 0.0381
+     }
+    },
+    {
+     "lang": "native:starlark@pack-2.1.0",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 12,
+      "clean": 12,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0322
      }
     },
     {
@@ -11485,16 +11486,6 @@
   "SQL": {
    "grammars": [
     {
-     "lang": "native:postgres@pack-2.1.0",
-     "verdict": "weak",
-     "measured": {
-      "own_files": 65,
-      "clean": 31,
-      "within_1pct": 5,
-      "false_accept_rate": 0.001
-     }
-    },
-    {
      "lang": "native:sql@pack-2.1.0",
      "verdict": "weak",
      "measured": {
@@ -11512,6 +11503,16 @@
       "clean": 10,
       "within_1pct": 1,
       "false_accept_rate": 0.0022
+     }
+    },
+    {
+     "lang": "native:postgres@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 65,
+      "clean": 31,
+      "within_1pct": 5,
+      "false_accept_rate": 0.001
      }
     }
    ]
@@ -12109,16 +12110,6 @@
   "V": {
    "grammars": [
     {
-     "lang": "native:verilog@pack-2.1.0",
-     "verdict": "near",
-     "measured": {
-      "own_files": 43,
-      "clean": 24,
-      "within_1pct": 9,
-      "false_accept_rate": 0.0015
-     }
-    },
-    {
      "lang": "native:v@pack-2.1.0",
      "verdict": "weak",
      "measured": {
@@ -12126,6 +12117,16 @@
       "clean": 11,
       "within_1pct": 4,
       "false_accept_rate": 0.0461
+     }
+    },
+    {
+     "lang": "native:verilog@pack-2.1.0",
+     "verdict": "near",
+     "measured": {
+      "own_files": 43,
+      "clean": 24,
+      "within_1pct": 9,
+      "false_accept_rate": 0.0015
      }
     },
     {
@@ -12181,16 +12182,6 @@
      }
     },
     {
-     "lang": "native:v@pack-2.1.0",
-     "verdict": "weak",
-     "measured": {
-      "own_files": 30,
-      "clean": 11,
-      "within_1pct": 4,
-      "false_accept_rate": 0.0461
-     }
-    },
-    {
      "lang": "native:hdl@pack-2.1.0",
      "verdict": "weak",
      "measured": {
@@ -12198,6 +12189,16 @@
       "clean": 0,
       "within_1pct": 0,
       "false_accept_rate": 0.0005
+     }
+    },
+    {
+     "lang": "native:v@pack-2.1.0",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 11,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0461
      }
     }
    ]

@@ -28,14 +28,14 @@ The 606 measured grammars, by verdict:
 
 ## Languages
 
-Of GitHub Linguist's 836 languages, 342 have at least one measured grammar (40.9 %); 179 have one whose answer means something (good, candidates or near).
+Of GitHub Linguist's 836 languages, 342 have at least one measured grammar (40.9 %); 177 have one whose answer means something (good, candidates or near).
 
 | best grammar of the language | Linguist languages | all languages of the mapping |
 |---|---:|---:|
 | good | 72 | 74 |
-| candidates | 64 | 72 |
-| near | 43 | 47 |
-| weak | 76 | 78 |
+| candidates | 63 | 71 |
+| near | 42 | 46 |
+| weak | 78 | 80 |
 | permissive | 31 | 33 |
 | broken | 4 | 5 |
 | unmeasured | 52 | 69 |
@@ -49,13 +49,13 @@ The mapping knows 2,030 extensions (PL-ultimate-llm's extension → language cla
 
 | extensions | count | share of the mapping's extensions | share of Software Heritage's files |
 |---|---:|---:|---:|
-| every candidate language has a usable grammar | 560 | 27.6 % | 31.2 % |
-| some candidate language has a usable grammar | 100 | 4.9 % | 30.4 % |
-| grammars, none usable (weak, permissive, broken, unmeasured) | 336 | 16.6 % | 10.3 % |
+| every candidate language has a usable grammar | 554 | 27.3 % | 31.1 % |
+| some candidate language has a usable grammar | 105 | 5.2 % | 30.5 % |
+| grammars, none usable (weak, permissive, broken, unmeasured) | 337 | 16.6 % | 10.3 % |
 | no grammar | 1,034 | 50.9 % | 15.4 % |
 | extensions the mapping does not know | — | — | 12.7 % |
 
-388 extensions have several candidate languages — where a parse can decide; 83 of them have a usable grammar for every candidate, 100 for some.
+388 extensions have several candidate languages — where a parse can decide; 78 of them have a usable grammar for every candidate, 105 for some.
 
 The largest extensions without a usable grammar: `.png` (1140 M), `.md` (961 M), `.jpg` (827 M), `.txt` (798 M), `.csv` (377 M), `.web` (328 M), `.meta` (283 M), `.pdf` (150 M), `.svg` (148 M), `.scss` (109 M), `.gz` (93 M), `.jpeg` (70 M), `.o` (67 M), `.bin` (66 M), `.po` (63 M).
 

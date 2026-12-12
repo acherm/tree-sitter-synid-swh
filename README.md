@@ -18,10 +18,10 @@ We ran every grammar we could get on the 13,043 labelled files of synid-bench (1
 |---|---|
 | **Grammars** | **606** measured on every benchmark: 426 from tree-sitter-language-pack, 168 harvested from a catalogue, 11 from other repositories, 1 synthesized. |
 | **Their verdicts** | 70 good · 57 tell candidates apart · 41 near · 80 weak · 58 accept almost anything · 20 hang or crash · 280 not measurable (too few files) |
-| **Languages** | Of GitHub Linguist's 836 languages, **342** have a grammar and **179** have one whose answer means something. |
+| **Languages** | Of GitHub Linguist's 836 languages, **342** have a grammar and **177** have one whose answer means something. |
 | **File extensions** | Of the 2,030 extensions of the mapping, **660** have a usable grammar for at least one candidate language (560 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
 | **Ambiguous extensions** | 388 extensions have several candidate languages; 183 of them have a usable grammar for some or all candidates. |
-| **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt: right on **74.3 %** of the benchmark with an LLM call for 31 % of files (Jev alone, a call per file: 73.3 %; Synid alone: 55.4 %). |
+| **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt: right on **78.8 %** of the benchmark with an LLM call for 34 % of files, and on 70 % with a call for 13 %. Synid alone: 55.4 %. Jev asked for every file: 80.5 % among the extension's candidates, 73.3 % over 836 languages. |
 
 **[Dashboard](docs/dashboard.html)** (one self-contained HTML page: download and open it): every
 language and extension, covered, partly covered or missing, ranked by the files at stake.
@@ -70,6 +70,7 @@ Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev
 | [Limits](docs/LIMITS.md) | A benchmark, not the archive; in-sample verdicts; names matched by name; few files per language. |
 | [Workflow](docs/WORKFLOW.md) | Who decides a file's language, case by case: the extension's candidates, Synid, tree-sitter, an LLM on doubt. What each step is worth, what it costs, and where the losses are. |
 | [Self-improving pipeline](docs/SELF_IMPROVEMENT.md) | A loop — measure, diagnose, propose, test, decide, release — in which agents change one component at a time and a held-out half of the benchmark decides. A design, not yet built. |
+| [For Synid](docs/FOR_SYNID.md) | What this experiment suggests for Synid itself: distrust an answer the extension does not propose; return candidates rather than `Text`. |
 | [Open questions](docs/OPEN_QUESTIONS.md) | The head grammars, a content check for permissive grammars, hang protection, synthesis on harder languages, a held-out evaluation on real repositories. |
 
 ## Layout
