@@ -14,6 +14,7 @@ with its verdict measured on synid-bench (out/grammar_stats.json, from ts_covera
 a few permissive grammars the construct a file must contain (`require`)."""
 import csv, glob, json, os, re, shutil, subprocess, sys
 from ts_analyze import BENCH, OUT, keys
+from ts_coverage import REUSE
 
 import paths
 
@@ -37,6 +38,8 @@ def symbol(lib):
 
 
 def main():
+    BASES = json.load(open(paths.RESULTS / "bases.json"))
+    out_name = "mapping-proposed.json" if "--with-proposed" in sys.argv else "mapping.json"
     stats = json.load(open(OUT / "grammar_stats.json"))
     ref = {}  # our grammar name → ts_classifier's --lang
     for g in stats:
@@ -65,6 +68,7 @@ def main():
     for pid, l in cand["languages"].items():
         lk = keys([n for n in [l.get("linguist"), l.get("name"), *l.get("aliases", [])] if n])
         gs = [g for g in ref if keys(stats[g]["names"]) & lk]
+        gs += [g for g, others in REUSE.items() if g in ref and g not in gs and keys(others) & lk]  # parsed by another's grammar
         own_name = keys([l.get("linguist") or l["name"]])  # a grammar named after the language comes first
         gs.sort(key=lambda g: (not (keys(stats[g]["names"][:1]) & own_name) or stats[g]["verdict"] in ("broken", "permissive"),
                                RANK.index(stats[g]["verdict"]),
@@ -85,10 +89,10 @@ def main():
                         "weak": "fails most of its language's files", "permissive": "parses at least half of all files",
                         "broken": "hangs or crashes", "unmeasured": "fewer than 3 files of its language"},
            "extensions": extensions, "languages": languages,
-           "bases": json.load(open(paths.RESULTS / "bases.json"))["bases"],
+           "bases": {**BASES["bases"], **(BASES.get("proposed", {}) if "--with-proposed" in sys.argv else {})},
            "refinements": {k: {"query": v["query"], "capture": v["capture"], "labels": v["labels"]}
                            for k, v in json.load(open(paths.RESULTS / "refinements.json")).items() if k != "about"}}
-    json.dump(out, open(OUT / "mapping.json", "w"), indent=1, ensure_ascii=False)
+    json.dump(out, open(OUT / out_name, "w"), indent=1, ensure_ascii=False)
     import collections
     print(len(ref), "grammars in the registry;", len(languages), "languages with a grammar;", len(extensions), "extensions")
     print(collections.Counter(l["grammars"][0]["verdict"] for l in languages.values()))

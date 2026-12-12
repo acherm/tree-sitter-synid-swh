@@ -28,6 +28,23 @@ the language Synid named, and Synid is right on all 14.
 **Suggestion.** Expose the clash (a flag, or a lower score), or let the extension's candidates
 bound the classifier's answer.
 
+On real repositories the same signal is much larger. In a sample of 40 repositories of popular-1k
+(31,000 files, [results/POPULAR1K.md](../results/POPULAR1K.md)), Synid names a language that the
+extension does not propose for 16.5 % of the files:
+
+| extension | Synid says | files | what parses |
+|---|---|---:|---|
+| `.js` | GDScript | 765 | JavaScript, for 667 |
+| `.js` | Python | 488 | JavaScript, for 475 |
+| `.json` | Carbon, SWIG, GDScript, scdoc, Python, ActionScript, TSQL | 1,149 | JSON |
+| `.html` | XML | 317 | HTML |
+| `.css` | Assembly, Objective-J | 220 | CSS |
+| `.yml` | TSQL, Jasmin, ActionScript | 237 | YAML |
+| `.jsx` | Python | 51 | JavaScript, for all 51 |
+
+No label says who is right there, but the grammar of the extension's language parses most of these
+files.
+
 ## 2. `Text` hides Synid's doubt
 
 Synid returns several languages for 0.2 % of the files; when undecided it mostly answers `Text`

@@ -156,14 +156,14 @@ rather than hundreds; hangs are the risk, not the average. Synid's cost was not 
 <!-- gen:loop -->
 The loop proposes on the development half, decides on the validation quarter, and reports on the test quarter. Its target is one number, the utility: the share of files labelled rightly minus 0.1 × the share sent to the LLM (a point of accuracy is worth 10 points of LLM calls; a setting). A change to the pipeline is accepted if the utility rises on both; a grammar, if on the validation quarter it parses at least 70 % of its language's files and at most 2 % of the others, and the utility does not fall. A gain that the validation quarter has no file to confirm is left pending, for an expert.
 
-So far: 108 proposals ([results/LOOP.md](../results/LOOP.md)).
+So far: 109 proposals ([results/LOOP.md](../results/LOOP.md)).
 
 | agent | accepted | pending | rejected |
 |---|---:|---:|---:|
 | grammar | 2 | 0 | 0 |
 | harvest | 0 | 0 | 4 |
 | mapping | 1 | 8 | 91 |
-| policy | 1 | 0 | 1 |
+| policy | 1 | 0 | 2 |
 
 Accepted: .fsf may be XML; grammar ampl@loop for AMPL; grammar arc@loop for Arc; bases = True (when a language and one that extends it both parse, keep the base).
 
@@ -227,9 +227,18 @@ What this says today:
   so nothing can be learned for them. Where a language comes back, the stake is about one point,
   and measuring it needs new LLM answers (cents).
 - **The largest stakes belong to the LLM step and to Synid**, which this loop does not change yet.
-- **The priorities are the benchmark's.** On a sample of the archive, where a few languages hold
-  most files, the same plan would rank the grammars of the head first: the plan should be
-  recomputed there before investing.
+- **The priorities are the benchmark's, and real repositories say otherwise.** On a sample of
+  popular-1k ([results/POPULAR1K.md](../results/POPULAR1K.md)) the first stake is Synid's answers
+  that the file's extension contradicts (16.5 % of files: `.js` answered GDScript, `.json` answered
+  Carbon), then formats built on another (an OpenAPI document and plain JSON parse alike), then a
+  handful of weak grammars of common formats (SCSS, SQL, ignore lists). The grammars of the head
+  are in good shape there: Java, Go, Python, JavaScript and TypeScript parse 96–98 % of their
+  files, C++ 90 %, C 88 %.
+- **The benchmark cannot judge everything.** A rule for formats built on another takes the files
+  sent to the LLM from 17 % to 8 % on that sample, and changes nothing on the benchmark, which has
+  almost no such file: the loop's rule rejects it. It is kept apart as *proposed*
+  (`results/bases.json`) until a person decides — and the loop needs a second kind of evidence,
+  indicators without labels measured on real repositories.
 
 ## What exists, what is missing
 

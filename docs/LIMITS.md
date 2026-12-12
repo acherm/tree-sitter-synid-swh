@@ -16,6 +16,10 @@ A grammar's verdict comes from its parses of the benchmark's files (`bench/ts_co
   files, before the split existed; and the reports that describe grammars and coverage
   (`REPORT.md`, `COVERAGE.md`, `INVENTORY.md`, the dashboard, `mapping.json`) use all the files, as
   a description should. In-sample and held-out figures of the workflow differ by half a point.
+- **A first look at real repositories** ([results/POPULAR1K.md](../results/POPULAR1K.md)): 40
+  repositories of popular-1k, without labels. It shows how the files fall into the workflow's cases
+  and what each step would settle, not who is right; it is 40 repositories, those over 150 MB left
+  out, read at their head and not from the archive.
 - **The benchmark is not the archive.** synid-bench spreads its files over many rare languages
   (hello-world programs, Rosetta Code). Rates per grammar often rest on fewer than 30 files; nothing
   here says how often a file drawn from Software Heritage parses.

@@ -1,0 +1,416 @@
+{
+ "dataset": "2025-05-18-popular-1k",
+ "seed": 20250518,
+ "picked": [
+  {
+   "url": "https://github.com/jeecgboot/JeecgBoot",
+   "slug": "jeecgboot/JeecgBoot",
+   "kb": 103192,
+   "language": "Java",
+   "stars": 48783,
+   "commit": "909c80430912d03b9ebd090b64919a3e187cf183"
+  },
+  {
+   "url": "https://github.com/d3/d3",
+   "slug": "d3/d3",
+   "kb": 59355,
+   "language": "Shell",
+   "stars": 114122,
+   "commit": "7b634fc81455388e8ac4c2f7fbf79b20e16b94a8"
+  },
+  {
+   "url": "https://github.com/microsoft/autogen",
+   "slug": "microsoft/autogen",
+   "kb": 148819,
+   "language": "Python",
+   "stars": 61987,
+   "commit": "8390985108cb1e3881f5f7297765758d8ad2540c"
+  },
+  {
+   "url": "https://github.com/jesseduffield/lazydocker",
+   "slug": "jesseduffield/lazydocker",
+   "kb": 30202,
+   "language": "Go",
+   "stars": 53621,
+   "commit": "596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb"
+  },
+  {
+   "url": "https://github.com/x64dbg/x64dbg",
+   "slug": "x64dbg/x64dbg",
+   "kb": 65966,
+   "language": "C++",
+   "stars": 50560,
+   "commit": "e77968e1d34efdda59ca50260a4d1dcfdfbca5fa"
+  },
+  {
+   "url": "https://github.com/termux/termux-app",
+   "slug": "termux/termux-app",
+   "kb": 5343,
+   "language": "Java",
+   "stars": 66834,
+   "commit": "29e2f153cbc2434c7a448b16125cd800889ccf15"
+  },
+  {
+   "url": "https://github.com/tiimgreen/github-cheat-sheet",
+   "slug": "tiimgreen/github-cheat-sheet",
+   "kb": 776,
+   "language": null,
+   "stars": 60919,
+   "commit": "746af1b42356973f66627319bbaf4ac5157c5308"
+  },
+  {
+   "url": "https://github.com/realpython/python-guide",
+   "slug": "realpython/python-guide",
+   "kb": 7212,
+   "language": "Batchfile",
+   "stars": 29962,
+   "commit": "c2c8ee9d997c01c2c9a6e41daa7a735384f43b57"
+  },
+  {
+   "url": "https://github.com/reduxjs/redux",
+   "slug": "reduxjs/redux",
+   "kb": 35720,
+   "language": "TypeScript",
+   "stars": 61404,
+   "commit": "ce8d8362218b43219437badba5ec23e3cfaa918e"
+  },
+  {
+   "url": "https://github.com/lyswhut/lx-music-desktop",
+   "slug": "lyswhut/lx-music-desktop",
+   "kb": 92476,
+   "language": "TypeScript",
+   "stars": 56281,
+   "commit": "84b463818107c13933505d937519f3554225f537"
+  },
+  {
+   "url": "https://github.com/parcel-bundler/parcel",
+   "slug": "parcel-bundler/parcel",
+   "kb": 70753,
+   "language": "Rust",
+   "stars": 44033,
+   "commit": "8965c1fd229f35161f3643998825dfede0ff9678"
+  },
+  {
+   "url": "https://github.com/Blankj/AndroidUtilCode",
+   "slug": "Blankj/AndroidUtilCode",
+   "kb": 47329,
+   "language": "Java",
+   "stars": 33585,
+   "commit": "7b4caf9e5440046b3fefb63b6b6e2ead7ebaf809"
+  },
+  {
+   "url": "https://github.com/awesome-foss/awesome-sysadmin",
+   "slug": "awesome-foss/awesome-sysadmin",
+   "kb": 1359,
+   "language": null,
+   "stars": 35939,
+   "commit": "ed63cb4d7d63dc8ea84bbd6a1770683d3d3e4f64"
+  },
+  {
+   "url": "https://github.com/bilibili/ijkplayer",
+   "slug": "bilibili/ijkplayer",
+   "kb": 8283,
+   "language": "C",
+   "stars": 33234,
+   "commit": "30eb9441945da795079492041a791c121d2b8206"
+  },
+  {
+   "url": "https://github.com/lukehoban/es6features",
+   "slug": "lukehoban/es6features",
+   "kb": 199,
+   "language": null,
+   "stars": 28970,
+   "commit": "8dd2dd92de4d0d099a83b2afa43c65090ed176fb"
+  },
+  {
+   "url": "https://github.com/alacritty/alacritty",
+   "slug": "alacritty/alacritty",
+   "kb": 14603,
+   "language": "Rust",
+   "stars": 66507,
+   "commit": "3eb15387addf2861e07fbc02c3aa628725199333"
+  },
+  {
+   "url": "https://github.com/facebook/folly",
+   "slug": "facebook/folly",
+   "kb": 67793,
+   "language": "C++",
+   "stars": 30579,
+   "commit": "4fb1c287f8d2100f233c663ac016d9b99fbb220c"
+  },
+  {
+   "url": "https://github.com/charlax/professional-programming",
+   "slug": "charlax/professional-programming",
+   "kb": 5097,
+   "language": "Python",
+   "stars": 51735,
+   "commit": "b1813b88f595f9a29031f46b3ddd31e3f0c34e1f"
+  },
+  {
+   "url": "https://github.com/bradtraversy/design-resources-for-developers",
+   "slug": "bradtraversy/design-resources-for-developers",
+   "kb": 5069,
+   "language": null,
+   "stars": 67568,
+   "commit": "035bac33121d13f51983c2997ba7369abdce082c"
+  },
+  {
+   "url": "https://github.com/go-gorm/gorm",
+   "slug": "go-gorm/gorm",
+   "kb": 4695,
+   "language": "Go",
+   "stars": 40025,
+   "commit": "ead4e04ba7c6a49654649131e587133b1d9f3eca"
+  },
+  {
+   "url": "https://github.com/tw93/Pake",
+   "slug": "tw93/Pake",
+   "kb": 88689,
+   "language": "Rust",
+   "stars": 64409,
+   "commit": "c71382688cb2559e5ba66ac6bf8c5e27da3ca6f2"
+  },
+  {
+   "url": "https://github.com/exacity/deeplearningbook-chinese",
+   "slug": "exacity/deeplearningbook-chinese",
+   "kb": 8908,
+   "language": "TeX",
+   "stars": 38185,
+   "commit": "a03e98d2298528a13779f9fc4c8e7f8c1bd204f7"
+  },
+  {
+   "url": "https://github.com/wg/wrk",
+   "slug": "wg/wrk",
+   "kb": 38743,
+   "language": "C",
+   "stars": 40433,
+   "commit": "a211dd5a7050b1f9e8a9870b95513060e72ac4a0"
+  },
+  {
+   "url": "https://github.com/cheeriojs/cheerio",
+   "slug": "cheeriojs/cheerio",
+   "kb": 23951,
+   "language": "TypeScript",
+   "stars": 30575,
+   "commit": "05acefb31cad2dba1d02690e93cd881f0cab8f6b"
+  },
+  {
+   "url": "https://github.com/alebcay/awesome-shell",
+   "slug": "alebcay/awesome-shell",
+   "kb": 653,
+   "language": null,
+   "stars": 38097,
+   "commit": "cb355ae98ca6edc2d84de7e6376c7895066a65cb"
+  },
+  {
+   "url": "https://github.com/bailicangdu/vue2-elm",
+   "slug": "bailicangdu/vue2-elm",
+   "kb": 34425,
+   "language": "Vue",
+   "stars": 40929,
+   "commit": "b85ff0220366be863868269177a4abf74c7a85ca"
+  },
+  {
+   "url": "https://github.com/vadimdemedes/ink",
+   "slug": "vadimdemedes/ink",
+   "kb": 2489,
+   "language": "TypeScript",
+   "stars": 40388,
+   "commit": "011b1d1eea07ef16cfd0c2c8e1e8ef45ef03f098"
+  },
+  {
+   "url": "https://github.com/freeCodeCamp/devdocs",
+   "slug": "freeCodeCamp/devdocs",
+   "kb": 34010,
+   "language": "Ruby",
+   "stars": 39713,
+   "commit": "e33afec6f2e68eb8af5533f2df2c7b2a308ee650"
+  },
+  {
+   "url": "https://github.com/xingshaocheng/architect-awesome",
+   "slug": "xingshaocheng/architect-awesome",
+   "kb": 3080,
+   "language": null,
+   "stars": 60820,
+   "commit": "a9b92bd4a384fd3f620a553a377612983d1ecbad"
+  },
+  {
+   "url": "https://github.com/laravel/framework",
+   "slug": "laravel/framework",
+   "kb": 111811,
+   "language": "PHP",
+   "stars": 35416,
+   "commit": "a88bd96f84806f635c9838da4237c4e5550d6d53"
+  },
+  {
+   "url": "https://github.com/koajs/koa",
+   "slug": "koajs/koa",
+   "kb": 4225,
+   "language": "JavaScript",
+   "stars": 35675,
+   "commit": "382d7f93584bc1aab51dbbd7211544e182dfa6fa"
+  },
+  {
+   "url": "https://github.com/linexjlin/GPTs",
+   "slug": "linexjlin/GPTs",
+   "kb": 718,
+   "language": null,
+   "stars": 32010,
+   "commit": "3adfb7b38423b64a995057483c1f9007ed5f4da5"
+  },
+  {
+   "url": "https://github.com/k88hudson/git-flight-rules",
+   "slug": "k88hudson/git-flight-rules",
+   "kb": 967,
+   "language": null,
+   "stars": 42566,
+   "commit": "a80a5478de1ba87b46b1fe9e8636427aaa21fa84"
+  },
+  {
+   "url": "https://github.com/jakevdp/PythonDataScienceHandbook",
+   "slug": "jakevdp/PythonDataScienceHandbook",
+   "kb": 43642,
+   "language": "Jupyter Notebook",
+   "stars": 50579,
+   "commit": "d66231454ef753818dc9213c9b5942e067266966"
+  },
+  {
+   "url": "https://github.com/chubin/cheat.sh",
+   "slug": "chubin/cheat.sh",
+   "kb": 4715,
+   "language": "Python",
+   "stars": 41916,
+   "commit": "06af0000259bde1a347da368225c5962d7ffed3e"
+  },
+  {
+   "url": "https://github.com/wagoodman/dive",
+   "slug": "wagoodman/dive",
+   "kb": 7252,
+   "language": "Go",
+   "stars": 54812,
+   "commit": "a998451ea66676a37ec7fe690e0256db0f839004"
+  },
+  {
+   "url": "https://github.com/wuyouzhuguli/SpringAll",
+   "slug": "wuyouzhuguli/SpringAll",
+   "kb": 1069,
+   "language": "Java",
+   "stars": 28891,
+   "commit": "614d2578d9495acf53cc02f2dee9c6131cc5e51a"
+  },
+  {
+   "url": "https://github.com/android/architecture-samples",
+   "slug": "android/architecture-samples",
+   "kb": 13365,
+   "language": "Kotlin",
+   "stars": 45925,
+   "commit": "ee66e1526b84c026615df032c705842b7d2a521f"
+  },
+  {
+   "url": "https://github.com/elsewhencode/project-guidelines",
+   "slug": "elsewhencode/project-guidelines",
+   "kb": 507,
+   "language": "JavaScript",
+   "stars": 29397,
+   "commit": "87c9014ec4f96f8469984538ec5c6601e6f09e7e"
+  },
+  {
+   "url": "https://github.com/pi-hole/pi-hole",
+   "slug": "pi-hole/pi-hole",
+   "kb": 9513,
+   "language": "Shell",
+   "stars": 62691,
+   "commit": "f7c0220e63e753c664a1ec08d42d6b647b86005d"
+  }
+ ],
+ "skipped": [
+  [
+   "nuxt/nuxt",
+   "169 MB"
+  ],
+  [
+   "denoland/deno",
+   "260 MB"
+  ],
+  [
+   "kubernetes/kubernetes",
+   "1569 MB"
+  ],
+  [
+   "withastro/astro",
+   "248 MB"
+  ],
+  [
+   "hashicorp/vault",
+   "367 MB"
+  ],
+  [
+   "bannedbook/fanqiang",
+   "754 MB"
+  ],
+  [
+   "Ebazhanov/linkedin-skill-assessments-quizzes",
+   "155 MB"
+  ],
+  [
+   "run-llama/llama_index",
+   "564 MB"
+  ],
+  [
+   "astral-sh/uv",
+   "237 MB"
+  ],
+  [
+   "facebookresearch/faiss",
+   "302 MB"
+  ],
+  [
+   "traefik/traefik",
+   "166 MB"
+  ],
+  [
+   "jumpserver/jumpserver",
+   "204 MB"
+  ],
+  [
+   "IceWhaleTech/CasaOS",
+   "181 MB"
+  ],
+  [
+   "iperov/DeepFaceLive",
+   "1540 MB"
+  ],
+  [
+   "infiniflow/ragflow",
+   "207 MB"
+  ],
+  [
+   "gchq/CyberChef",
+   "151 MB"
+  ],
+  [
+   "mendableai/firecrawl",
+   "198 MB"
+  ],
+  [
+   "iptv-org/iptv",
+   "1452 MB"
+  ],
+  [
+   "mastodon/mastodon",
+   "477 MB"
+  ],
+  [
+   "d2l-ai/d2l-zh",
+   "316 MB"
+  ],
+  [
+   "bevyengine/bevy",
+   "184 MB"
+  ],
+  [
+   "openai/codex",
+   "826 MB"
+  ]
+ ]
+}

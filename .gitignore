@@ -19,3 +19,4 @@ __pycache__/
 /ts_classifier/
 # earlier copies of the scripts, still used by runs in progress
 /ts_*.py
+/sample/

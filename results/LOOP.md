@@ -18,7 +18,7 @@
 | grammar | 2 | 0 | 0 |
 | harvest | 0 | 0 | 4 |
 | mapping | 1 | 8 | 91 |
-| policy | 1 | 0 | 1 |
+| policy | 1 | 0 | 2 |
 
 ### Accepted
 
@@ -127,4 +127,4 @@
 | mapping | .basic may be Palo Alto Tiny BASIC | +0.01 | +0.04 | development files: 70; no gain on the development half |
 | mapping | .basic may be QL SuperBASIC | +0.01 | +0.04 | development files: 70; no gain on the development half |
 
-… and 16 more in `loop_log.jsonl`.
+… and 17 more in `loop_log.jsonl`.
