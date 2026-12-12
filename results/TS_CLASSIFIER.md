@@ -8,37 +8,39 @@
 
 | comparison with the stored parses | pairs |
 |---|---:|
-| same | 20,853 |
-| counts differ | 638 |
-| status differs | 163 |
+| same | 20,985 |
+| counts differ | 668 |
+| status differs | 1 |
 | process died | 0 |
 
-Parse time on the pairs both parsed: 745.1 s (Rust) against 63.6 s (Python bindings, measured while other jobs were running).
+Parse time on the pairs both parsed: 132.8 s (Rust) against 112.9 s (Python bindings, measured while other jobs were running).
 
-Differences: abl@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; abnf@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; actionscript@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; ada@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; angular@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; apex@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; arduino@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout; asm@pack-2.1.0 on calciumVwidthBBBanalysis.m: err → timeout.
+Differences: julia@pack-2.1.0 on ml_053.00.m: err → timeout.
 
 ## 2. `check`: which of the extension's languages the file parses as
 
 | benchmark | cases | decided: right | decided: wrong | several parse | none parses | no candidate | precision |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| bench-cobol | 605 | 432 | 44 | 0 | 129 | 0 | 90.8 % |
-| bench-fsf | 467 | 301 | 163 | 1 | 2 | 0 | 64.9 % |
-| bench-hello | 1,009 | 90 | 64 | 79 | 285 | 491 | 58.4 % |
+| bench-cobol | 605 | 431 | 44 | 0 | 130 | 0 | 90.7 % |
+| bench-fsf | 467 | 301 | 40 | 1 | 125 | 0 | 88.3 % |
+| bench-hello | 1,009 | 84 | 60 | 91 | 283 | 491 | 58.3 % |
 | bench-hljs | 191 | 0 | 0 | 0 | 0 | 191 | — |
-| bench-linguist | 3,404 | 970 | 116 | 160 | 1,826 | 332 | 89.3 % |
-| bench-m | 54 | 38 | 2 | 4 | 10 | 0 | 95.0 % |
-| bench-pygments | 637 | 125 | 16 | 46 | 358 | 92 | 88.7 % |
-| bench-rosetta | 1,589 | 118 | 27 | 39 | 316 | 1,089 | 81.4 % |
+| bench-linguist | 3,404 | 1,028 | 108 | 139 | 1,797 | 332 | 90.5 % |
+| bench-m | 54 | 37 | 2 | 4 | 11 | 0 | 94.9 % |
+| bench-pygments | 637 | 125 | 15 | 48 | 357 | 92 | 89.3 % |
+| bench-rosetta | 1,589 | 121 | 28 | 40 | 311 | 1,089 | 81.2 % |
 | bench-rouge | 455 | 0 | 0 | 0 | 0 | 455 | — |
-| bench-rpgle | 760 | 532 | 2 | 0 | 226 | 0 | 99.6 % |
-| bench-smola | 1,107 | 212 | 29 | 132 | 718 | 16 | 88.0 % |
-| all | 10,278 | 2,818 | 463 | 461 | 3,870 | 2,666 | 85.9 % |
+| bench-rpgle | 760 | 528 | 2 | 0 | 230 | 0 | 99.6 % |
+| bench-smola | 1,107 | 230 | 28 | 125 | 708 | 16 | 89.1 % |
+| all | 10,278 | 2,885 | 327 | 448 | 3,952 | 2,666 | 89.8 % |
 
 ## 3. `check --claim`: Synid's answer, confirmed or questioned
 
+Not in the table: the 734 answers that the file's extension does not propose, which `check` now reports as a clash (case A3 of the workflow: Synid right about one time in ten).
+
 | verdict | cases | Synid right |
 |---|---:|---:|
-| confirmed | 570 | 96.7 % |
-| supported | 2,745 | 81.4 % |
-| doubt | 286 | 40.9 % |
-| no evidence | 4,191 | 66.5 % |
+| confirmed | 588 | 96.8 % |
+| supported | 2,580 | 87.0 % |
+| doubt | 835 | 49.5 % |
+| no evidence | 3,055 | 76.7 % |

@@ -28,6 +28,8 @@ $PY bench/ts_content.py                   # → out/CONTENT.md   (what clean tre
 $PY bench/ts_pipeline.py                  # → out/PIPELINE.md  (the workflow, its cost, its losses by cause)
                                           #   --kinds 0, --also permissive, --synid <run>, --jev <run>: policy variants
 $PY bench/ts_workflow_doc.py              # writes those figures into docs/WORKFLOW.md and docs/SELF_IMPROVEMENT.md
+# paid (about $0.25, an OpenRouter key, and the benchmark files): Jev with tree-sitter's evidence
+# $PY bench/ts_jev_arms.py                # → out/JEV_ARMS.md
 $PY bench/ts_dashboard.py                 # → out/dashboard.html (--record "note": add a row to its Evolution table)
 ```
 

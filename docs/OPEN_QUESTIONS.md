@@ -7,10 +7,8 @@
   that loops (COBOL). Does WASM (fuel, epochs) stop it? Does it contain the Crystal abort?
 - WASM against native against the Python bindings, on these 13,043 files: speed, and do the trees
   agree? (`ts_matrix.py` gives the reference; the first item of the original to-do list.)
-- Why do 638 pairs differ in error counts between `survey` and the Python runs? And why was `survey`
-  about ten times slower than the Python bindings on bench-m (745 s against 64 s on the same pairs,
-  163 parses timing out)? Measured twice on a busy machine, so the cause is open: the load, or the
-  way the new command feeds the parser.
+- Why do 668 pairs differ in error counts between `survey` and the Python runs? (The tenfold slowness
+  seen earlier was the machine's load: on a quiet machine the two are within 20 %.)
 - Build grammars from source at a pinned revision in the registry (most publish no WASM release).
 
 **Evidence**

@@ -57,6 +57,7 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
 Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev) ·
 [PIPELINE.md](results/PIPELINE.md) (the workflow, its cost, its losses by cause) ·
 [CONTENT.md](results/CONTENT.md) (what a clean tree contains) ·
+[JEV_ARMS.md](results/JEV_ARMS.md) (does tree-sitter's evidence help the LLM? no) ·
 [LEVERS.md](results/LEVERS.md) (a weight per grammar; graded error ratio) ·
 [TS_CLASSIFIER.md](results/TS_CLASSIFIER.md) (the `check` command on the benchmark).
 

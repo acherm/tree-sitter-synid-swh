@@ -154,7 +154,7 @@ def main():
             verd[v][1] += score.outcome(cases[i], synid[i]) == "right"
     w("\n## 3. `check --claim`: Synid's answer, confirmed or questioned\n")
     w("| verdict | cases | Synid right |\n|---|---:|---:|")
-    for v in ("confirmed", "supported", "doubt", "no evidence", "process died"):
+    for v in ("confirmed", "supported", "doubt", "no evidence", "clash, claim confirmed", "clash, decided", "clash", "process died"):
         if verd[v][0]:
             w(f"| {v} | {verd[v][0]:,} | {pct(verd[v][1], verd[v][0])} |")
 

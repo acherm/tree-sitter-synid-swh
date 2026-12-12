@@ -50,6 +50,7 @@ def main():
     also = tuple(sys.argv[sys.argv.index("--also") + 1].split(",")) if "--also" in sys.argv else ()  # try more verdicts
     usable = {g for g in grammars if stats[g]["verdict"] in ("good", "candidates", "near", "weak") + also}
     strict = {g for g in grammars if stats[g]["verdict"] == "good"}
+    reliable = {g for g in grammars if stats[g]["verdict"] in ("good", "candidates")}  # errors under these eliminate
     by_key = collections.defaultdict(list)
     for g in usable:
         for k in gkeys[g]:
@@ -89,6 +90,12 @@ def main():
             return "strict"
         return "clean" if ok else "errors"
 
+    def eliminated(i, lang):
+        """the language has a grammar that parses at least 70 % of its files, and the file does not parse"""
+        gs = {g for k in keys([lang]) for g in by_key.get(k, ())}
+        return bool(gs & reliable) and parse(i, lang) == "errors"
+
+    routes = open(OUT / "pipeline_routes.jsonl", "w")  # the files sent to the LLM that have candidates
     T = {c[0]: collections.Counter() for c in CASES}
     loss = collections.defaultdict(collections.Counter)
     tot = collections.Counter()
@@ -96,7 +103,7 @@ def main():
         d = BENCH / "benchmarks" / b
         tier = json.loads((d / "card.json").read_text()).get("headline_tier")
         _, syn = score.read_run(d / (sys.argv[sys.argv.index("--synid") + 1] if "--synid" in sys.argv else SYNID))
-        _, jev = score.read_run(d / (sys.argv[sys.argv.index("--jev") + 1] if "--jev" in sys.argv else LLM))
+        _, jev = score.read_run(d / (sys.argv[sys.argv.index("--jev") + 1].replace("{bench}", b) if "--jev" in sys.argv else LLM))
         _, jev836 = score.read_run(d / JEV)
         for i, c in score.read_cases(d).items():
             if (tier and c.get("tier") != tier) or i not in M:
@@ -123,6 +130,12 @@ def main():
                 step, label_right = "tree-sitter", right(left[0])
             else:
                 step, label_right = "llm", jr
+            if step == "llm" and pool:
+                opts = pool + ([S] if named and not in_c else [])
+                routes.write(json.dumps({"bench": b, "case_id": i, "sha1_git": c["sha1_git"], "filename": c["filename"],
+                                         "case": case, "options": opts, "eliminated": [x for x in opts if eliminated(i, x)],
+                                         "parse": {x: parse(i, x) for x in opts},
+                                         "truth": [x for x in opts if right(x)]}, ensure_ascii=False) + "\n")
             t = T[case]
             t["n"] += 1
             t[step] += 1
@@ -162,6 +175,7 @@ def main():
             if cause == "no grammar":
                 L["lang:" + c["expected"]] += 1
 
+    routes.close()
     n = tot["n"]
     R = []
     w = R.append

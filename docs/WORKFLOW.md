@@ -89,7 +89,7 @@ share of the benchmark's files in that case, then how often the label is right.
 | none | gives none | 12 % | — | none: no grammar to pick | — | 100 % (always, and weak) | 45 % |
 <!-- /gen -->
 
-Four observations drive the design:
+Five observations drive the design:
 
 - **A clash between Synid and the mapping is a free, strong signal**: when Synid names a language
   the extension does not propose, Synid is right about one time in ten.
@@ -101,6 +101,10 @@ Four observations drive the design:
 - **A grammar refutes better than it confirms.** Errors under the grammar of the language Synid
   names, when the extension is ambiguous or unknown, are worth a second opinion — even from a
   grammar too weak to confirm anything.
+- **Tree-sitter helps before the LLM, not inside its prompt.** Removing from the LLM's options the
+  candidates whose grammar fails loses 15 points on the files concerned (the true language is
+  removed for one file in five); telling the LLM what each grammar says changes nothing overall
+  ([results/JEV_ARMS.md](../results/JEV_ARMS.md), a $0.23 experiment).
 - **The LLM is unnecessary in the largest case**: where Synid names the extension's only language,
   Jev would break more answers than it fixes.
 

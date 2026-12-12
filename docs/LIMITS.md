@@ -18,8 +18,8 @@ A grammar's verdict comes from its parses of the benchmark's files (`bench/ts_co
   short hand-written list; not audited.
 - **Files per extension are not files per language.** The Software Heritage counts are per
   extension, split evenly between the languages that claim it.
-- **Rust against Python: 96.3 % identical** on bench-m (20,853 of 21,654 pairs); 638 pairs differ
-  in error counts (not investigated) and 163 parsed in Python but timed out in Rust, where the
-  parses were about ten times slower — on a busy machine, cause not established.
+- **Rust against Python: 96.9 % identical** on bench-m (20,985 of 21,654 pairs); 668 pairs differ
+  in error counts (not investigated), one in status. Parse times are close on a quiet machine
+  (133 s against 113 s); an earlier tenfold gap was the machine's load.
 - **Native grammars run in-process**: no protection against a scanner that aborts.
 - **One synthesized grammar**, for a small, well-specified language.
