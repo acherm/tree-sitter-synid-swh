@@ -84,7 +84,10 @@ def main():
                         "near": "at least 70 % of its language's files within 1 % of bytes in error",
                         "weak": "fails most of its language's files", "permissive": "parses at least half of all files",
                         "broken": "hangs or crashes", "unmeasured": "fewer than 3 files of its language"},
-           "extensions": extensions, "languages": languages}
+           "extensions": extensions, "languages": languages,
+           "bases": json.load(open(paths.RESULTS / "bases.json"))["bases"],
+           "refinements": {k: {"query": v["query"], "capture": v["capture"], "labels": v["labels"]}
+                           for k, v in json.load(open(paths.RESULTS / "refinements.json")).items() if k != "about"}}
     json.dump(out, open(OUT / "mapping.json", "w"), indent=1, ensure_ascii=False)
     import collections
     print(len(ref), "grammars in the registry;", len(languages), "languages with a grammar;", len(extensions), "extensions")

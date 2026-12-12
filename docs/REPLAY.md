@@ -28,6 +28,7 @@ $PY bench/ts_content.py                   # → out/CONTENT.md   (what clean tre
 $PY bench/ts_pipeline.py                  # → out/PIPELINE.md  (the workflow, its cost, its losses by cause)
                                           #   --kinds 0, --also permissive, --synid <run>, --jev <run>: policy variants
 $PY bench/ts_workflow_doc.py              # writes those figures into docs/WORKFLOW.md and docs/SELF_IMPROVEMENT.md
+# $PY bench/ts_refine.py                 # → out/REFINE.md (Python's libraries by a query; needs the benchmark files)
 $PY bench/loop.py status                  # the loop: indicators per split, queue of targets (docs/SELF_IMPROVEMENT.md)
 $PY bench/loop.py plan                    # … its targets ranked by expected gain per effort → results/LOOP_PLAN.md
 # $PY bench/loop.py auto                  # … its automatic agents; needs the benchmark files to build grammars

@@ -10186,6 +10186,20 @@
     }
    ]
   },
+  "NumPy": {
+   "grammars": [
+    {
+     "lang": "native:npy@synth",
+     "verdict": "good",
+     "measured": {
+      "own_files": 992,
+      "clean": 990,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
   "Nushell": {
    "grammars": [
     {
@@ -10963,6 +10977,20 @@
       "clean": 27,
       "within_1pct": 0,
       "false_accept_rate": 0.4521
+     }
+    }
+   ]
+  },
+  "Raku": {
+   "grammars": [
+    {
+     "lang": "native:raku@loop",
+     "verdict": "near",
+     "measured": {
+      "own_files": 42,
+      "clean": 25,
+      "within_1pct": 11,
+      "false_accept_rate": 0.0482
      }
     }
    ]
@@ -12582,6 +12610,84 @@
      }
     }
    ]
+  }
+ },
+ "bases": {
+  "Sage": "Python",
+  "Starlark": "Python",
+  "Cython": "Python",
+  "Snakemake": "Python",
+  "Mojo": "Python",
+  "C++": "C",
+  "Objective-C": "C",
+  "Objective-C++": "C++",
+  "Cuda": "C++",
+  "Arduino": "C++",
+  "GLSL": "C",
+  "HLSL": "C",
+  "OpenCL": "C",
+  "ISPC": "C",
+  "TypeScript": "JavaScript",
+  "TSX": "TypeScript",
+  "JSX": "JavaScript",
+  "Flow": "JavaScript",
+  "QML": "JavaScript",
+  "SCSS": "CSS",
+  "Less": "CSS",
+  "PostCSS": "CSS",
+  "JSON5": "JSON",
+  "JSON with Comments": "JSON",
+  "Hjson": "JSON",
+  "Hack": "PHP",
+  "Zsh": "Shell",
+  "Racket": "Scheme",
+  "Luau": "Lua",
+  "Terraform": "HCL"
+ },
+ "refinements": {
+  "Python": {
+   "query": "(import_statement name: (dotted_name . (identifier) @module)) (import_statement name: (aliased_import name: (dotted_name . (identifier) @module))) (import_from_statement module_name: (dotted_name . (identifier) @module))",
+   "capture": "module",
+   "labels": {
+    "numpy": "NumPy",
+    "scipy": "SciPy",
+    "pandas": "pandas",
+    "matplotlib": "Matplotlib",
+    "torch": "PyTorch",
+    "tensorflow": "TensorFlow",
+    "sklearn": "scikit-learn",
+    "jax": "JAX",
+    "sympy": "SymPy",
+    "django": "Django",
+    "flask": "Flask",
+    "fastapi": "FastAPI",
+    "bottle": "Bottle",
+    "cherrypy": "CherryPy",
+    "tornado": "Tornado",
+    "pyramid": "Pyramid",
+    "aiohttp": "aiohttp",
+    "panther": "Panther",
+    "tkinter": "Tkinter",
+    "Tkinter": "Tkinter",
+    "PyQt4": "PyQt4",
+    "PyQt5": "PyQt5",
+    "PyQt6": "PyQt6",
+    "PySide2": "PySide2",
+    "PySide6": "PySide6",
+    "wx": "wxPython",
+    "kivy": "Kivy",
+    "PySimpleGUI": "PySimpleGUI",
+    "pygame": "Pygame",
+    "libavg": "libavg",
+    "bpy": "Blender",
+    "manim": "Manim",
+    "manimlib": "Manim",
+    "machine": "MicroPython",
+    "micropython": "MicroPython",
+    "pyb": "MicroPython",
+    "java": "Jython",
+    "javax": "Jython"
+   }
   }
  }
 }

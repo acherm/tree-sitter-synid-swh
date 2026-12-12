@@ -1,0 +1,19 @@
+{
+ "about": "Refinements: once a file's syntax is known, a query on its tree says more. Each entry: the base language, the grammar, a query whose capture is looked up in `labels`. A file may get several labels: they are tags, not exclusive languages. Written from general knowledge of the libraries, not from the benchmark's files.",
+ "Python": {
+  "grammar": "python",
+  "capture": "module",
+  "query": "(import_statement name: (dotted_name . (identifier) @module)) (import_statement name: (aliased_import name: (dotted_name . (identifier) @module))) (import_from_statement module_name: (dotted_name . (identifier) @module))",
+  "labels": {
+   "numpy": "NumPy", "scipy": "SciPy", "pandas": "pandas", "matplotlib": "Matplotlib", "torch": "PyTorch", "tensorflow": "TensorFlow",
+   "sklearn": "scikit-learn", "jax": "JAX", "sympy": "SymPy",
+   "django": "Django", "flask": "Flask", "fastapi": "FastAPI", "bottle": "Bottle", "cherrypy": "CherryPy", "tornado": "Tornado",
+   "pyramid": "Pyramid", "aiohttp": "aiohttp", "panther": "Panther",
+   "tkinter": "Tkinter", "Tkinter": "Tkinter", "PyQt4": "PyQt4", "PyQt5": "PyQt5", "PyQt6": "PyQt6", "PySide2": "PySide2", "PySide6": "PySide6",
+   "wx": "wxPython", "kivy": "Kivy", "PySimpleGUI": "PySimpleGUI", "pygame": "Pygame", "libavg": "libavg",
+   "bpy": "Blender", "manim": "Manim", "manimlib": "Manim",
+   "machine": "MicroPython", "micropython": "MicroPython", "pyb": "MicroPython",
+   "java": "Jython", "javax": "Jython"
+  }
+ }
+}

@@ -7236,6 +7236,24 @@
 "far": 0.7142209460480581
 }
 },
+"npy@synth": {
+"oth": 13043,
+"own": 992,
+"own_ok": 990,
+"far": 0.0,
+"verdict": "good",
+"names": [
+"NumPy"
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"own": 992,
+"own_ok": 990,
+"far": 0.0
+}
+},
 "nqc": {
 "oth": 13043,
 "timeout": 14,
@@ -8610,6 +8628,31 @@
 "own": 11,
 "own_ok": 11,
 "far": 0.4442930669088707
+}
+},
+"raku@loop": {
+"oth": 13001,
+"oth_ok": 626,
+"timeout": 5,
+"own": 42,
+"own_ok": 25,
+"ling": 24,
+"ling_ok": 13,
+"own_near": 11,
+"far": 0.048150142296746405,
+"verdict": "near",
+"names": [
+"Raku"
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6594,
+"oth_ok": 328,
+"own": 23,
+"own_ok": 12,
+"own_near": 7,
+"far": 0.0497421898695784
 }
 },
 "ralph@forest": {

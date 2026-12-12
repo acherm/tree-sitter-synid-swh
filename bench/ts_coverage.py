@@ -90,6 +90,11 @@ def main():
                 if own and b == "bench-linguist":
                     st[g]["ling"] += 1
                     st[g]["ling_ok"] += s == "ok"
+    ext_path = paths.RESULTS / "external_measures.json"  # languages the benchmark has no file of
+    for g, m in (json.load(open(ext_path)) if ext_path.exists() else {}).items():
+        if g in st:
+            st[g]["own"] += m["own"]; st[g]["own_ok"] += m["own_ok"]
+            dev[g]["own"] += m["own"]; dev[g]["own_ok"] += m["own_ok"]
     far = {g: st[g]["oth_ok"] / max(1, st[g]["oth"]) for g in grammars}
     dfar = {g: dev[g]["oth_ok"] / max(1, dev[g]["oth"]) for g in grammars}
     json.dump({g: {**st[g], "far": far[g], "verdict": verdict(st[g], far[g]), "names": THIRD.get(g) or MANUAL.get(g) or [g.split("@")[0]],

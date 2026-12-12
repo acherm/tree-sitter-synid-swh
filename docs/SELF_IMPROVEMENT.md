@@ -64,7 +64,7 @@ LLM calls spent (cost to save). Today:
 | 3 | The true language's grammar leaves errors on the file | 4.7 % | 119 | 114 | 5 | grammars: dialects, preprocessor, relax |
 | 4 | The true language is not among the extension's candidates | 4.4 % | 107 | 51 | 61 | mapping: add the language, or weights |
 | 5 | Synid's wrong answer was kept | 3.5 % | 0 | 0 | 90 | Synid; a refuting grammar |
-| 6 | Several candidates parse | 0.4 % | 10 | 8 | 2 | queries that tell them apart; nested languages |
+| 6 | Several candidates parse | 0.4 % | 9 | 7 | 2 | queries that tell them apart; nested languages |
 <!-- /gen -->
 
 **3 · Propose.** One agent, one component, one change — small enough to be judged alone.
@@ -105,7 +105,7 @@ mapping, the registry and the thresholds that deployment uses are regenerated.
 | files sent to the LLM | 33.5 % |
 | right with no LLM at all | 60.9 % |
 | right with an LLM for about 13 % of files | 70.4 % |
-| settled by tree-sitter, and right | 6.2 %, 89.3 % |
+| settled by tree-sitter, and right | 6.3 %, 89.4 % |
 | files not settled rightly without an LLM | 42.8 % |
 <!-- /gen -->
 
@@ -121,7 +121,7 @@ The cost curve is the thing to move, not one number:
 | nothing: Synid, the mapping and tree-sitter only | 0 % | 60.9 % | |
 | + single-language extension, Synid names another | 1.4 % | 62.0 % | +78 |
 | + single-language extension, Synid gives none | 2.9 % | 63.2 % | +77 |
-| + ambiguous extension, Synid gives none | 10.6 % | 69.0 % | +76 |
+| + ambiguous extension, Synid gives none | 10.5 % | 69.0 % | +76 |
 | + ambiguous extension, Synid names a language outside it | 12.6 % | 70.4 % | +69 |
 | + no candidate, Synid gives none | 24.5 % | 76.2 % | +48 |
 | + no candidate, Synid's language refuted by its grammar | 29.9 % | 78.7 % | +47 |
@@ -156,16 +156,16 @@ rather than hundreds; hangs are the risk, not the average. Synid's cost was not 
 <!-- gen:loop -->
 The loop proposes on the development half, decides on the validation quarter, and reports on the test quarter. Its target is one number, the utility: the share of files labelled rightly minus 0.1 × the share sent to the LLM (a point of accuracy is worth 10 points of LLM calls; a setting). A change to the pipeline is accepted if the utility rises on both; a grammar, if on the validation quarter it parses at least 70 % of its language's files and at most 2 % of the others, and the utility does not fall. A gain that the validation quarter has no file to confirm is left pending, for an expert.
 
-So far: 107 proposals ([results/LOOP.md](../results/LOOP.md)).
+So far: 108 proposals ([results/LOOP.md](../results/LOOP.md)).
 
 | agent | accepted | pending | rejected |
 |---|---:|---:|---:|
 | grammar | 2 | 0 | 0 |
 | harvest | 0 | 0 | 4 |
 | mapping | 1 | 8 | 91 |
-| policy | 0 | 0 | 1 |
+| policy | 1 | 0 | 1 |
 
-Accepted: .fsf may be XML; grammar ampl@loop for AMPL; grammar arc@loop for Arc.
+Accepted: .fsf may be XML; grammar ampl@loop for AMPL; grammar arc@loop for Arc; bases = True (when a language and one that extends it both parse, keep the base).
 
 On the test quarter, from the loop's first start to now: right 78.4 % → 78.9 %, files sent to the LLM 34.36 % → 33.5 %.
 <!-- /gen -->
@@ -196,11 +196,11 @@ By area, in points of utility on the development half:
 |---|---:|---:|---|
 | Mapping: extensions it does not know, or lacks the language for | +13.83 | 37 | upper bound: needs new LLM answers to measure |
 | … of which the extensions where a language comes back at least twice | +1.04 | | upper bound |
-| LLM step: a perfect LLM on the files sent to it | +11.92 |  | upper bound |
+| LLM step: a perfect LLM on the files sent to it | +11.84 |  | upper bound |
 | No file name or extension: only the content can tell | +4.56 |  | upper bound: the LLM, Synid, context |
 | Synid: wrong answers that are kept | +3.77 | 13 | upper bound |
-| Grammars: a perfect grammar for every language in the queue | +2.38 | 226 | simulated |
-| Queries: several candidates parse, or a wrong one does | +0.24 | 9 | upper bound |
+| Grammars: a perfect grammar for every language in the queue | +2.40 | 226 | simulated |
+| Queries: several candidates parse, or a wrong one does | +0.16 | 6 | upper bound |
 
 The first low-hanging fruits (an attempt costs little):
 

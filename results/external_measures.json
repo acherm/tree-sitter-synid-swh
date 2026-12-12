@@ -1,0 +1,5 @@
+{
+ "about": "Grammars measured on files that are not in the benchmark, when the benchmark has none of their language. Added to the benchmark's counts by ts_coverage.py.",
+ "npy@synth": {"own": 992, "own_ok": 990,
+  "note": "every .npy file under 50 MB found on one workstation (270 MB in all); the two it refuses are not NPY files (raw bytes without the magic string)"}
+}

@@ -11,17 +11,17 @@
 | Jev alone, among the extension's candidates, else 2,140 languages (an LLM for every file) | 2,555 | 80.4 % |
 | **The workflow** | 2,555 | **78.9 %** |
 | … settled by Synid's answer | 1,540 (60.3 %) | 85.6 % |
-| … settled by tree-sitter | 159 (6.2 %) | 89.3 % |
-| … sent to the LLM | 856 (33.5 %) | 64.8 % |
+| … settled by tree-sitter | 160 (6.3 %) | 89.4 % |
+| … sent to the LLM | 855 (33.5 %) | 64.8 % |
 
 ## The three parts of the benchmark
 
 | files | n | workflow right | sent to the LLM | right with no LLM | settled by tree-sitter, and right |
 |---|---:|---:|---:|---:|---:|
-| development half (verdicts and proposals) | 5,226 | 79.0 % | 33.4 % | 61.4 % | 6.9 %, 90.6 % |
-| validation quarter (decides) | 2,497 | 79.6 % | 33.4 % | 61.2 % | 6.6 %, 86.1 % |
-| **test quarter (reported)** | 2,555 | 78.9 % | 33.5 % | 60.9 % | 6.2 %, 89.3 % |
-| all, with verdicts measured on all (in-sample) | 10,278 | 79.2 % | 33.2 % | 61.6 % | 7.0 %, 89.3 % |
+| development half (verdicts and proposals) | 5,226 | 79.0 % | 33.1 % | 61.7 % | 7.2 %, 90.7 % |
+| validation quarter (decides) | 2,497 | 79.6 % | 33.1 % | 61.5 % | 6.9 %, 86.6 % |
+| **test quarter (reported)** | 2,555 | 78.9 % | 33.5 % | 60.9 % | 6.3 %, 89.4 % |
+| all, with verdicts measured on all (in-sample) | 10,278 | 79.2 % | 33.0 % | 61.7 % | 7.2 %, 89.5 % |
 
 ## Cost against accuracy
 
@@ -32,7 +32,7 @@ The LLM is the only step paid per file. Below it is added one case at a time, wh
 | nothing: Synid, the mapping and tree-sitter only | 0 % | 60.9 % | | 0 | 0 |
 | + one language, Synid names another | 1.4 % | 62.0 % | +78 | 3 | 14 |
 | + one language, Synid gives none | 2.9 % | 63.2 % | +77 | 6 | 29 |
-| + several languages, Synid gives none, or several | 10.6 % | 69.0 % | +76 | 21 | 106 |
+| + several languages, Synid gives none, or several | 10.5 % | 69.0 % | +76 | 21 | 105 |
 | + several languages, Synid names one outside | 12.6 % | 70.4 % | +69 | 25 | 126 |
 | + no candidate, Synid gives none | 24.5 % | 76.2 % | +48 | 49 | 245 |
 | + no candidate, Synid names a language | 29.9 % | 78.7 % | +47 | 60 | 299 |
@@ -48,7 +48,7 @@ The LLM is the only step paid per file. Below it is added one case at a time, wh
 | one language | Synid gives none | 49 (1.9 %) | — | — | — | 10 → 100.0 % | 39 → 76.9 % | 81.6 % |
 | several languages | Synid names one of them | 423 (16.6 %) | 86.1 % | 329 → 87.5 % | 169 → 91.7 % | 2 → 100.0 % | 92 → 88.0 % | 87.7 % |
 | several languages | Synid names one outside | 124 (4.9 %) | 8.9 % | 3 → 100.0 % | 3 → 100.0 % | 69 → 100.0 % | 52 → 84.6 % | 93.5 % |
-| several languages | Synid gives none, or several | 268 (10.5 %) | — | — | — | 73 → 78.1 % | 195 → 76.4 % | 76.9 % |
+| several languages | Synid gives none, or several | 268 (10.5 %) | — | — | — | 74 → 78.4 % | 194 → 76.3 % | 76.9 % |
 | no candidate | Synid names a language | 364 (14.2 %) | 28.0 % | 227 → 42.3 % | 112 → 50.9 % | — | 137 → 51.8 % | 45.9 % |
 | no candidate | Synid gives none | 305 (11.9 %) | — | — | — | — | 305 → 48.2 % | 48.2 % |
 
@@ -65,5 +65,5 @@ Every file that the workflow does not settle rightly without an LLM, attributed 
 | The true language's grammar leaves errors on the file | 119 | 4.7 % | 114 | 5 | M1 (78), M3 (28) | grammars: dialects, preprocessor, relax |
 | The true language is not among the extension's candidates | 112 | 4.4 % | 51 | 61 | M2 (46), M3 (39) | mapping: add the language, or weights |
 | Synid's wrong answer was kept | 90 | 3.5 % | 0 | 90 | U1 (49), M1 (41) | Synid; a refuting grammar |
-| Several candidates parse | 10 | 0.4 % | 8 | 2 | M3 (9), M1 (1) | queries that tell them apart; nested languages |
-| **total** | **1,094** | 42.8 % | 555 | 539 | | |
+| Several candidates parse | 9 | 0.4 % | 7 | 2 | M3 (8), M1 (1) | queries that tell them apart; nested languages |
+| **total** | **1,093** | 42.8 % | 554 | 539 | | |

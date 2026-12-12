@@ -16,13 +16,13 @@ We ran every grammar we could get on the 13,043 labelled files of synid-bench (1
 
 | | |
 |---|---|
-| **Grammars** | **611** measured on every benchmark: 426 from tree-sitter-language-pack, 168 harvested from a catalogue, 14 from other repositories, 3 synthesized here (Golo, Arc, AMPL). |
-| **Their verdicts** | 72 good · 57 tell candidates apart · 41 near · 83 weak · 58 accept almost anything · 20 hang or crash · 280 not measurable (too few files) |
-| **Languages** | Of GitHub Linguist's 836 languages, **346** have a grammar and **179** have one whose answer means something. |
-| **File extensions** | Of the 2,030 extensions of the mapping, **663** have a usable grammar for at least one candidate language (557 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
+| **Grammars** | **613** measured on every benchmark: 426 from tree-sitter-language-pack, 168 harvested from a catalogue, 15 from other repositories, 4 synthesized here (Golo, Arc, AMPL, and the NPY format of NumPy). |
+| **Their verdicts** | 73 good · 57 tell candidates apart · 42 near · 83 weak · 58 accept almost anything · 20 hang or crash · 280 not measurable (too few files) |
+| **Languages** | Of GitHub Linguist's 836 languages, **348** have a grammar and **181** have one whose answer means something. |
+| **File extensions** | Of the 2,030 extensions of the mapping, **679** have a usable grammar for at least one candidate language (573 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
 | **Ambiguous extensions** | 388 extensions have several candidate languages; 184 of them have a usable grammar for some or all candidates. |
 | **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt. On a held-out quarter of the benchmark: right on **78.9 %** of files with an LLM call for 34 % of them, and on about 70 % with a call for 13 %. Synid alone: 55.4 %. Jev asked for every file: 80.4 % among the extension's candidates, 73.5 % over 836 languages. |
-| **The loop** | A first self-improving loop ranks targets by expected gain per effort, proposes changes on half of the benchmark and keeps those a held-out quarter confirms: 3 accepted so far (two synthesized grammars, one mapping entry). Its plan says where the points are: mostly outside grammars. |
+| **The loop** | A first self-improving loop ranks targets by expected gain per effort, proposes changes on half of the benchmark and keeps those a held-out quarter confirms: 4 accepted so far (two synthesized grammars, one mapping entry, one rule). Its plan says where the points are: mostly outside grammars. |
 
 **[Dashboard](docs/dashboard.html)** (one self-contained HTML page: download and open it): every
 language and extension, covered, partly covered or missing, ranked by the files at stake.
@@ -53,7 +53,11 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
 7. **A grammar can be synthesized.** A Golo grammar written by an LLM from the language's official
    grammar parses 20 of 21 held-out files and none of the 12,990 files in other languages. Two more
    (Arc, a Lisp that had to be told from other Lisps, and AMPL) were written from work orders of
-   the loop and passed its held-out check.
+   the loop and passed its held-out check. A grammar can even recognise a binary format: the NPY
+   files of NumPy (53 million in Software Heritage), 990 of 992 real ones, no other file.
+9. **Refinement is a query on the tree.** Once a file is known to be Python, one query on its
+   imports tags it NumPy, Flask, Django…: 16 of the 24 hello-world programs that the benchmark
+   files under a Python framework get their label that way.
 8. **By volume, the priority is the head, not the tail.** The grammars that almost work (HTML,
    C++, C, CSS) weigh far more files than the hundreds of languages without any grammar.
 
@@ -61,6 +65,7 @@ Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev
 [PIPELINE.md](results/PIPELINE.md) (the workflow, its cost, its losses by cause) ·
 [CONTENT.md](results/CONTENT.md) (what a clean tree contains) ·
 [JEV_ARMS.md](results/JEV_ARMS.md) (does tree-sitter's evidence help the LLM? no) ·
+[REFINE.md](results/REFINE.md) (Python and its libraries, by a query) ·
 [LEVERS.md](results/LEVERS.md) (a weight per grammar; graded error ratio) ·
 [TS_CLASSIFIER.md](results/TS_CLASSIFIER.md) (the `check` command on the benchmark).
 

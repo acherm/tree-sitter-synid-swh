@@ -33,6 +33,7 @@ THIRD = {  # grammars built from repositories outside the pack → Linguist name
     "ibmi_cobol@ibmi": ["COBOL"], "COBOL@yutaro": ["COBOL"], "cobol@seidon": ["COBOL"],
     "crystal@clt": ["Crystal"], "mumps@janus": ["M"], "objectscript_routine@intersystems": ["M", "ObjectScript"],
     "magma@edgarcosta": ["Magma"], "mercury@nadia": ["Mercury"], "make@tsg": ["Makefile"], "golo": ["Golo"],
+    "npy@synth": ["NumPy"],  # the NPY file format; NumPy code itself is Python (see results/refinements.json)
 }
 MANUAL.update(THIRD)
 _loop = paths.RESULTS / "loop_grammars.json"  # grammars added by the loop: name → languages

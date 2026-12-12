@@ -18,7 +18,7 @@
 | grammar | 2 | 0 | 0 |
 | harvest | 0 | 0 | 4 |
 | mapping | 1 | 8 | 91 |
-| policy | 0 | 0 | 1 |
+| policy | 1 | 0 | 1 |
 
 ### Accepted
 
@@ -27,6 +27,7 @@
 | mapping | .fsf may be XML | +0.44 | +0.13 | development files: 22; **needs an expert's approval** |
 | grammar | grammar ampl@loop for AMPL | +0.02 | +0.01 | development: 12 of 12 of its files, 0.32 % of the others; validation: 3 of 3 of its files, 0.32 % of the others; tool-given labels it disagrees with (to check): bench-smola: RBC04.mod, bench-smola: ex22.mod |
 | grammar | grammar arc@loop for Arc | +0.00 | +0.00 | development: 9 of 10 of its files, 0.02 % of the others; validation: 5 of 5 of its files, 0.03 % of the others |
+| policy | bases = True (when a language and one that extends it both parse, keep the base) | +0.08 | +0.02 | source: results/bases.json, written by hand |
 
 ### Pending: a gain on the development half that the validation quarter cannot confirm
 

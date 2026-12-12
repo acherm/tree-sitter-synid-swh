@@ -4,6 +4,7 @@
    "XML"
   ]
  },
+ "bases": true,
  "verdict_override": {
   "plsql@loop": "rejected",
   "antlr4@loop": "rejected",

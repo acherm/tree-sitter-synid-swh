@@ -1,0 +1,4 @@
+{
+  "grammars": [{"name": "npy", "scope": "source.npy", "path": ".", "file-types": ["npy"]}],
+  "metadata": {"version": "0.1.0", "license": "MIT", "description": "The NPY file format of NumPy", "links": {"repository": "https://github.com/acherm/tree-sitter-synid-swh"}}
+}

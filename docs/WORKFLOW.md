@@ -4,7 +4,7 @@
 answers within or against that set; tree-sitter validates, narrows the set or refutes; an LLM is
 asked only where that leaves a doubt.
 <!-- gen:tldr -->
-On a held-out quarter of synid-bench, this workflow is right on 78.9 % of the files while asking an LLM for 34 % of them. Synid alone is right on 55.4 %; Jev asked for every file, on 80.4 % when it chooses among the extension's candidates and 73.5 % over Linguist's 836 languages. With no LLM at all the workflow reaches 60.9 %.
+On a held-out quarter of synid-bench, this workflow is right on 78.9 % of the files while asking an LLM for 33 % of them. Synid alone is right on 55.4 %; Jev asked for every file, on 80.4 % when it chooses among the extension's candidates and 73.5 % over Linguist's 836 languages. With no LLM at all the workflow reaches 60.9 %.
 <!-- /gen -->
 The losses that remain are attributed to their cause, which gives the list of what to improve
 first; the LLM being the only step paid per file, the workflow is a cost-against-accuracy curve.
@@ -54,7 +54,7 @@ flowchart LR
         direction LR
         M1["Synid names one of them<br/>17 % · Synid right 86 %"]:::prio --> M1t["narrow the set, check Synid's pick<br/>parses 40 %: right 92 %"]:::ts --> M1l["LLM on doubt, 22 %<br/>right 88 %"]:::llm
         M2["Synid names one outside<br/>5 % · Synid right 9 %"] --> M2t["narrow the set<br/>one left 56 %: right 100 %"]:::ts --> M2l["LLM otherwise<br/>right 85 %"]:::llm
-        M3["Synid gives none, or several<br/>10 %"] --> M3t["narrow the set<br/>one left 27 %: right 78 %"]:::tsprio --> M3l["LLM otherwise<br/>right 76 %"]:::llm
+        M3["Synid gives none, or several<br/>10 %"] --> M3t["narrow the set<br/>one left 28 %: right 78 %"]:::tsprio --> M3l["LLM otherwise<br/>right 76 %"]:::llm
     end
 
     subgraph N["No candidate: extension unknown or absent"]
@@ -85,7 +85,7 @@ share of the benchmark's files in that case, then how often the label is right.
 | one language | gives none | 2 % | — | tests the extension's only language | 20 % | 80 % (needed otherwise) | 82 % |
 | several | names one of them | 17 % | 86 % | **key**: narrows the set and checks Synid's pick; errors send the file on | 0 % | 22 % (on doubt only) | 88 % |
 | several | names one outside | 5 % | 9 % | **key**: narrows the set, with the content check | 56 % | 42 % (needed otherwise) | 94 % |
-| several | gives none, or several | 10 % | — | **key, capped by coverage**: narrows the set | 27 % | 73 % (needed otherwise) | 77 % |
+| several | gives none, or several | 10 % | — | **key, capped by coverage**: narrows the set | 28 % | 72 % (needed otherwise) | 77 % |
 | none | names a language | 14 % | 28 % | **key as a refuter**: errors under the claimed language's grammar send the file on | — | 38 % (when refuted) | 46 % |
 | none | gives none | 12 % | — | none: no grammar to pick | — | 100 % (always, and weak) | 48 % |
 <!-- /gen -->
@@ -119,7 +119,7 @@ Five observations drive the design:
 | Jev alone, among the extension's candidates (else 2,140 languages) | 100 % | 80.4 % |
 | **The workflow** | 100 % | **78.9 %** |
 | … settled by Synid's answer | 60.3 % | 85.6 % |
-| … settled by tree-sitter | 6.2 % | 89.3 % |
+| … settled by tree-sitter | 6.3 % | 89.4 % |
 | … sent to the LLM | 33.5 % | 64.8 % |
 <!-- /gen -->
 
@@ -137,7 +137,7 @@ asked for fewer cases, the most profitable first.
 | nothing: Synid, the mapping and tree-sitter only | 0 % | 60.9 % | |
 | + single-language extension, Synid names another | 1.4 % | 62.0 % | +78 |
 | + single-language extension, Synid gives none | 2.9 % | 63.2 % | +77 |
-| + ambiguous extension, Synid gives none | 10.6 % | 69.0 % | +76 |
+| + ambiguous extension, Synid gives none | 10.5 % | 69.0 % | +76 |
 | + ambiguous extension, Synid names a language outside it | 12.6 % | 70.4 % | +69 |
 | + no candidate, Synid gives none | 24.5 % | 76.2 % | +48 |
 | + no candidate, Synid's language refuted by its grammar | 29.9 % | 78.7 % | +47 |
@@ -166,7 +166,7 @@ accuracy to gain.
 | 3 | The true language's grammar leaves errors on the file | 4.7 % | 119 | 114 | 5 | grammars: dialects, preprocessor, relax |
 | 4 | The true language is not among the extension's candidates | 4.4 % | 107 | 51 | 61 | mapping: add the language, or weights |
 | 5 | Synid's wrong answer was kept | 3.5 % | 0 | 0 | 90 | Synid; a refuting grammar |
-| 6 | Several candidates parse | 0.4 % | 10 | 8 | 2 | queries that tell them apart; nested languages |
+| 6 | Several candidates parse | 0.4 % | 9 | 7 | 2 | queries that tell them apart; nested languages |
 <!-- /gen -->
 
 Read as priorities:
@@ -233,6 +233,31 @@ keyword rules, and context.
   narrow".
 - Only 6 to 11 % of the files with an ambiguous extension have a usable grammar for *every*
   candidate: the number that most limits tree-sitter there.
+
+## Refinement, and formats that are not languages: the NumPy case
+
+"NumPy" names two different things, and the taxonomy holds them as one language:
+
+1. **A file format**: `.npy`, a saved array — 53 million files in Software Heritage, plus 8 million
+   `.npz` archives of them. It is binary, and still a grammar fits: the magic string, the version
+   and the data are read by a small scanner, the header (a Python dictionary) by the grammar
+   ([grammars/npy/](../grammars/npy/)). It parses 990 of 992 real `.npy` files and none of the
+   benchmark's 13,043 files; the two it refuses are not NPY files. For such a format a parse is a
+   certainty, not a clue: the extension proposes, the grammar confirms.
+2. **Python code that uses the library** — a refinement of Python, not another syntax. It is a
+   query on the Python tree: the imported modules, looked up in a table
+   ([results/refinements.json](../results/refinements.json), [results/REFINE.md](../results/REFINE.md)).
+   The same query tags Flask, Django, PyQt…: of the 24 hello-world programs that the benchmark files
+   under a Python framework or dialect, 16 get their label that way, 21 parse as Python (the three
+   others are dialects with non-English keywords).
+
+Two rules came with it. A refinement is a set of tags, not an exclusive label (a file imports numpy
+*and* matplotlib). And when a language and one that extends it both parse — Python and Sage, C and
+C++ — the base is the answer ([results/bases.json](../results/bases.json)); the loop accepted that
+rule on its validation quarter.
+
+The same pattern should serve other formats with a signature (archives, images, notebooks) and other
+refinements (an OpenAPI document is JSON with an `openapi` key; JSX is JavaScript with elements).
 
 ## Decisions taken so far
 

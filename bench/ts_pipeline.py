@@ -33,6 +33,7 @@ DEFAULT = {
     "strict": ["good"],                                # … whose clean parse confirms a clash
     "verdicts": "dev",                                 # measured on the development half ("all": in-sample)
     "extensions": {},                                  # additions to the mapping: extension → languages
+    "bases": False,                                    # drop an extension of a language that parses too (results/bases.json)
 }
 CASES = [("U1", "one language", "Synid names it"), ("U2", "one language", "Synid names another"),
          ("U3", "one language", "Synid gives none"), ("M1", "several languages", "Synid names one of them"),
@@ -80,6 +81,7 @@ def data(synid=SYNID, jev=LLM):
     local = OUT / "mapping.json"
     D["exts"] = json.load(open(local if local.exists() else paths.RESULTS / "mapping.json"))["extensions"]
     D["gkeys"] = {g: keys(D["stats"][g]["names"]) for g in D["stats"]}
+    D["bases"] = json.load(open(paths.RESULTS / "bases.json"))["bases"]
     D["by_label"] = collections.defaultdict(set)  # name key → the cases labelled with that language
     for i, c in D["cases"].items():
         for k in keys(a for a in c["accept"].split(";") if a):
@@ -156,6 +158,15 @@ def simulate(policy=None, synid=SYNID, jev=LLM, routes=None):
             keep = True  # a clash, but a strict grammar confirms Synid
         pool = list(dict.fromkeys([*C, *(a if len(a) > 1 else [])]))
         left = [x for x in pool if parse(i, x) in ("strict", "clean")]
+        if len(left) > 1 and P["bases"]:  # an extension of a language that parses too is dropped
+            def extends(x):
+                b = D["bases"].get(x)
+                while b:
+                    if b in left:
+                        return True
+                    b = D["bases"].get(b)
+                return False
+            left = [x for x in left if not extends(x)] or left
         if keep:
             step, ok = "synid", right(S)
         elif len(left) == 1:

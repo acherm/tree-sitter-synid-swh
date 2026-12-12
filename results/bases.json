@@ -1,0 +1,11 @@
+{
+ "about": "Languages whose syntax extends another's: a file of the base language also parses as the extension. When both parse, the base is the answer (a file that needs the extension would not parse as the base). Written by hand.",
+ "bases": {
+  "Sage": "Python", "Starlark": "Python", "Cython": "Python", "Snakemake": "Python", "Mojo": "Python",
+  "C++": "C", "Objective-C": "C", "Objective-C++": "C++", "Cuda": "C++", "Arduino": "C++", "GLSL": "C", "HLSL": "C", "OpenCL": "C", "ISPC": "C",
+  "TypeScript": "JavaScript", "TSX": "TypeScript", "JSX": "JavaScript", "Flow": "JavaScript", "QML": "JavaScript",
+  "SCSS": "CSS", "Less": "CSS", "PostCSS": "CSS",
+  "JSON5": "JSON", "JSON with Comments": "JSON", "Hjson": "JSON",
+  "Hack": "PHP", "Zsh": "Shell", "Racket": "Scheme", "Luau": "Lua", "Terraform": "HCL"
+ }
+}

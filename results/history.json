@@ -13,14 +13,14 @@
  },
  {
   "date": "2026-12-12",
-  "note": "the loop's first run: Arc and AMPL grammars synthesized, .fsf may be XML",
-  "grammars": 611,
+  "note": "the loop's first runs: Arc, AMPL and NPY grammars; refinement queries",
+  "grammars": 613,
   "languages": 620,
-  "covered": 101,
-  "covered_files": 46.1,
-  "partial": 158,
+  "covered": 102,
+  "covered_files": 46.5,
+  "partial": 159,
   "partial_files": 51.2,
-  "missing": 361,
-  "missing_files": 2.7
+  "missing": 359,
+  "missing_files": 2.3
  }
 ]
