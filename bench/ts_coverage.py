@@ -8,7 +8,7 @@ third-party repositories built here, go-sitter-forest's catalogue, the grammar s
 here), repositories known but not tested (out/grammar_candidates.json), and what the parses of
 synid-bench measured. Writes out/COVERAGE.csv and out/COVERAGE.md."""
 import collections, csv, glob, gzip, json, os, re
-from ts_analyze import BENCH, OUT, MANUAL, THIRD, keys, pct, score
+from ts_analyze import BENCH, OUT, MANUAL, THIRD, keys, pct, score, split
 
 import paths
 
@@ -39,7 +39,7 @@ def verdict(s, far):
 
 
 def origin(g):
-    return ("synthesized" if g == "golo" else "catalogue" if g.endswith("@forest")
+    return ("synthesized" if g.split("@")[0] in {d.name for d in (paths.ROOT / "grammars").iterdir() if d.is_dir()} else "catalogue" if g.endswith("@forest")
             else "third-party" if "@" in g else "pack")
 
 
@@ -59,6 +59,7 @@ def main():
             c["size"] = paths.size_of(f, i)
             cases[i] = c
     st = {g: collections.Counter() for g in grammars}
+    dev = {g: collections.Counter() for g in grammars}  # the same counts on the development half only
     for b in benches:
         for g in grammars:
             for line in open(OUT / b / (g + ".jsonl")):
@@ -78,11 +79,21 @@ def main():
                     st[g]["own_ok" if own else "oth_ok"] += 1
                 elif own and s == "err" and eb <= 0.01 * max(1, c["size"]):
                     st[g]["own_near"] += 1
+                if split(i) == "dev":
+                    d = dev[g]
+                    d["dead"] += s in ("hang", "crash")
+                    d["own" if own else "oth"] += 1
+                    if s == "ok":
+                        d["own_ok" if own else "oth_ok"] += 1
+                    elif own and s == "err" and eb <= 0.01 * max(1, c["size"]):
+                        d["own_near"] += 1
                 if own and b == "bench-linguist":
                     st[g]["ling"] += 1
                     st[g]["ling_ok"] += s == "ok"
     far = {g: st[g]["oth_ok"] / max(1, st[g]["oth"]) for g in grammars}
-    json.dump({g: {**st[g], "far": far[g], "verdict": verdict(st[g], far[g]), "names": THIRD.get(g) or MANUAL.get(g) or [g.split("@")[0]]}
+    dfar = {g: dev[g]["oth_ok"] / max(1, dev[g]["oth"]) for g in grammars}
+    json.dump({g: {**st[g], "far": far[g], "verdict": verdict(st[g], far[g]), "names": THIRD.get(g) or MANUAL.get(g) or [g.split("@")[0]],
+                   "verdict_dev": verdict(dev[g], dfar[g]), "dev": {**dev[g], "far": dfar[g]}}
                for g in grammars}, open(OUT / "grammar_stats.json", "w"), indent=0)
 
     # ── the taxonomy: languages, names, extensions; Software Heritage's counts ──

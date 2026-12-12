@@ -16,12 +16,13 @@ We ran every grammar we could get on the 13,043 labelled files of synid-bench (1
 
 | | |
 |---|---|
-| **Grammars** | **606** measured on every benchmark: 426 from tree-sitter-language-pack, 168 harvested from a catalogue, 11 from other repositories, 1 synthesized. |
-| **Their verdicts** | 70 good · 57 tell candidates apart · 41 near · 80 weak · 58 accept almost anything · 20 hang or crash · 280 not measurable (too few files) |
-| **Languages** | Of GitHub Linguist's 836 languages, **342** have a grammar and **177** have one whose answer means something. |
-| **File extensions** | Of the 2,030 extensions of the mapping, **660** have a usable grammar for at least one candidate language (560 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
-| **Ambiguous extensions** | 388 extensions have several candidate languages; 183 of them have a usable grammar for some or all candidates. |
-| **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt: right on **78.8 %** of the benchmark with an LLM call for 34 % of files, and on 70 % with a call for 13 %. Synid alone: 55.4 %. Jev asked for every file: 80.5 % among the extension's candidates, 73.3 % over 836 languages. |
+| **Grammars** | **611** measured on every benchmark: 426 from tree-sitter-language-pack, 168 harvested from a catalogue, 14 from other repositories, 3 synthesized here (Golo, Arc, AMPL). |
+| **Their verdicts** | 72 good · 57 tell candidates apart · 41 near · 83 weak · 58 accept almost anything · 20 hang or crash · 280 not measurable (too few files) |
+| **Languages** | Of GitHub Linguist's 836 languages, **346** have a grammar and **179** have one whose answer means something. |
+| **File extensions** | Of the 2,030 extensions of the mapping, **663** have a usable grammar for at least one candidate language (557 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
+| **Ambiguous extensions** | 388 extensions have several candidate languages; 184 of them have a usable grammar for some or all candidates. |
+| **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt. On a held-out quarter of the benchmark: right on **78.9 %** of files with an LLM call for 34 % of them, and on about 70 % with a call for 13 %. Synid alone: 55.4 %. Jev asked for every file: 80.4 % among the extension's candidates, 73.5 % over 836 languages. |
+| **The loop** | A first self-improving loop proposes changes on half of the benchmark and keeps those a held-out quarter confirms: 87 proposals, 3 accepted (two synthesized grammars, one mapping entry). |
 
 **[Dashboard](docs/dashboard.html)** (one self-contained HTML page: download and open it): every
 language and extension, covered, partly covered or missing, ranked by the files at stake.
@@ -39,18 +40,20 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
 2. **As a check on a candidate answer, it is strong.** When Synid names a language and that
    language's strict grammar parses the file cleanly, Synid is right 98.6 % of the time; when the
    grammar leaves errors, 53.7 %.
-3. **Among the candidates of an extension, it often decides.** With a verdict per grammar, the
-   `check` command decides 32 % of the cases and is right 85.9 % of the time; on Synid's answers
-   it says "confirmed" (Synid right 96.7 %), "supported" (81.4 %) or "doubt" (40.9 %). In-sample:
-   see [Limits](docs/LIMITS.md).
+3. **Among the candidates of an extension, it often decides.** With a verdict per grammar and a
+   check of the tree's content, the `check` command decides 31 % of the cases and is right 89.8 % of
+   the time; on Synid's answers it says "confirmed" (Synid right 96.8 %), "supported" (87.0 %) or
+   "doubt" (49.5 %).
 4. **Failure is not conclusive.** Half of the files are in a language without a grammar, and a
    quarter of the others fail their own grammar (C: 52 of 92 files clean).
-5. **Grammars hang and crash.** 267 of 606 timed out, hung or crashed at least once; the packaged
+5. **Grammars hang and crash.** Nearly half of them timed out, hung or crashed at least once; the packaged
    COBOL grammar never returned on 242 files. Scale needs timeouts and isolation.
 6. **Existing grammars outside the pack help, unevenly.** RPGLE went from no grammar to 391 of 765
    files parsed cleanly; Mercury and plain MUMPS stay unusable.
 7. **A grammar can be synthesized.** A Golo grammar written by an LLM from the language's official
-   grammar parses 20 of 21 held-out files and none of the 12,990 files in other languages.
+   grammar parses 20 of 21 held-out files and none of the 12,990 files in other languages. Two more
+   (Arc, a Lisp that had to be told from other Lisps, and AMPL) were written from work orders of
+   the loop and passed its held-out check.
 8. **By volume, the priority is the head, not the tail.** The grammars that almost work (HTML,
    C++, C, CSS) weigh far more files than the hundreds of languages without any grammar.
 
@@ -65,17 +68,17 @@ Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev
 
 | | tl;dr |
 |---|---|
-| [Grammars](docs/GRAMMARS.md) | Where the 606 grammars come from; the 11 from other repositories, measured one by one; 53 more repositories found and not yet tested. |
+| [Grammars](docs/GRAMMARS.md) | Where the 611 grammars come from; the 11 from other repositories, measured one by one; 53 more repositories found and not yet tested. |
 | [Changes to ts_classifier](docs/TS_CLASSIFIER.md) | Native grammars in the registry, a `survey` command and a `check` command driven by the mapping. On a private fork, as ts_classifier is not public. |
 | [Replay](docs/REPLAY.md) | Every analysis replays in minutes from the packed parses, without any benchmark file. Parsing again needs the files: three benchmarks come with synid-bench, the others are fetched. |
-| [Limits](docs/LIMITS.md) | A benchmark, not the archive; in-sample verdicts; names matched by name; few files per language. |
+| [Limits](docs/LIMITS.md) | A benchmark, not the archive; what is held out and what is not; names matched by name; few files per language. |
 | [Workflow](docs/WORKFLOW.md) | Who decides a file's language, case by case: the extension's candidates, Synid, tree-sitter, an LLM on doubt. What each step is worth, what it costs, and where the losses are. |
-| [Self-improving pipeline](docs/SELF_IMPROVEMENT.md) | A loop — measure, diagnose, propose, test, decide, release — in which agents change one component at a time and a held-out half of the benchmark decides. A design, not yet built. |
+| [Self-improving pipeline](docs/SELF_IMPROVEMENT.md) | A loop — measure, diagnose, propose, test, decide, release — in which agents change one component at a time and a held-out part of the benchmark decides. A first version runs (`bench/loop.py`); its log: [results/LOOP.md](results/LOOP.md). |
 | [For Synid](docs/FOR_SYNID.md) | What this experiment suggests for Synid itself: distrust an answer the extension does not propose; return candidates rather than `Text`. |
 | [Open questions](docs/OPEN_QUESTIONS.md) | The head grammars, a content check for permissive grammars, hang protection, synthesis on harder languages, a held-out evaluation on real repositories. |
 
 ## Layout
 
 `bench/` scripts · `results/` reports, tables, the mapping, the outcome of every parse in packed
-form · `grammars/golo/` the synthesized grammar · `docs/` the pages above and the dashboard. This repository holds no
+form · `grammars/` the synthesized grammars · `docs/` the pages above and the dashboard. This repository holds no
 benchmark file and no ts_classifier code.

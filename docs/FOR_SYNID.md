@@ -5,7 +5,7 @@ that the file's extension does not propose, and return the candidate languages i
 when undecided.
 
 *Measured on synid-bench's 10,278 headline cases with Synid 48c3c45, default configuration
-(`bench/ts_pipeline.py`, [results/PIPELINE.md](../results/PIPELINE.md)); in-sample, and the
+(`bench/ts_pipeline.py`, [results/PIPELINE.md](../results/PIPELINE.md)); counted on all of them, and the
 benchmark's mix is not the archive's.*
 
 ## 1. An answer outside the extension's candidates is almost always wrong

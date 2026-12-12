@@ -13,14 +13,14 @@
  },
  {
   "date": "2026-12-12",
-  "note": "171 grammars harvested from a catalogue; content check",
-  "grammars": 606,
+  "note": "the loop's first run: Arc and AMPL grammars synthesized, .fsf may be XML",
+  "grammars": 611,
   "languages": 620,
-  "covered": 99,
-  "covered_files": 45.9,
-  "partial": 155,
+  "covered": 101,
+  "covered_files": 46.1,
+  "partial": 158,
   "partial_files": 51.2,
-  "missing": 366,
-  "missing_files": 2.9
+  "missing": 361,
+  "missing_files": 2.7
  }
 ]

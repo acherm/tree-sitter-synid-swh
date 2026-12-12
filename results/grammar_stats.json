@@ -10,7 +10,17 @@
 "verdict": "broken",
 "names": [
 "COBOL"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 114,
+"own": 215,
+"oth": 953,
+"own_near": 16,
+"own_ok": 33,
+"oth_ok": 2,
+"far": 0.002098635886673662
+}
 },
 "abap@forest": {
 "oth": 13017,
@@ -24,7 +34,16 @@
 "verdict": "weak",
 "names": [
 "abap"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 32,
+"own": 12,
+"own_near": 1,
+"far": 0.004844814534443603
+}
 },
 "abl": {
 "oth": 13011,
@@ -39,7 +58,17 @@
 "verdict": "good",
 "names": [
 "abl"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 94,
+"own": 12,
+"own_ok": 9,
+"own_near": 2,
+"far": 0.014231642694928085
+}
 },
 "abnf": {
 "oth": 13039,
@@ -50,7 +79,14 @@
 "verdict": "weak",
 "names": [
 "abnf"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"own": 2,
+"far": 0.0
+}
 },
 "actionscript": {
 "oth": 13006,
@@ -65,7 +101,16 @@
 "verdict": "good",
 "names": [
 "actionscript"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6599,
+"own": 18,
+"own_ok": 16,
+"oth_ok": 56,
+"far": 0.008486134262767085
+}
 },
 "ada": {
 "oth": 13014,
@@ -78,7 +123,17 @@
 "verdict": "good",
 "names": [
 "ada"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 24,
+"own": 12,
+"own_ok": 11,
+"own_near": 1,
+"far": 0.0036336109008327025
+}
 },
 "agda": {
 "oth": 13020,
@@ -92,7 +147,17 @@
 "verdict": "near",
 "names": [
 "agda"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6609,
+"oth_ok": 2732,
+"own": 8,
+"own_near": 2,
+"own_ok": 5,
+"far": 0.4133756998032985
+}
 },
 "aiken": {
 "oth": 13040,
@@ -105,7 +170,16 @@
 "verdict": "weak",
 "names": [
 "aiken"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 5,
+"own": 2,
+"own_near": 1,
+"far": 0.0007558578987150416
+}
 },
 "al": {
 "oth": 13038,
@@ -119,7 +193,16 @@
 "verdict": "good",
 "names": [
 "al"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 4,
+"own": 1,
+"own_ok": 1,
+"far": 0.0006045949214026602
+}
 },
 "alcha@forest": {
 "oth": 13043,
@@ -129,7 +212,14 @@
 "verdict": "unmeasured",
 "names": [
 "alcha"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 46,
+"far": 0.0069517908417711955
+}
 },
 "alloy": {
 "oth": 13020,
@@ -141,7 +231,15 @@
 "verdict": "weak",
 "names": [
 "alloy"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6609,
+"oth_ok": 7,
+"own": 8,
+"far": 0.0010591617491299743
+}
 },
 "amber": {
 "oth": 13042,
@@ -152,7 +250,36 @@
 "verdict": "unmeasured",
 "names": [
 "amber"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 258,
+"far": 0.03899047906906453
+}
+},
+"ampl@loop": {
+"oth": 13023,
+"oth_ok": 38,
+"own": 20,
+"own_ok": 18,
+"ling": 2,
+"ling_ok": 2,
+"far": 0.0029179144590340167,
+"verdict": "good",
+"names": [
+"AMPL"
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 21,
+"own": 12,
+"own_ok": 12,
+"far": 0.0031794095382286147
+}
 },
 "angular": {
 "oth": 13042,
@@ -164,7 +291,16 @@
 "verdict": "unmeasured",
 "names": [
 "angular"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 1675,
+"own": 1,
+"own_ok": 1,
+"far": 0.25317412333736394
+}
 },
 "ansible@forest": {
 "oth": 13042,
@@ -175,7 +311,34 @@
 "verdict": "unmeasured",
 "names": [
 "ansible"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2104,
+"far": 0.3179688680670999
+}
+},
+"antlr4@loop": {
+"oth": 13020,
+"own": 23,
+"own_ok": 12,
+"own_near": 4,
+"far": 0.0,
+"verdict": "weak",
+"names": [
+"ANTLR"
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"own": 11,
+"own_ok": 4,
+"own_near": 2,
+"far": 0.0
+}
 },
 "anzu@forest": {
 "oth": 13043,
@@ -186,7 +349,14 @@
 "verdict": "broken",
 "names": [
 "anzu"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 32,
+"far": 0.0048360284116669185
+}
 },
 "apex": {
 "oth": 13007,
@@ -200,7 +370,16 @@
 "verdict": "good",
 "names": [
 "apex"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6597,
+"own": 20,
+"own_ok": 19,
+"oth_ok": 14,
+"far": 0.002122176747006215
+}
 },
 "applescript": {
 "oth": 13009,
@@ -214,7 +393,17 @@
 "verdict": "weak",
 "names": [
 "applescript"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 221,
+"own": 15,
+"own_ok": 6,
+"own_near": 4,
+"far": 0.0334747046349591
+}
 },
 "applesoft@forest": {
 "oth": 13043,
@@ -224,7 +413,36 @@
 "verdict": "unmeasured",
 "names": [
 "applesoft"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 10,
+"far": 0.001511258878645912
+}
+},
+"arc@loop": {
+"oth": 13020,
+"own": 23,
+"own_ok": 20,
+"oth_ok": 2,
+"timeout": 1,
+"own_near": 2,
+"far": 0.00015360983102918587,
+"verdict": "good",
+"names": [
+"Arc"
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 1,
+"own": 10,
+"own_ok": 9,
+"far": 0.00015135462388375965
+}
 },
 "arduino": {
 "oth": 13040,
@@ -236,7 +454,16 @@
 "verdict": "candidates",
 "names": [
 "arduino"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 167,
+"own": 3,
+"own_ok": 3,
+"far": 0.025249470819473843
+}
 },
 "asciidoc": {
 "oth": 13039,
@@ -251,7 +478,17 @@
 "verdict": "permissive",
 "names": [
 "asciidoc"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 5430,
+"own": 4,
+"own_ok": 1,
+"own_near": 1,
+"far": 0.8211099349765614
+}
 },
 "asciidoc_inline@forest": {
 "oth": 13043,
@@ -260,7 +497,14 @@
 "verdict": "unmeasured",
 "names": [
 "asciidoc_inline"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1969,
+"far": 0.29756687320538006
+}
 },
 "asm": {
 "oth": 13005,
@@ -274,7 +518,17 @@
 "verdict": "weak",
 "names": [
 "asm"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6597,
+"oth_ok": 147,
+"own": 20,
+"own_near": 7,
+"own_ok": 1,
+"far": 0.022282855843565257
+}
 },
 "astro": {
 "oth": 13042,
@@ -287,7 +541,14 @@
 "verdict": "unmeasured",
 "names": [
 "astro"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3216,
+"far": 0.4860208553725253
+}
 },
 "august@forest": {
 "oth": 13043,
@@ -296,7 +557,14 @@
 "verdict": "unmeasured",
 "names": [
 "august"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 26,
+"far": 0.003929273084479371
+}
 },
 "authzed@forest": {
 "oth": 13043,
@@ -305,7 +573,14 @@
 "verdict": "unmeasured",
 "names": [
 "authzed"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "avro": {
 "oth": 13042,
@@ -318,7 +593,14 @@
 "verdict": "unmeasured",
 "names": [
 "Avro IDL"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "awa5_rs@forest": {
 "oth": 13043,
@@ -328,7 +610,14 @@
 "verdict": "unmeasured",
 "names": [
 "awa5_rs"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "awatalk@forest": {
 "oth": 13043,
@@ -337,7 +626,13 @@
 "verdict": "unmeasured",
 "names": [
 "awatalk"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "awk": {
 "oth": 13016,
@@ -352,7 +647,16 @@
 "verdict": "candidates",
 "names": [
 "awk"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 1,
+"oth": 6606,
+"oth_ok": 470,
+"own": 11,
+"own_ok": 11,
+"far": 0.0711474417196488
+}
 },
 "ballerina": {
 "oth": 13015,
@@ -365,7 +669,16 @@
 "verdict": "weak",
 "names": [
 "ballerina"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6599,
+"own": 18,
+"own_ok": 4,
+"oth_ok": 3,
+"far": 0.0004546143355053796
+}
 },
 "baml": {
 "oth": 13040,
@@ -379,7 +692,16 @@
 "verdict": "near",
 "names": [
 "baml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 9,
+"own": 2,
+"own_ok": 2,
+"far": 0.0013605442176870747
+}
 },
 "bara@forest": {
 "oth": 13043,
@@ -389,7 +711,14 @@
 "verdict": "unmeasured",
 "names": [
 "bara"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 15,
+"far": 0.002266888317968868
+}
 },
 "bash": {
 "oth": 12942,
@@ -403,7 +732,16 @@
 "verdict": "candidates",
 "names": [
 "bash"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6560,
+"oth_ok": 1080,
+"own": 57,
+"own_ok": 49,
+"far": 0.16463414634146342
+}
 },
 "basic": {
 "oth": 13035,
@@ -417,7 +755,16 @@
 "verdict": "weak",
 "names": [
 "basic"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 43,
+"own": 2,
+"own_ok": 1,
+"far": 0.006500377928949357
+}
 },
 "bass": {
 "oth": 13043,
@@ -426,7 +773,14 @@
 "verdict": "unmeasured",
 "names": [
 "bass"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2481,
+"far": 0.37494332779205075
+}
 },
 "batch": {
 "oth": 13013,
@@ -438,7 +792,15 @@
 "verdict": "weak",
 "names": [
 "batch"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 2,
+"own": 12,
+"far": 0.0003028009084027252
+}
 },
 "beancount": {
 "oth": 13043,
@@ -447,7 +809,14 @@
 "verdict": "unmeasured",
 "names": [
 "beancount"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 66,
+"far": 0.009974308599063019
+}
 },
 "bend@forest": {
 "oth": 13040,
@@ -461,7 +830,16 @@
 "verdict": "weak",
 "names": [
 "bend"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 23,
+"own": 2,
+"own_ok": 1,
+"far": 0.003476946334089191
+}
 },
 "bibtex": {
 "oth": 13038,
@@ -474,7 +852,16 @@
 "verdict": "permissive",
 "names": [
 "bibtex"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 4942,
+"own": 3,
+"own_ok": 3,
+"far": 0.747202902933172
+}
 },
 "bicep": {
 "oth": 13037,
@@ -490,7 +877,17 @@
 "verdict": "good",
 "names": [
 "bicep"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 17,
+"own": 3,
+"own_ok": 2,
+"own_near": 1,
+"far": 0.0025703054127608105
+}
 },
 "bitbake": {
 "oth": 13036,
@@ -503,7 +900,16 @@
 "verdict": "weak",
 "names": [
 "bitbake"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 26,
+"own": 3,
+"own_ok": 2,
+"far": 0.003931055337163592
+}
 },
 "blade": {
 "oth": 13041,
@@ -517,7 +923,16 @@
 "verdict": "permissive",
 "names": [
 "blade"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 3767,
+"own": 1,
+"own_ok": 1,
+"far": 0.5693772672309553
+}
 },
 "blueprint@forest": {
 "oth": 13040,
@@ -530,7 +945,14 @@
 "verdict": "weak",
 "names": [
 "blueprint"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "bond@forest": {
 "oth": 13043,
@@ -539,7 +961,14 @@
 "verdict": "unmeasured",
 "names": [
 "bond"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "bp@forest": {
 "oth": 13043,
@@ -548,7 +977,14 @@
 "verdict": "unmeasured",
 "names": [
 "bp"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "bpftrace": {
 "oth": 13043,
@@ -557,7 +993,14 @@
 "verdict": "unmeasured",
 "names": [
 "bpftrace"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 39,
+"far": 0.005893909626719057
+}
 },
 "bqn@forest": {
 "oth": 13039,
@@ -571,7 +1014,16 @@
 "verdict": "good",
 "names": [
 "bqn"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 120,
+"own": 2,
+"own_ok": 1,
+"far": 0.018140589569160998
+}
 },
 "brightscript": {
 "oth": 13020,
@@ -586,7 +1038,17 @@
 "verdict": "near",
 "names": [
 "brightscript"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 49,
+"own": 10,
+"own_ok": 5,
+"own_near": 2,
+"far": 0.007416376570304223
+}
 },
 "bruno@forest": {
 "dead": 5381,
@@ -597,7 +1059,14 @@
 "verdict": "broken",
 "names": [
 "bruno"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 37,
+"oth": 3906,
+"oth_ok": 3,
+"far": 0.0007680491551459293
+}
 },
 "bsl": {
 "oth": 13041,
@@ -609,7 +1078,15 @@
 "verdict": "unmeasured",
 "names": [
 "bsl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 54,
+"own": 1,
+"far": 0.008162031438935914
+}
 },
 "c": {
 "oth": 12951,
@@ -624,7 +1101,17 @@
 "verdict": "near",
 "names": [
 "c"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6577,
+"oth_ok": 98,
+"own": 40,
+"own_ok": 24,
+"own_near": 10,
+"far": 0.014900410521514367
+}
 },
 "c3": {
 "oth": 13040,
@@ -638,7 +1125,16 @@
 "verdict": "good",
 "names": [
 "c3"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 5,
+"own": 2,
+"own_ok": 2,
+"far": 0.0007558578987150416
+}
 },
 "caddy": {
 "oth": 13040,
@@ -650,7 +1146,15 @@
 "verdict": "weak",
 "names": [
 "caddy"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 9,
+"own": 1,
+"far": 0.0013603385731559856
+}
 },
 "cairo": {
 "oth": 13038,
@@ -664,7 +1168,16 @@
 "verdict": "weak",
 "names": [
 "cairo"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 36,
+"own": 3,
+"own_near": 1,
+"far": 0.005442999697611128
+}
 },
 "calc@forest": {
 "oth": 13043,
@@ -673,7 +1186,14 @@
 "verdict": "unmeasured",
 "names": [
 "calc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2,
+"far": 0.0003022517757291824
+}
 },
 "capnp": {
 "oth": 13041,
@@ -685,7 +1205,16 @@
 "verdict": "unmeasured",
 "names": [
 "Cap'n Proto"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 11,
+"own": 1,
+"own_near": 1,
+"far": 0.0016626360338573155
+}
 },
 "cds@forest": {
 "oth": 13038,
@@ -699,7 +1228,16 @@
 "verdict": "good",
 "names": [
 "cds"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 4,
+"own": 4,
+"own_ok": 4,
+"far": 0.0006048691970361409
+}
 },
 "cedar": {
 "oth": 13043,
@@ -708,7 +1246,14 @@
 "verdict": "unmeasured",
 "names": [
 "cedar"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "cedarschema": {
 "oth": 13043,
@@ -717,7 +1262,14 @@
 "verdict": "unmeasured",
 "names": [
 "cedarschema"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "cel": {
 "oth": 13042,
@@ -727,7 +1279,14 @@
 "verdict": "unmeasured",
 "names": [
 "cel"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 118,
+"far": 0.017832854768021763
+}
 },
 "cfengine@forest": {
 "oth": 13040,
@@ -738,7 +1297,16 @@
 "verdict": "weak",
 "names": [
 "cfengine"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 11,
+"own": 1,
+"own_ok": 1,
+"far": 0.0016626360338573155
+}
 },
 "cfml": {
 "oth": 13026,
@@ -751,7 +1319,16 @@
 "verdict": "permissive",
 "names": [
 "cfml"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 5826,
+"own": 10,
+"own_ok": 10,
+"far": 0.8817920387467837
+}
 },
 "cfquery@forest": {
 "oth": 13043,
@@ -761,7 +1338,14 @@
 "verdict": "permissive",
 "names": [
 "cfquery"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3300,
+"far": 0.498715429953151
+}
 },
 "cfscript@forest": {
 "oth": 13041,
@@ -773,7 +1357,16 @@
 "verdict": "unmeasured",
 "names": [
 "cfscript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 308,
+"own": 1,
+"own_ok": 1,
+"far": 0.046553808948004836
+}
 },
 "cg@forest": {
 "oth": 13043,
@@ -782,7 +1375,13 @@
 "verdict": "unmeasured",
 "names": [
 "cg"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "chatito": {
 "oth": 13043,
@@ -791,7 +1390,14 @@
 "verdict": "unmeasured",
 "names": [
 "chatito"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 9,
+"far": 0.001360132990781321
+}
 },
 "chuck": {
 "oth": 13022,
@@ -803,7 +1409,17 @@
 "verdict": "good",
 "names": [
 "chuck"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"oth_ok": 29,
+"own": 11,
+"own_near": 2,
+"own_ok": 9,
+"far": 0.004389948531637905
+}
 },
 "circom": {
 "oth": 13040,
@@ -816,7 +1432,16 @@
 "verdict": "good",
 "names": [
 "circom"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 4,
+"own": 1,
+"own_ok": 1,
+"far": 0.0006045949214026602
+}
 },
 "clarity": {
 "oth": 13040,
@@ -831,7 +1456,14 @@
 "verdict": "near",
 "names": [
 "clarity"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 20,
+"far": 0.003022517757291824
+}
 },
 "cleancopy@forest": {
 "dead": 9598,
@@ -842,7 +1474,14 @@
 "verdict": "broken",
 "names": [
 "cleancopy"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 97,
+"oth": 1855,
+"oth_ok": 439,
+"far": 0.2366576819407008
+}
 },
 "clingo@forest": {
 "oth": 13043,
@@ -852,7 +1491,14 @@
 "verdict": "unmeasured",
 "names": [
 "clingo"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 9,
+"far": 0.001360132990781321
+}
 },
 "clojure": {
 "oth": 13004,
@@ -866,7 +1512,17 @@
 "verdict": "candidates",
 "names": [
 "clojure"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6597,
+"oth_ok": 2848,
+"own": 20,
+"own_ok": 19,
+"own_near": 1,
+"far": 0.43171138396240716
+}
 },
 "cloudflare@forest": {
 "oth": 13043,
@@ -875,7 +1531,14 @@
 "verdict": "unmeasured",
 "names": [
 "cloudflare"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 12,
+"far": 0.0018135106543750944
+}
 },
 "cmake": {
 "oth": 13009,
@@ -889,7 +1552,16 @@
 "verdict": "good",
 "names": [
 "cmake"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 49,
+"own": 14,
+"own_ok": 14,
+"far": 0.0074208693018325
+}
 },
 "cmdl@forest": {
 "oth": 13043,
@@ -898,7 +1570,14 @@
 "verdict": "unmeasured",
 "names": [
 "cmdl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "cobol": {
 "own": 413,
@@ -911,7 +1590,17 @@
 "verdict": "broken",
 "names": [
 "cobol"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 114,
+"own": 215,
+"oth": 953,
+"own_near": 16,
+"own_ok": 33,
+"oth_ok": 2,
+"far": 0.002098635886673662
+}
 },
 "cobol@seidon": {
 "own": 413,
@@ -924,7 +1613,17 @@
 "verdict": "broken",
 "names": [
 "COBOL"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 114,
+"own": 215,
+"oth": 953,
+"own_near": 17,
+"own_ok": 35,
+"oth_ok": 2,
+"far": 0.002098635886673662
+}
 },
 "cognate@forest": {
 "oth": 13041,
@@ -935,7 +1634,16 @@
 "verdict": "unmeasured",
 "names": [
 "cognate"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 494,
+"own": 2,
+"own_ok": 2,
+"far": 0.0746787603930461
+}
 },
 "comment": {
 "oth": 13043,
@@ -944,7 +1652,14 @@
 "verdict": "permissive",
 "names": [
 "comment"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6605,
+"far": 0.9981864893456249
+}
 },
 "commonlisp": {
 "oth": 13012,
@@ -958,7 +1673,17 @@
 "verdict": "candidates",
 "names": [
 "commonlisp"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6598,
+"oth_ok": 1281,
+"own": 19,
+"own_ok": 16,
+"own_near": 2,
+"far": 0.1941497423461655
+}
 },
 "concerto": {
 "oth": 13043,
@@ -966,7 +1691,13 @@
 "verdict": "unmeasured",
 "names": [
 "concerto"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "cooklang": {
 "oth": 13041,
@@ -980,7 +1711,16 @@
 "verdict": "unmeasured",
 "names": [
 "cooklang"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 2981,
+"own": 1,
+"own_ok": 1,
+"far": 0.4505743651753325
+}
 },
 "core@forest": {
 "oth": 13043,
@@ -989,7 +1729,14 @@
 "verdict": "unmeasured",
 "names": [
 "core"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "core_schema@forest": {
 "oth": 13043,
@@ -997,7 +1744,13 @@
 "verdict": "unmeasured",
 "names": [
 "core_schema"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "corn": {
 "oth": 13043,
@@ -1005,7 +1758,13 @@
 "verdict": "unmeasured",
 "names": [
 "corn"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "corpus@forest": {
 "oth": 13043,
@@ -1013,7 +1772,13 @@
 "verdict": "unmeasured",
 "names": [
 "corpus"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "cpon": {
 "oth": 13043,
@@ -1022,7 +1787,14 @@
 "verdict": "unmeasured",
 "names": [
 "cpon"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 66,
+"far": 0.009974308599063019
+}
 },
 "cpp": {
 "oth": 12954,
@@ -1037,7 +1809,17 @@
 "verdict": "near",
 "names": [
 "cpp"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6569,
+"own": 48,
+"own_ok": 31,
+"oth_ok": 139,
+"own_near": 12,
+"far": 0.02115999391079312
+}
 },
 "cpp2@forest": {
 "oth": 13043,
@@ -1047,7 +1829,14 @@
 "verdict": "unmeasured",
 "names": [
 "cpp2"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 180,
+"far": 0.027202659815626418
+}
 },
 "crystal": {
 "oth": 8777,
@@ -1063,7 +1852,17 @@
 "verdict": "near",
 "names": [
 "crystal"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 52,
+"oth": 4410,
+"oth_ok": 283,
+"own": 8,
+"own_ok": 4,
+"own_near": 1,
+"far": 0.06417233560090703
+}
 },
 "crystal@clt": {
 "oth": 13014,
@@ -1078,7 +1877,17 @@
 "verdict": "candidates",
 "names": [
 "Crystal"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6599,
+"oth_ok": 359,
+"own": 18,
+"own_ok": 14,
+"own_near": 2,
+"far": 0.05440218214881042
+}
 },
 "csharp": {
 "oth": 13004,
@@ -1092,7 +1901,17 @@
 "verdict": "good",
 "names": [
 "csharp"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6599,
+"oth_ok": 71,
+"own": 18,
+"own_ok": 16,
+"own_near": 2,
+"far": 0.010759205940293984
+}
 },
 "css": {
 "oth": 13034,
@@ -1107,7 +1926,17 @@
 "verdict": "near",
 "names": [
 "css"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"own": 6,
+"own_ok": 4,
+"oth_ok": 13,
+"own_near": 1,
+"far": 0.0019664196036908183
+}
 },
 "cst": {
 "oth": 13043,
@@ -1116,7 +1945,14 @@
 "verdict": "unmeasured",
 "names": [
 "cst"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1,
+"far": 0.0001511258878645912
+}
 },
 "csv": {
 "oth": 13041,
@@ -1129,7 +1965,16 @@
 "verdict": "permissive",
 "names": [
 "csv"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 6109,
+"own": 1,
+"own_ok": 1,
+"far": 0.9233675937122128
+}
 },
 "cuda": {
 "oth": 13017,
@@ -1144,7 +1989,17 @@
 "verdict": "candidates",
 "names": [
 "cuda"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6598,
+"oth_ok": 167,
+"own": 19,
+"own_ok": 15,
+"own_near": 3,
+"far": 0.02531070021218551
+}
 },
 "cue": {
 "oth": 13041,
@@ -1157,7 +2012,16 @@
 "verdict": "unmeasured",
 "names": [
 "cue"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 534,
+"own": 1,
+"own_ok": 1,
+"far": 0.08071342200725513
+}
 },
 "cwal@forest": {
 "oth": 13043,
@@ -1167,7 +2031,14 @@
 "verdict": "unmeasured",
 "names": [
 "cwal"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 56,
+"far": 0.008463049720417108
+}
 },
 "cylc": {
 "oth": 13040,
@@ -1180,7 +2051,16 @@
 "verdict": "weak",
 "names": [
 "cylc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 14,
+"own": 2,
+"own_ok": 2,
+"far": 0.0021164021164021165
+}
 },
 "cypher": {
 "oth": 13035,
@@ -1194,7 +2074,16 @@
 "verdict": "weak",
 "names": [
 "cypher"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"own": 3,
+"own_ok": 2,
+"oth_ok": 1,
+"far": 0.00015119443604475356
+}
 },
 "cython": {
 "oth": 13041,
@@ -1206,7 +2095,14 @@
 "verdict": "unmeasured",
 "names": [
 "cython"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 252,
+"far": 0.03808372374187698
+}
 },
 "d": {
 "oth": 13006,
@@ -1221,7 +2117,16 @@
 "verdict": "good",
 "names": [
 "d"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6601,
+"oth_ok": 55,
+"own": 16,
+"own_ok": 16,
+"far": 0.008332070898348734
+}
 },
 "d2": {
 "oth": 13041,
@@ -1233,7 +2138,15 @@
 "verdict": "unmeasured",
 "names": [
 "d2"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 712,
+"own": 1,
+"far": 0.10761789600967352
+}
 },
 "dale@forest": {
 "oth": 13043,
@@ -1242,7 +2155,14 @@
 "verdict": "unmeasured",
 "names": [
 "dale"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2125,
+"far": 0.32114251171225633
+}
 },
 "dart": {
 "oth": 13011,
@@ -1257,7 +2177,16 @@
 "verdict": "good",
 "names": [
 "dart"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 30,
+"own": 14,
+"own_ok": 14,
+"far": 0.004543389368468878
+}
 },
 "dataweave@forest": {
 "oth": 13023,
@@ -1270,7 +2199,16 @@
 "verdict": "weak",
 "names": [
 "dataweave"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 129,
+"own": 10,
+"own_near": 1,
+"far": 0.019524746481004995
+}
 },
 "dbml": {
 "oth": 13043,
@@ -1279,7 +2217,14 @@
 "verdict": "unmeasured",
 "names": [
 "dbml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "debian": {
 "oth": 13040,
@@ -1293,7 +2238,16 @@
 "verdict": "near",
 "names": [
 "Debian Package Control File"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 69,
+"own": 1,
+"own_near": 1,
+"far": 0.01042926239419589
+}
 },
 "desktop": {
 "oth": 13042,
@@ -1306,7 +2260,16 @@
 "verdict": "unmeasured",
 "names": [
 "desktop"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 11,
+"own": 1,
+"own_near": 1,
+"far": 0.0016626360338573155
+}
 },
 "devicetree": {
 "oth": 13041,
@@ -1317,7 +2280,14 @@
 "verdict": "unmeasured",
 "names": [
 "devicetree"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "dezyne@forest": {
 "oth": 13043,
@@ -1327,7 +2297,14 @@
 "verdict": "unmeasured",
 "names": [
 "dezyne"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "dhall": {
 "oth": 13041,
@@ -1341,7 +2318,16 @@
 "verdict": "unmeasured",
 "names": [
 "dhall"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 286,
+"own": 2,
+"own_ok": 2,
+"far": 0.04323507180650038
+}
 },
 "diff": {
 "oth": 13038,
@@ -1354,7 +2340,16 @@
 "verdict": "permissive",
 "names": [
 "diff"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 6400,
+"own": 3,
+"own_ok": 2,
+"far": 0.9676443906864227
+}
 },
 "disassembly@forest": {
 "oth": 13043,
@@ -1363,7 +2358,14 @@
 "verdict": "unmeasured",
 "names": [
 "disassembly"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 109,
+"far": 0.01647272177724044
+}
 },
 "djot": {
 "oth": 13043,
@@ -1373,7 +2375,14 @@
 "verdict": "permissive",
 "names": [
 "djot"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6025,
+"far": 0.910533474384162
+}
 },
 "djot_inline@forest": {
 "oth": 13043,
@@ -1383,7 +2392,14 @@
 "verdict": "permissive",
 "names": [
 "djot_inline"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3956,
+"far": 0.5978540123923228
+}
 },
 "dockerfile": {
 "oth": 13036,
@@ -1397,7 +2413,16 @@
 "verdict": "near",
 "names": [
 "dockerfile"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 11,
+"own": 5,
+"own_ok": 3,
+"far": 0.001663641863278887
+}
 },
 "dot": {
 "oth": 13041,
@@ -1408,7 +2433,16 @@
 "verdict": "unmeasured",
 "names": [
 "dot"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 1,
+"own": 1,
+"own_ok": 1,
+"far": 0.00015114873035066505
+}
 },
 "dotenv": {
 "oth": 13028,
@@ -1421,7 +2455,16 @@
 "verdict": "good",
 "names": [
 "dotenv"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 22,
+"own": 7,
+"own_ok": 7,
+"far": 0.0033282904689863843
+}
 },
 "doxygen": {
 "oth": 13043,
@@ -1430,7 +2473,14 @@
 "verdict": "unmeasured",
 "names": [
 "doxygen"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 63,
+"far": 0.009520930935469246
+}
 },
 "dtd": {
 "oth": 13042,
@@ -1440,7 +2490,15 @@
 "verdict": "unmeasured",
 "names": [
 "dtd"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 4,
+"own": 1,
+"far": 0.0006045949214026602
+}
 },
 "dunstrc": {
 "oth": 13043,
@@ -1449,7 +2507,14 @@
 "verdict": "unmeasured",
 "names": [
 "dunstrc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 87,
+"far": 0.013147952244219436
+}
 },
 "earthfile": {
 "oth": 13042,
@@ -1464,7 +2529,16 @@
 "verdict": "unmeasured",
 "names": [
 "earthfile"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 17,
+"oth": 6616,
+"oth_ok": 9,
+"own": 1,
+"own_ok": 1,
+"far": 0.0013603385731559856
+}
 },
 "ebnf": {
 "oth": 13037,
@@ -1477,7 +2551,15 @@
 "verdict": "good",
 "names": [
 "ebnf"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"own": 4,
+"own_ok": 4,
+"far": 0.0
+}
 },
 "editorconfig": {
 "oth": 13040,
@@ -1490,7 +2572,16 @@
 "verdict": "good",
 "names": [
 "editorconfig"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 96,
+"own": 3,
+"own_ok": 3,
+"far": 0.01451466586029634
+}
 },
 "edoc": {
 "oth": 13043,
@@ -1499,7 +2590,14 @@
 "verdict": "unmeasured",
 "names": [
 "edoc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2581,
+"far": 0.3900559165785099
+}
 },
 "eds": {
 "oth": 13043,
@@ -1508,7 +2606,14 @@
 "verdict": "unmeasured",
 "names": [
 "eds"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 12,
+"far": 0.0018135106543750944
+}
 },
 "eex": {
 "oth": 13038,
@@ -1521,7 +2626,16 @@
 "verdict": "permissive",
 "names": [
 "eex"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 6572,
+"own": 3,
+"own_ok": 3,
+"far": 0.9936498336861204
+}
 },
 "effekt@forest": {
 "oth": 13043,
@@ -1531,7 +2645,14 @@
 "verdict": "unmeasured",
 "names": [
 "effekt"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 242,
+"far": 0.03657246486323107
+}
 },
 "eiffel": {
 "oth": 13007,
@@ -1545,7 +2666,17 @@
 "verdict": "near",
 "names": [
 "eiffel"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 3,
+"own": 22,
+"own_near": 2,
+"own_ok": 14,
+"far": 0.0004548900682335102
+}
 },
 "elisp": {
 "oth": 13007,
@@ -1559,7 +2690,17 @@
 "verdict": "candidates",
 "names": [
 "elisp"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 3112,
+"own": 22,
+"own_ok": 21,
+"own_near": 1,
+"far": 0.47187263078089464
+}
 },
 "elixir": {
 "oth": 13009,
@@ -1574,7 +2715,17 @@
 "verdict": "candidates",
 "names": [
 "elixir"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6594,
+"oth_ok": 335,
+"own": 23,
+"own_ok": 21,
+"own_near": 1,
+"far": 0.050803760994843794
+}
 },
 "elm": {
 "oth": 13013,
@@ -1589,7 +2740,17 @@
 "verdict": "near",
 "names": [
 "elm"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 16,
+"own": 15,
+"own_ok": 10,
+"own_near": 3,
+"far": 0.0024235080278703423
+}
 },
 "elsa": {
 "oth": 13043,
@@ -1598,7 +2759,14 @@
 "verdict": "unmeasured",
 "names": [
 "elsa"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "elvish": {
 "oth": 13041,
@@ -1612,7 +2780,17 @@
 "verdict": "unmeasured",
 "names": [
 "elvish"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 900,
+"own": 2,
+"own_ok": 1,
+"own_near": 1,
+"far": 0.1360544217687075
+}
 },
 "embedded_perl": {
 "oth": 13042,
@@ -1624,7 +2802,16 @@
 "names": [
 "Mojolicious",
 "HTML+EPL"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 6553,
+"own": 1,
+"own_ok": 1,
+"far": 0.9904776299879081
+}
 },
 "embeddedtemplate": {
 "oth": 13030,
@@ -1639,7 +2826,16 @@
 "HTML+ERB",
 "EJS",
 "ERB"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 6570,
+"own": 7,
+"own_ok": 7,
+"far": 0.9939485627836612
+}
 },
 "enforce": {
 "oth": 13043,
@@ -1649,7 +2845,14 @@
 "verdict": "unmeasured",
 "names": [
 "enforce"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 28,
+"far": 0.004231524860208554
+}
 },
 "epics_cmd@forest": {
 "oth": 13043,
@@ -1659,7 +2862,14 @@
 "verdict": "unmeasured",
 "names": [
 "epics_cmd"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 688,
+"far": 0.10397461085083874
+}
 },
 "epics_db@forest": {
 "oth": 13043,
@@ -1668,7 +2878,14 @@
 "verdict": "unmeasured",
 "names": [
 "epics_db"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "epics_msi_substitution@forest": {
 "oth": 13043,
@@ -1677,7 +2894,14 @@
 "verdict": "unmeasured",
 "names": [
 "epics_msi_substitution"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "epics_msi_template@forest": {
 "oth": 13043,
@@ -1685,7 +2909,13 @@
 "verdict": "unmeasured",
 "names": [
 "epics_msi_template"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "erlang": {
 "oth": 12999,
@@ -1700,7 +2930,17 @@
 "verdict": "candidates",
 "names": [
 "erlang"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 418,
+"own": 15,
+"own_ok": 14,
+"own_near": 1,
+"far": 0.0633141472281127
+}
 },
 "facility": {
 "oth": 13043,
@@ -1708,7 +2948,13 @@
 "verdict": "unmeasured",
 "names": [
 "facility"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "factor@forest": {
 "oth": 13018,
@@ -1719,7 +2965,16 @@
 "verdict": "permissive",
 "names": [
 "factor"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 4008,
+"own": 15,
+"own_ok": 13,
+"far": 0.6070887609815208
+}
 },
 "familymarkup@forest": {
 "oth": 13043,
@@ -1728,7 +2983,14 @@
 "verdict": "unmeasured",
 "names": [
 "familymarkup"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2,
+"far": 0.0003022517757291824
+}
 },
 "fastbuild@forest": {
 "oth": 13043,
@@ -1737,7 +2999,14 @@
 "verdict": "unmeasured",
 "names": [
 "fastbuild"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 302,
+"far": 0.04564001813510654
+}
 },
 "faust": {
 "oth": 13041,
@@ -1750,7 +3019,16 @@
 "verdict": "unmeasured",
 "names": [
 "faust"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 5,
+"own": 1,
+"own_ok": 1,
+"far": 0.0007557436517533253
+}
 },
 "fe@forest": {
 "oth": 13041,
@@ -1761,7 +3039,15 @@
 "verdict": "unmeasured",
 "names": [
 "fe"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 50,
+"own": 1,
+"far": 0.007557436517533253
+}
 },
 "fennel": {
 "oth": 13037,
@@ -1774,7 +3060,16 @@
 "verdict": "candidates",
 "names": [
 "fennel"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 1023,
+"own": 2,
+"own_ok": 2,
+"far": 0.1546485260770975
+}
 },
 "fga": {
 "oth": 13043,
@@ -1782,7 +3077,13 @@
 "verdict": "unmeasured",
 "names": [
 "fga"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "fidl": {
 "oth": 13043,
@@ -1790,7 +3091,13 @@
 "verdict": "unmeasured",
 "names": [
 "fidl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "fin@forest": {
 "oth": 13043,
@@ -1799,7 +3106,14 @@
 "verdict": "unmeasured",
 "names": [
 "fin"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "firrtl": {
 "oth": 13041,
@@ -1811,7 +3125,15 @@
 "verdict": "unmeasured",
 "names": [
 "firrtl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 3,
+"own": 2,
+"far": 0.00045351473922902497
+}
 },
 "fish": {
 "oth": 13034,
@@ -1824,7 +3146,16 @@
 "verdict": "candidates",
 "names": [
 "fish"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"oth_ok": 2025,
+"own": 6,
+"own_ok": 4,
+"far": 0.3063076690364544
+}
 },
 "flamingo@forest": {
 "oth": 13043,
@@ -1834,7 +3165,14 @@
 "verdict": "unmeasured",
 "names": [
 "flamingo"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 159,
+"far": 0.024029016170470003
+}
 },
 "flatbuffers": {
 "oth": 13041,
@@ -1847,7 +3185,16 @@
 "verdict": "unmeasured",
 "names": [
 "flatbuffers"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 3,
+"own": 1,
+"own_ok": 1,
+"far": 0.00045344619105199517
+}
 },
 "fluent": {
 "oth": 13035,
@@ -1861,7 +3208,16 @@
 "verdict": "weak",
 "names": [
 "fluent"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 28,
+"own": 5,
+"own_near": 1,
+"far": 0.004234724742891712
+}
 },
 "fluentbit@forest": {
 "oth": 13043,
@@ -1870,7 +3226,14 @@
 "verdict": "unmeasured",
 "names": [
 "fluentbit"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "foam": {
 "oth": 13043,
@@ -1879,7 +3242,14 @@
 "verdict": "unmeasured",
 "names": [
 "foam"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 112,
+"far": 0.016926099440834216
+}
 },
 "forth": {
 "oth": 13007,
@@ -1893,7 +3263,16 @@
 "verdict": "permissive",
 "names": [
 "forth"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 5157,
+"own": 15,
+"own_ok": 15,
+"far": 0.7811269312329597
+}
 },
 "fortran": {
 "oth": 13006,
@@ -1907,7 +3286,16 @@
 "verdict": "weak",
 "names": [
 "fortran"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6598,
+"oth_ok": 11,
+"own": 19,
+"own_ok": 11,
+"far": 0.0016671718702637162
+}
 },
 "freebasic": {
 "oth": 13037,
@@ -1919,7 +3307,15 @@
 "verdict": "weak",
 "names": [
 "freebasic"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 44,
+"own": 4,
+"far": 0.00665356116739755
+}
 },
 "frostlang@forest": {
 "oth": 13043,
@@ -1928,7 +3324,14 @@
 "verdict": "unmeasured",
 "names": [
 "frostlang"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5,
+"far": 0.000755629439322956
+}
 },
 "fsh@forest": {
 "oth": 13043,
@@ -1937,7 +3340,14 @@
 "verdict": "unmeasured",
 "names": [
 "fsh"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "fsharp": {
 "oth": 13008,
@@ -1952,7 +3362,17 @@
 "verdict": "candidates",
 "names": [
 "fsharp"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6598,
+"oth_ok": 617,
+"own": 19,
+"own_near": 2,
+"own_ok": 15,
+"far": 0.093513185813883
+}
 },
 "fsharp_signature": {
 "oth": 13008,
@@ -1967,7 +3387,17 @@
 "verdict": "weak",
 "names": [
 "F#"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6598,
+"oth_ok": 4,
+"own": 19,
+"own_near": 1,
+"own_ok": 1,
+"far": 0.0006062443164595332
+}
 },
 "func": {
 "oth": 13042,
@@ -1978,7 +3408,16 @@
 "verdict": "unmeasured",
 "names": [
 "func"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 11,
+"own": 1,
+"own_ok": 1,
+"far": 0.0016626360338573155
+}
 },
 "fusion": {
 "oth": 13043,
@@ -1987,7 +3426,14 @@
 "verdict": "unmeasured",
 "names": [
 "fusion"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 31,
+"far": 0.004684902523802327
+}
 },
 "gab@forest": {
 "oth": 13043,
@@ -1996,7 +3442,14 @@
 "verdict": "unmeasured",
 "names": [
 "gab"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1085,
+"far": 0.16397158833308145
+}
 },
 "galvan@forest": {
 "oth": 13043,
@@ -2005,7 +3458,14 @@
 "verdict": "unmeasured",
 "names": [
 "galvan"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 8,
+"far": 0.0012090071029167296
+}
 },
 "gap": {
 "oth": 13023,
@@ -2019,7 +3479,17 @@
 "verdict": "good",
 "names": [
 "gap"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"oth_ok": 33,
+"own": 11,
+"own_ok": 6,
+"own_near": 2,
+"far": 0.004995458673932788
+}
 },
 "gaptst": {
 "oth": 13043,
@@ -2028,7 +3498,14 @@
 "verdict": "unmeasured",
 "names": [
 "gaptst"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 13,
+"far": 0.0019646365422396855
+}
 },
 "gcode": {
 "oth": 13036,
@@ -2041,7 +3518,16 @@
 "verdict": "weak",
 "names": [
 "gcode"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 26,
+"own": 1,
+"own_ok": 1,
+"far": 0.003929866989117291
+}
 },
 "gdscript": {
 "oth": 13031,
@@ -2056,7 +3542,17 @@
 "verdict": "candidates",
 "names": [
 "gdscript"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 198,
+"own": 9,
+"own_ok": 6,
+"own_near": 2,
+"far": 0.0299636803874092
+}
 },
 "gdshader": {
 "oth": 13037,
@@ -2070,7 +3566,16 @@
 "verdict": "good",
 "names": [
 "gdshader"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 13,
+"own": 2,
+"own_ok": 2,
+"far": 0.001965230536659108
+}
 },
 "gemini": {
 "oth": 13042,
@@ -2083,7 +3588,14 @@
 "verdict": "unmeasured",
 "names": [
 "gemini"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1264,
+"far": 0.19102312226084328
+}
 },
 "gherkin": {
 "oth": 13037,
@@ -2095,7 +3607,14 @@
 "verdict": "weak",
 "names": [
 "gherkin"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"own": 5,
+"far": 0.0
+}
 },
 "ghostty": {
 "oth": 13043,
@@ -2104,7 +3623,14 @@
 "verdict": "unmeasured",
 "names": [
 "ghostty"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 8,
+"far": 0.0012090071029167296
+}
 },
 "git_config": {
 "oth": 13038,
@@ -2117,7 +3643,16 @@
 "verdict": "good",
 "names": [
 "git_config"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 12,
+"own": 2,
+"own_ok": 2,
+"far": 0.0018140589569160999
+}
 },
 "git_rebase": {
 "oth": 13043,
@@ -2126,7 +3661,14 @@
 "verdict": "unmeasured",
 "names": [
 "git_rebase"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1110,
+"far": 0.16774973552969624
+}
 },
 "gitattributes": {
 "oth": 13042,
@@ -2139,7 +3681,16 @@
 "verdict": "unmeasured",
 "names": [
 "gitattributes"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 89,
+"own": 1,
+"own_ok": 1,
+"far": 0.01345223700120919
+}
 },
 "gitcommit": {
 "oth": 13041,
@@ -2152,7 +3703,16 @@
 "verdict": "unmeasured",
 "names": [
 "gitcommit"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 2242,
+"own": 1,
+"own_ok": 1,
+"far": 0.3388754534461911
+}
 },
 "gitignore": {
 "oth": 13018,
@@ -2166,7 +3726,17 @@
 "verdict": "candidates",
 "names": [
 "gitignore"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6601,
+"oth_ok": 1022,
+"own": 16,
+"own_ok": 13,
+"own_near": 3,
+"far": 0.15482502651113467
+}
 },
 "gleam": {
 "oth": 13037,
@@ -2180,7 +3750,16 @@
 "verdict": "weak",
 "names": [
 "gleam"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"oth_ok": 217,
+"own": 6,
+"own_ok": 4,
+"far": 0.03282408107699289
+}
 },
 "glimmer": {
 "oth": 13023,
@@ -2193,7 +3772,16 @@
 "verdict": "weak",
 "names": [
 "Handlebars"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 2771,
+"own": 14,
+"own_ok": 5,
+"far": 0.419657731334242
+}
 },
 "glimmer_javascript@forest": {
 "oth": 13043,
@@ -2203,7 +3791,14 @@
 "verdict": "unmeasured",
 "names": [
 "glimmer_javascript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 269,
+"far": 0.04065286383557504
+}
 },
 "glimmer_typescript@forest": {
 "oth": 13043,
@@ -2213,7 +3808,14 @@
 "verdict": "unmeasured",
 "names": [
 "glimmer_typescript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 283,
+"far": 0.04276862626567931
+}
 },
 "glint@forest": {
 "oth": 13043,
@@ -2223,7 +3825,14 @@
 "verdict": "unmeasured",
 "names": [
 "glint"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 75,
+"far": 0.01133444158984434
+}
 },
 "glsl": {
 "oth": 12998,
@@ -2238,7 +3847,17 @@
 "verdict": "near",
 "names": [
 "glsl"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6592,
+"oth_ok": 99,
+"own": 25,
+"own_ok": 14,
+"own_near": 6,
+"far": 0.015018203883495146
+}
 },
 "gn": {
 "oth": 13032,
@@ -2252,7 +3871,16 @@
 "verdict": "candidates",
 "names": [
 "gn"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 279,
+"own": 7,
+"own_ok": 7,
+"far": 0.042208774583963694
+}
 },
 "gnuplot": {
 "oth": 13014,
@@ -2267,7 +3895,17 @@
 "verdict": "weak",
 "names": [
 "gnuplot"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"oth_ok": 50,
+"own": 11,
+"own_ok": 8,
+"own_near": 1,
+"far": 0.007568876778686043
+}
 },
 "go": {
 "oth": 13008,
@@ -2281,7 +3919,16 @@
 "verdict": "good",
 "names": [
 "go"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 105,
+"own": 15,
+"own_ok": 14,
+"far": 0.01590427143289912
+}
 },
 "go_format_string": {
 "oth": 13043,
@@ -2290,7 +3937,14 @@
 "verdict": "permissive",
 "names": [
 "go_format_string"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5149,
+"far": 0.7781471966147802
+}
 },
 "gobra@forest": {
 "oth": 13043,
@@ -2300,7 +3954,14 @@
 "verdict": "unmeasured",
 "names": [
 "gobra"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 118,
+"far": 0.017832854768021763
+}
 },
 "goctl": {
 "oth": 13043,
@@ -2309,7 +3970,14 @@
 "verdict": "unmeasured",
 "names": [
 "goctl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "godot_resource": {
 "oth": 13038,
@@ -2322,7 +3990,16 @@
 "verdict": "good",
 "names": [
 "godot_resource"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 6,
+"own": 4,
+"own_ok": 3,
+"far": 0.0009073037955542114
+}
 },
 "golo": {
 "oth": 12990,
@@ -2335,7 +4012,15 @@
 "verdict": "good",
 "names": [
 "Golo"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6588,
+"own": 29,
+"own_ok": 28,
+"far": 0.0
+}
 },
 "gomod": {
 "oth": 13042,
@@ -2348,7 +4033,16 @@
 "verdict": "unmeasured",
 "names": [
 "gomod"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 3,
+"own": 1,
+"own_near": 1,
+"far": 0.00045344619105199517
+}
 },
 "gooscript@forest": {
 "oth": 13043,
@@ -2358,7 +4052,14 @@
 "verdict": "unmeasured",
 "names": [
 "gooscript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 411,
+"far": 0.06211273991234698
+}
 },
 "gosum": {
 "oth": 13041,
@@ -2370,7 +4071,15 @@
 "verdict": "unmeasured",
 "names": [
 "gosum"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"own": 1,
+"own_ok": 1,
+"far": 0.0
+}
 },
 "gotmpl": {
 "oth": 13036,
@@ -2383,7 +4092,16 @@
 "verdict": "permissive",
 "names": [
 "gotmpl"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 6457,
+"own": 4,
+"own_ok": 3,
+"far": 0.9764101013155905
+}
 },
 "gowork": {
 "oth": 13042,
@@ -2396,7 +4114,14 @@
 "verdict": "unmeasured",
 "names": [
 "gowork"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "gpg": {
 "oth": 13043,
@@ -2405,7 +4130,14 @@
 "verdict": "unmeasured",
 "names": [
 "gpg"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "gpr": {
 "oth": 13043,
@@ -2413,7 +4145,13 @@
 "verdict": "unmeasured",
 "names": [
 "gpr"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "gram@forest": {
 "oth": 13043,
@@ -2422,7 +4160,14 @@
 "verdict": "unmeasured",
 "names": [
 "gram"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 204,
+"far": 0.030829681124376607
+}
 },
 "graphql": {
 "oth": 13021,
@@ -2434,7 +4179,15 @@
 "verdict": "good",
 "names": [
 "graphql"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"own": 7,
+"own_ok": 7,
+"far": 0.0
+}
 },
 "gren": {
 "oth": 13043,
@@ -2444,7 +4197,14 @@
 "verdict": "unmeasured",
 "names": [
 "gren"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 18,
+"far": 0.002720265981562642
+}
 },
 "gritql@forest": {
 "oth": 13043,
@@ -2454,7 +4214,14 @@
 "verdict": "unmeasured",
 "names": [
 "gritql"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 43,
+"far": 0.006498413178177421
+}
 },
 "groovy": {
 "oth": 13007,
@@ -2468,7 +4235,17 @@
 "verdict": "weak",
 "names": [
 "groovy"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 664,
+"own": 15,
+"own_ok": 7,
+"own_near": 4,
+"far": 0.1005755831566192
+}
 },
 "gstlaunch": {
 "oth": 13043,
@@ -2477,7 +4254,14 @@
 "verdict": "unmeasured",
 "names": [
 "gstlaunch"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 47,
+"far": 0.007102916729635787
+}
 },
 "hack": {
 "oth": 12995,
@@ -2492,7 +4276,17 @@
 "verdict": "good",
 "names": [
 "hack"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6590,
+"oth_ok": 46,
+"own": 27,
+"own_ok": 23,
+"own_near": 3,
+"far": 0.006980273141122913
+}
 },
 "haml": {
 "oth": 13037,
@@ -2506,7 +4300,16 @@
 "verdict": "permissive",
 "names": [
 "haml"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 5155,
+"own": 5,
+"own_ok": 4,
+"far": 0.779643073200242
+}
 },
 "hare": {
 "oth": 13037,
@@ -2520,7 +4323,16 @@
 "verdict": "good",
 "names": [
 "hare"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"own": 3,
+"own_ok": 3,
+"oth_ok": 3,
+"far": 0.00045358330813426064
+}
 },
 "haskell": {
 "oth": 13010,
@@ -2534,7 +4346,16 @@
 "verdict": "candidates",
 "names": [
 "haskell"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6600,
+"oth_ok": 438,
+"own": 17,
+"own_ok": 16,
+"far": 0.06636363636363636
+}
 },
 "haskell_literate": {
 "oth": 13039,
@@ -2545,7 +4366,16 @@
 "verdict": "permissive",
 "names": [
 "Literate Haskell"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 5496,
+"own": 2,
+"own_ok": 2,
+"far": 0.8308390022675737
+}
 },
 "haskell_persistent": {
 "oth": 13043,
@@ -2555,7 +4385,14 @@
 "verdict": "unmeasured",
 "names": [
 "haskell_persistent"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 86,
+"far": 0.012996826356354843
+}
 },
 "haxe": {
 "oth": 13015,
@@ -2568,7 +4405,16 @@
 "verdict": "weak",
 "names": [
 "haxe"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6604,
+"oth_ok": 74,
+"own": 13,
+"own_ok": 4,
+"far": 0.011205330102967898
+}
 },
 "hcl": {
 "oth": 13029,
@@ -2582,7 +4428,16 @@
 "verdict": "good",
 "names": [
 "hcl"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6609,
+"oth_ok": 80,
+"own": 8,
+"own_ok": 5,
+"far": 0.012104705704342564
+}
 },
 "hdl": {
 "oth": 13000,
@@ -2594,7 +4449,15 @@
 "verdict": "weak",
 "names": [
 "Verilog"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6593,
+"own": 24,
+"oth_ok": 3,
+"far": 0.0004550280600637039
+}
 },
 "heex": {
 "oth": 13038,
@@ -2607,7 +4470,16 @@
 "verdict": "weak",
 "names": [
 "heex"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 3292,
+"own": 3,
+"own_ok": 1,
+"far": 0.4977320834593287
+}
 },
 "helm@forest": {
 "oth": 13043,
@@ -2616,7 +4488,14 @@
 "verdict": "permissive",
 "names": [
 "helm"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6457,
+"far": 0.9758198579416654
+}
 },
 "help@forest": {
 "oth": 13042,
@@ -2627,7 +4506,13 @@
 "verdict": "unmeasured",
 "names": [
 "help"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "hjson": {
 "oth": 13043,
@@ -2636,7 +4521,14 @@
 "verdict": "unmeasured",
 "names": [
 "hjson"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 71,
+"far": 0.010729938038385976
+}
 },
 "hl7@forest": {
 "oth": 13043,
@@ -2644,7 +4536,13 @@
 "verdict": "unmeasured",
 "names": [
 "hl7"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "hlsl": {
 "oth": 13035,
@@ -2658,7 +4556,16 @@
 "verdict": "weak",
 "names": [
 "hlsl"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 170,
+"own": 4,
+"own_ok": 1,
+"far": 0.02570694087403599
+}
 },
 "hlsplaylist@forest": {
 "oth": 13039,
@@ -2671,7 +4578,16 @@
 "verdict": "permissive",
 "names": [
 "hlsplaylist"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 5625,
+"own": 3,
+"own_ok": 1,
+"far": 0.8504687027517387
+}
 },
 "hocon": {
 "oth": 13037,
@@ -2685,7 +4601,17 @@
 "verdict": "good",
 "names": [
 "hocon"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"oth_ok": 91,
+"own": 6,
+"own_near": 1,
+"own_ok": 5,
+"far": 0.013764937225835728
+}
 },
 "hoon": {
 "oth": 13039,
@@ -2699,7 +4625,17 @@
 "verdict": "weak",
 "names": [
 "hoon"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 43,
+"own": 3,
+"own_near": 1,
+"own_ok": 1,
+"far": 0.006501360749924402
+}
 },
 "hosts": {
 "oth": 13041,
@@ -2712,7 +4648,15 @@
 "verdict": "unmeasured",
 "names": [
 "hosts"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 14,
+"own": 1,
+"far": 0.002116082224909311
+}
 },
 "html": {
 "oth": 13018,
@@ -2727,7 +4671,17 @@
 "verdict": "near",
 "names": [
 "html"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 2698,
+"own": 10,
+"own_ok": 7,
+"own_near": 1,
+"far": 0.40835477523838354
+}
 },
 "htmldjango": {
 "oth": 13035,
@@ -2741,7 +4695,16 @@
 "names": [
 "Jinja",
 "HTML+Django"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 6405,
+"own": 5,
+"own_ok": 2,
+"far": 0.9686932849364791
+}
 },
 "http": {
 "oth": 13038,
@@ -2752,7 +4715,16 @@
 "verdict": "permissive",
 "names": [
 "http"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 3540,
+"own": 4,
+"own_ok": 2,
+"far": 0.5353092393769847
+}
 },
 "http2@forest": {
 "oth": 13043,
@@ -2762,7 +4734,14 @@
 "verdict": "unmeasured",
 "names": [
 "http2"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 824,
+"far": 0.12452773160042316
+}
 },
 "hungarian@forest": {
 "oth": 13043,
@@ -2771,7 +4750,14 @@
 "verdict": "permissive",
 "names": [
 "hungarian"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6617,
+"far": 1.0
+}
 },
 "hurl": {
 "oth": 13039,
@@ -2784,7 +4770,16 @@
 "verdict": "candidates",
 "names": [
 "hurl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 273,
+"own": 2,
+"own_ok": 2,
+"far": 0.04126984126984127
+}
 },
 "hy@forest": {
 "oth": 13013,
@@ -2799,7 +4794,17 @@
 "verdict": "near",
 "names": [
 "hy"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 12,
+"oth": 6605,
+"oth_ok": 2821,
+"own": 12,
+"own_ok": 6,
+"own_near": 4,
+"far": 0.4271006813020439
+}
 },
 "hygen_template@forest": {
 "oth": 13043,
@@ -2808,7 +4813,14 @@
 "verdict": "permissive",
 "names": [
 "hygen_template"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6528,
+"far": 0.9865497959800514
+}
 },
 "hylo@forest": {
 "oth": 13043,
@@ -2818,7 +4830,14 @@
 "verdict": "unmeasured",
 "names": [
 "hylo"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "hyprlang": {
 "oth": 13043,
@@ -2827,7 +4846,14 @@
 "verdict": "unmeasured",
 "names": [
 "hyprlang"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 21,
+"far": 0.003173643645156415
+}
 },
 "ibmi_cl@ibmi": {
 "oth": 13043,
@@ -2836,7 +4862,14 @@
 "verdict": "unmeasured",
 "names": [
 "CL"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2,
+"far": 0.0003022517757291824
+}
 },
 "ibmi_cobol@ibmi": {
 "own": 578,
@@ -2851,7 +4884,17 @@
 "verdict": "near",
 "names": [
 "COBOL"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"own": 305,
+"own_ok": 137,
+"oth": 6312,
+"own_near": 108,
+"oth_ok": 28,
+"far": 0.004435994930291508
+}
 },
 "ibmi_rpg400@ibmi": {
 "oth": 12278,
@@ -2866,7 +4909,17 @@
 "verdict": "permissive",
 "names": [
 "RPGLE"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6245,
+"oth_ok": 6233,
+"own": 372,
+"own_ok": 369,
+"own_near": 1,
+"far": 0.9980784627702162
+}
 },
 "ibmi_rpgle@ibmi": {
 "oth": 12278,
@@ -2881,7 +4934,17 @@
 "verdict": "near",
 "names": [
 "RPGLE"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6245,
+"oth_ok": 103,
+"own": 372,
+"own_ok": 183,
+"own_near": 73,
+"far": 0.016493194555644516
+}
 },
 "idl": {
 "oth": 13019,
@@ -2893,7 +4956,15 @@
 "verdict": "weak",
 "names": [
 "idl"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 14,
+"own": 14,
+"far": 0.002120248371952143
+}
 },
 "idris": {
 "oth": 13018,
@@ -2908,7 +4979,17 @@
 "verdict": "near",
 "names": [
 "idris"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 188,
+"own": 10,
+"own_ok": 3,
+"own_near": 6,
+"far": 0.028454669290146815
+}
 },
 "ignis@forest": {
 "oth": 13043,
@@ -2918,7 +4999,14 @@
 "verdict": "unmeasured",
 "names": [
 "ignis"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 260,
+"far": 0.03929273084479371
+}
 },
 "ini": {
 "oth": 13000,
@@ -2932,7 +5020,17 @@
 "verdict": "near",
 "names": [
 "ini"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 67,
+"own": 15,
+"own_near": 6,
+"own_ok": 4,
+"far": 0.010148439866707059
+}
 },
 "ink@forest": {
 "oth": 13037,
@@ -2946,7 +5044,15 @@
 "verdict": "candidates",
 "names": [
 "ink"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 2244,
+"own": 1,
+"far": 0.3391777509068924
+}
 },
 "inko@forest": {
 "oth": 13043,
@@ -2956,7 +5062,14 @@
 "verdict": "unmeasured",
 "names": [
 "inko"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 500,
+"far": 0.0755629439322956
+}
 },
 "integerbasic@forest": {
 "oth": 13041,
@@ -2968,7 +5081,16 @@
 "verdict": "unmeasured",
 "names": [
 "integerbasic"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 5,
+"own": 1,
+"own_ok": 1,
+"far": 0.0007557436517533253
+}
 },
 "ispc": {
 "oth": 13040,
@@ -2983,7 +5105,17 @@
 "verdict": "near",
 "names": [
 "ispc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 131,
+"own": 2,
+"own_near": 1,
+"own_ok": 1,
+"far": 0.019803476946334088
+}
 },
 "jai": {
 "oth": 13040,
@@ -2998,7 +5130,17 @@
 "verdict": "near",
 "names": [
 "jai"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 29,
+"own": 2,
+"own_near": 1,
+"own_ok": 1,
+"far": 0.004383975812547241
+}
 },
 "janet": {
 "oth": 13036,
@@ -3011,7 +5153,16 @@
 "verdict": "candidates",
 "names": [
 "janet"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 2633,
+"own": 2,
+"own_ok": 2,
+"far": 0.3980347694633409
+}
 },
 "jasmin@forest": {
 "oth": 13033,
@@ -3024,7 +5175,15 @@
 "verdict": "weak",
 "names": [
 "jasmin"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"own": 4,
+"oth_ok": 3,
+"far": 0.0004536518977771057
+}
 },
 "java": {
 "oth": 13001,
@@ -3039,7 +5198,17 @@
 "verdict": "good",
 "names": [
 "java"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 74,
+"own": 22,
+"own_ok": 20,
+"own_near": 1,
+"far": 0.011220621683093252
+}
 },
 "javadoc": {
 "oth": 13043,
@@ -3049,7 +5218,14 @@
 "verdict": "unmeasured",
 "names": [
 "javadoc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 25,
+"far": 0.00377814719661478
+}
 },
 "javascript": {
 "oth": 12967,
@@ -3064,7 +5240,17 @@
 "verdict": "candidates",
 "names": [
 "javascript"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6575,
+"oth_ok": 248,
+"own": 42,
+"own_ok": 40,
+"own_near": 1,
+"far": 0.037718631178707225
+}
 },
 "jinja2": {
 "oth": 13035,
@@ -3076,7 +5262,15 @@
 "verdict": "permissive",
 "names": [
 "Jinja"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 6405,
+"own": 5,
+"far": 0.9686932849364791
+}
 },
 "jinja@forest": {
 "oth": 13035,
@@ -3089,7 +5283,16 @@
 "verdict": "permissive",
 "names": [
 "jinja"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 5244,
+"own": 5,
+"own_ok": 3,
+"far": 0.7931034482758621
+}
 },
 "jinja_inline@forest": {
 "oth": 13043,
@@ -3099,7 +5302,14 @@
 "verdict": "permissive",
 "names": [
 "jinja_inline"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4050,
+"far": 0.6120598458515943
+}
 },
 "jjdescription": {
 "oth": 13043,
@@ -3109,7 +5319,14 @@
 "verdict": "permissive",
 "names": [
 "jjdescription"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6539,
+"far": 0.9882121807465619
+}
 },
 "jjrevset": {
 "oth": 13043,
@@ -3118,7 +5335,14 @@
 "verdict": "unmeasured",
 "names": [
 "jjrevset"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 120,
+"far": 0.018135106543750945
+}
 },
 "jjtemplate": {
 "oth": 13043,
@@ -3127,7 +5351,14 @@
 "verdict": "unmeasured",
 "names": [
 "jjtemplate"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 49,
+"far": 0.007405168505364969
+}
 },
 "jq": {
 "oth": 13037,
@@ -3142,7 +5373,17 @@
 "verdict": "near",
 "names": [
 "jq"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 117,
+"own": 4,
+"own_near": 1,
+"own_ok": 2,
+"far": 0.01769242401330712
+}
 },
 "jsdoc": {
 "oth": 13043,
@@ -3151,7 +5392,13 @@
 "verdict": "unmeasured",
 "names": [
 "jsdoc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "json": {
 "oth": 12991,
@@ -3165,7 +5412,17 @@
 "verdict": "good",
 "names": [
 "json"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6586,
+"own": 31,
+"own_ok": 28,
+"oth_ok": 47,
+"own_near": 2,
+"far": 0.007136349832979046
+}
 },
 "json5": {
 "oth": 13038,
@@ -3178,7 +5435,16 @@
 "verdict": "good",
 "names": [
 "json5"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 74,
+"own": 3,
+"own_ok": 3,
+"far": 0.011188388267311764
+}
 },
 "json_schema@forest": {
 "oth": 13043,
@@ -3186,7 +5452,13 @@
 "verdict": "unmeasured",
 "names": [
 "json_schema"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "jsonc@forest": {
 "oth": 13013,
@@ -3201,7 +5473,17 @@
 "verdict": "good",
 "names": [
 "jsonc"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 57,
+"own": 9,
+"own_near": 1,
+"own_ok": 8,
+"far": 0.00862590799031477
+}
 },
 "jsonnet": {
 "oth": 13019,
@@ -3215,7 +5497,16 @@
 "verdict": "good",
 "names": [
 "jsonnet"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6600,
+"oth_ok": 124,
+"own": 17,
+"own_ok": 16,
+"far": 0.018787878787878787
+}
 },
 "jule@forest": {
 "oth": 13043,
@@ -3224,7 +5515,14 @@
 "verdict": "unmeasured",
 "names": [
 "jule"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 452,
+"far": 0.06830890131479522
+}
 },
 "julia": {
 "oth": 13016,
@@ -3239,7 +5537,17 @@
 "verdict": "candidates",
 "names": [
 "julia"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 230,
+"own": 14,
+"own_ok": 11,
+"own_near": 1,
+"far": 0.03483265182492806
+}
 },
 "just": {
 "oth": 13041,
@@ -3252,7 +5560,16 @@
 "verdict": "unmeasured",
 "names": [
 "just"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 40,
+"own": 1,
+"own_ok": 1,
+"far": 0.006045949214026602
+}
 },
 "kamailio_cfg@forest": {
 "oth": 13043,
@@ -3263,7 +5580,14 @@
 "verdict": "broken",
 "names": [
 "kamailio_cfg"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 397,
+"far": 0.05999697748224271
+}
 },
 "kanshi@forest": {
 "oth": 13043,
@@ -3272,7 +5596,14 @@
 "verdict": "unmeasured",
 "names": [
 "kanshi"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "kappa@forest": {
 "oth": 13043,
@@ -3281,7 +5612,14 @@
 "verdict": "unmeasured",
 "names": [
 "kappa"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "kcl": {
 "oth": 13041,
@@ -3295,7 +5633,14 @@
 "verdict": "unmeasured",
 "names": [
 "kcl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 159,
+"far": 0.024029016170470003
+}
 },
 "kconfig": {
 "oth": 13042,
@@ -3306,7 +5651,16 @@
 "verdict": "unmeasured",
 "names": [
 "kconfig"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 23,
+"own": 1,
+"own_ok": 1,
+"far": 0.003476420798065296
+}
 },
 "kdl": {
 "oth": 13036,
@@ -3320,7 +5674,16 @@
 "verdict": "candidates",
 "names": [
 "kdl"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 362,
+"own": 4,
+"own_ok": 4,
+"far": 0.05474066233177075
+}
 },
 "kitty": {
 "oth": 13043,
@@ -3329,7 +5692,14 @@
 "verdict": "unmeasured",
 "names": [
 "kitty"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1816,
+"far": 0.2744446123620976
+}
 },
 "klog": {
 "oth": 13043,
@@ -3338,7 +5708,14 @@
 "verdict": "unmeasured",
 "names": [
 "klog"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1,
+"far": 0.0001511258878645912
+}
 },
 "koan@forest": {
 "oth": 13043,
@@ -3348,7 +5725,14 @@
 "verdict": "unmeasured",
 "names": [
 "koan"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 131,
+"far": 0.01979749131026145
+}
 },
 "koka": {
 "oth": 13036,
@@ -3363,7 +5747,17 @@
 "verdict": "weak",
 "names": [
 "koka"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"own": 5,
+"own_ok": 2,
+"oth_ok": 4,
+"own_near": 1,
+"far": 0.0006049606775559589
+}
 },
 "kos@forest": {
 "oth": 13043,
@@ -3373,7 +5767,14 @@
 "verdict": "unmeasured",
 "names": [
 "kos"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 420,
+"far": 0.06347287290312831
+}
 },
 "kotlin": {
 "oth": 13014,
@@ -3388,7 +5789,16 @@
 "verdict": "candidates",
 "names": [
 "kotlin"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 172,
+"own": 9,
+"own_ok": 8,
+"far": 0.02602905569007264
+}
 },
 "koto": {
 "oth": 13043,
@@ -3398,7 +5808,14 @@
 "verdict": "unmeasured",
 "names": [
 "koto"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 415,
+"far": 0.06271724346380535
+}
 },
 "kusto": {
 "oth": 13038,
@@ -3410,7 +5827,15 @@
 "verdict": "weak",
 "names": [
 "kusto"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 47,
+"own": 1,
+"far": 0.007103990326481258
+}
 },
 "lalrpop": {
 "oth": 13043,
@@ -3420,7 +5845,13 @@
 "verdict": "broken",
 "names": [
 "lalrpop"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 2,
+"oth": 6617,
+"far": 0.0
+}
 },
 "lart@forest": {
 "oth": 13043,
@@ -3430,7 +5861,14 @@
 "verdict": "unmeasured",
 "names": [
 "lart"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "lat@forest": {
 "oth": 13043,
@@ -3439,7 +5877,14 @@
 "verdict": "unmeasured",
 "names": [
 "lat"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "latex": {
 "oth": 13027,
@@ -3452,7 +5897,16 @@
 "verdict": "permissive",
 "names": [
 "latex"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 3315,
+"own": 7,
+"own_ok": 6,
+"far": 0.5015128593040847
+}
 },
 "latte@forest": {
 "oth": 13041,
@@ -3465,7 +5919,15 @@
 "verdict": "permissive",
 "names": [
 "latte"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 3583,
+"own": 2,
+"far": 0.5416477702191987
+}
 },
 "ld": {
 "oth": 13039,
@@ -3478,7 +5940,16 @@
 "verdict": "good",
 "names": [
 "Linker Script"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 3,
+"own": 2,
+"own_ok": 1,
+"far": 0.00045351473922902497
+}
 },
 "ldif": {
 "oth": 13041,
@@ -3488,7 +5959,15 @@
 "verdict": "unmeasured",
 "names": [
 "ldif"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 11,
+"own": 2,
+"far": 0.0016628873771730914
+}
 },
 "lean": {
 "oth": 13035,
@@ -3502,7 +5981,16 @@
 "verdict": "weak",
 "names": [
 "lean"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"own": 6,
+"own_ok": 2,
+"oth_ok": 6,
+"far": 0.0009075782786265315
+}
 },
 "ledger": {
 "oth": 13043,
@@ -3511,7 +5999,14 @@
 "verdict": "unmeasured",
 "names": [
 "ledger"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 15,
+"far": 0.002266888317968868
+}
 },
 "leo": {
 "oth": 13039,
@@ -3524,7 +6019,16 @@
 "verdict": "good",
 "names": [
 "leo"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"own": 2,
+"own_ok": 1,
+"own_near": 1,
+"far": 0.0
+}
 },
 "less": {
 "oth": 13040,
@@ -3540,7 +6044,16 @@
 "verdict": "near",
 "names": [
 "less"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 16,
+"own": 2,
+"own_ok": 2,
+"far": 0.002418745275888133
+}
 },
 "lexc@forest": {
 "oth": 13043,
@@ -3548,7 +6061,13 @@
 "verdict": "unmeasured",
 "names": [
 "lexc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "lexd@forest": {
 "oth": 13043,
@@ -3557,7 +6076,14 @@
 "verdict": "unmeasured",
 "names": [
 "lexd"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "lilypond@forest": {
 "oth": 13039,
@@ -3569,7 +6095,16 @@
 "verdict": "permissive",
 "names": [
 "lilypond"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 3764,
+"own": 3,
+"own_ok": 3,
+"far": 0.5690958572724524
+}
 },
 "lilypond_scheme@forest": {
 "oth": 13043,
@@ -3579,7 +6114,14 @@
 "verdict": "unmeasured",
 "names": [
 "lilypond_scheme"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1495,
+"far": 0.22593320235756384
+}
 },
 "linkerscript": {
 "oth": 13039,
@@ -3591,7 +6133,15 @@
 "verdict": "weak",
 "names": [
 "linkerscript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 5,
+"own": 2,
+"far": 0.0007558578987150416
+}
 },
 "liquid": {
 "oth": 13018,
@@ -3605,7 +6155,16 @@
 "verdict": "permissive",
 "names": [
 "liquid"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 6436,
+"own": 14,
+"own_ok": 10,
+"far": 0.9747084658488566
+}
 },
 "liquidsoap@forest": {
 "oth": 13039,
@@ -3619,7 +6178,16 @@
 "verdict": "candidates",
 "names": [
 "liquidsoap"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 6,
+"oth": 6616,
+"oth_ok": 446,
+"own": 1,
+"own_ok": 1,
+"far": 0.06741233373639662
+}
 },
 "llvm": {
 "oth": 13018,
@@ -3630,7 +6198,16 @@
 "verdict": "good",
 "names": [
 "llvm"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6604,
+"oth_ok": 3,
+"own": 13,
+"own_ok": 11,
+"far": 0.0004542701393095094
+}
 },
 "llvm_mir": {
 "oth": 13042,
@@ -3640,7 +6217,15 @@
 "verdict": "unmeasured",
 "names": [
 "llvm_mir"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 8,
+"own": 1,
+"far": 0.0012091898428053204
+}
 },
 "log": {
 "oth": 13043,
@@ -3649,7 +6234,14 @@
 "verdict": "permissive",
 "names": [
 "log"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5497,
+"far": 0.8307390055916578
+}
 },
 "lox@forest": {
 "oth": 13043,
@@ -3659,7 +6251,14 @@
 "verdict": "unmeasured",
 "names": [
 "lox"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 27,
+"far": 0.004080398972343962
+}
 },
 "lua": {
 "oth": 13006,
@@ -3673,7 +6272,16 @@
 "verdict": "candidates",
 "names": [
 "lua"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 145,
+"own": 22,
+"own_ok": 19,
+"far": 0.021986353297952996
+}
 },
 "lua_format_string": {
 "oth": 13043,
@@ -3682,7 +6290,14 @@
 "verdict": "permissive",
 "names": [
 "lua_format_string"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5159,
+"far": 0.779658455493426
+}
 },
 "luadoc": {
 "oth": 13043,
@@ -3690,7 +6305,13 @@
 "verdict": "unmeasured",
 "names": [
 "luadoc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "luap": {
 "oth": 13043,
@@ -3699,7 +6320,14 @@
 "verdict": "unmeasured",
 "names": [
 "luap"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 341,
+"far": 0.0515339277618256
+}
 },
 "luau": {
 "oth": 13034,
@@ -3714,7 +6342,16 @@
 "verdict": "candidates",
 "names": [
 "luau"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 164,
+"own": 1,
+"own_ok": 1,
+"far": 0.024788391777509067
+}
 },
 "m68k": {
 "oth": 13032,
@@ -3729,7 +6366,17 @@
 "verdict": "good",
 "names": [
 "m68k"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6609,
+"oth_ok": 82,
+"own": 8,
+"own_near": 2,
+"own_ok": 6,
+"far": 0.012407323346951127
+}
 },
 "magik": {
 "oth": 13041,
@@ -3741,7 +6388,16 @@
 "verdict": "unmeasured",
 "names": [
 "magik"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 98,
+"own": 1,
+"own_ok": 1,
+"far": 0.014812575574365175
+}
 },
 "magma@edgarcosta": {
 "oth": 13039,
@@ -3752,7 +6408,16 @@
 "verdict": "good",
 "names": [
 "Magma"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 26,
+"own": 1,
+"own_ok": 1,
+"far": 0.003929866989117291
+}
 },
 "mail": {
 "oth": 13039,
@@ -3765,7 +6430,16 @@
 "verdict": "good",
 "names": [
 "mail"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 70,
+"own": 1,
+"own_ok": 1,
+"far": 0.010580411124546553
+}
 },
 "make": {
 "oth": 13002,
@@ -3780,7 +6454,17 @@
 "verdict": "near",
 "names": [
 "make"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 63,
+"own": 22,
+"own_ok": 16,
+"own_near": 1,
+"far": 0.009552691432903715
+}
 },
 "make@tsg": {
 "oth": 13002,
@@ -3795,7 +6479,17 @@
 "verdict": "near",
 "names": [
 "Makefile"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 65,
+"own": 22,
+"own_ok": 16,
+"own_near": 1,
+"far": 0.009855951478392721
+}
 },
 "markdoc": {
 "oth": 13043,
@@ -3804,7 +6498,14 @@
 "verdict": "permissive",
 "names": [
 "markdoc"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3394,
+"far": 0.5129212634124225
+}
 },
 "markdown": {
 "oth": 13007,
@@ -3817,7 +6518,16 @@
 "verdict": "permissive",
 "names": [
 "markdown"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 6573,
+"own": 22,
+"own_ok": 22,
+"far": 0.996664139499621
+}
 },
 "markdown_inline": {
 "oth": 13007,
@@ -3831,7 +6541,16 @@
 "verdict": "permissive",
 "names": [
 "Markdown"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6595,
+"oth_ok": 6469,
+"own": 22,
+"own_ok": 22,
+"far": 0.9808946171341926
+}
 },
 "matlab": {
 "oth": 12937,
@@ -3845,7 +6564,16 @@
 "verdict": "candidates",
 "names": [
 "matlab"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6556,
+"oth_ok": 373,
+"own": 61,
+"own_ok": 57,
+"far": 0.056894447834045146
+}
 },
 "mcfuncx@forest": {
 "oth": 13043,
@@ -3855,7 +6583,14 @@
 "verdict": "unmeasured",
 "names": [
 "mcfuncx"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 159,
+"far": 0.024029016170470003
+}
 },
 "menhir": {
 "oth": 13014,
@@ -3868,7 +6603,15 @@
 "verdict": "weak",
 "names": [
 "OCaml"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"own": 11,
+"oth_ok": 3,
+"far": 0.00045413260672116256
+}
 },
 "mercury@nadia": {
 "oth": 13018,
@@ -3883,7 +6626,17 @@
 "verdict": "weak",
 "names": [
 "Mercury"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 388,
+"own": 15,
+"own_near": 4,
+"own_ok": 1,
+"far": 0.0587700696758558
+}
 },
 "merlin6502@forest": {
 "oth": 13043,
@@ -3893,7 +6646,14 @@
 "verdict": "unmeasured",
 "names": [
 "merlin6502"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 42,
+"far": 0.00634728729031283
+}
 },
 "mermaid": {
 "oth": 13032,
@@ -3905,7 +6665,15 @@
 "verdict": "weak",
 "names": [
 "mermaid"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"own": 5,
+"own_ok": 2,
+"far": 0.0
+}
 },
 "meson": {
 "oth": 13039,
@@ -3919,7 +6687,16 @@
 "verdict": "weak",
 "names": [
 "meson"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 21,
+"own": 2,
+"own_ok": 1,
+"far": 0.0031746031746031746
+}
 },
 "metamath": {
 "oth": 13043,
@@ -3928,7 +6705,14 @@
 "verdict": "unmeasured",
 "names": [
 "metamath"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1,
+"far": 0.0001511258878645912
+}
 },
 "mips@forest": {
 "oth": 13041,
@@ -3940,7 +6724,14 @@
 "verdict": "unmeasured",
 "names": [
 "mips"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 382,
+"far": 0.05773008916427384
+}
 },
 "mlir": {
 "oth": 13039,
@@ -3951,7 +6742,14 @@
 "verdict": "weak",
 "names": [
 "mlir"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"own": 4,
+"far": 0.0
+}
 },
 "mojo": {
 "oth": 13035,
@@ -3965,7 +6763,15 @@
 "verdict": "weak",
 "names": [
 "mojo"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"oth_ok": 246,
+"own": 6,
+"far": 0.037210709423687795
+}
 },
 "moonbit": {
 "oth": 13034,
@@ -3980,7 +6786,16 @@
 "verdict": "good",
 "names": [
 "moonbit"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 9,
+"own": 3,
+"own_ok": 3,
+"far": 0.001360749924402782
+}
 },
 "motoko": {
 "oth": 13041,
@@ -3993,7 +6808,16 @@
 "verdict": "unmeasured",
 "names": [
 "motoko"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 297,
+"own": 1,
+"own_ok": 1,
+"far": 0.04489117291414752
+}
 },
 "move": {
 "oth": 13040,
@@ -4004,7 +6828,14 @@
 "verdict": "weak",
 "names": [
 "move"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"own": 1,
+"far": 0.0
+}
 },
 "move_on_aptos@forest": {
 "oth": 13043,
@@ -4014,7 +6845,14 @@
 "verdict": "unmeasured",
 "names": [
 "move_on_aptos"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "mustache@forest": {
 "oth": 13039,
@@ -4028,7 +6866,16 @@
 "verdict": "permissive",
 "names": [
 "mustache"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 6014,
+"own": 3,
+"own_ok": 3,
+"far": 0.9092833383731479
+}
 },
 "muttrc@forest": {
 "oth": 13043,
@@ -4037,7 +6884,14 @@
 "verdict": "unmeasured",
 "names": [
 "muttrc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 18,
+"far": 0.002720265981562642
+}
 },
 "mxml@forest": {
 "oth": 13040,
@@ -4049,7 +6903,14 @@
 "verdict": "candidates",
 "names": [
 "mxml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2786,
+"far": 0.4210367235907511
+}
 },
 "mylang@forest": {
 "oth": 13043,
@@ -4058,7 +6919,14 @@
 "verdict": "unmeasured",
 "names": [
 "mylang"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "nasm": {
 "oth": 13005,
@@ -4072,7 +6940,17 @@
 "verdict": "weak",
 "names": [
 "nasm"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6597,
+"oth_ok": 190,
+"own": 20,
+"own_ok": 7,
+"own_near": 2,
+"far": 0.02880097013794149
+}
 },
 "nearley": {
 "oth": 13029,
@@ -4087,7 +6965,15 @@
 "verdict": "weak",
 "names": [
 "nearley"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 11,
+"own": 9,
+"far": 0.0016646489104116223
+}
 },
 "nelua@forest": {
 "oth": 13042,
@@ -4099,7 +6985,16 @@
 "verdict": "unmeasured",
 "names": [
 "nelua"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 94,
+"own": 1,
+"own_ok": 1,
+"far": 0.014207980652962516
+}
 },
 "nesfab@forest": {
 "oth": 13043,
@@ -4109,7 +7004,14 @@
 "verdict": "unmeasured",
 "names": [
 "nesfab"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 116,
+"far": 0.01753060299229258
+}
 },
 "netlinx": {
 "oth": 13021,
@@ -4124,7 +7026,17 @@
 "verdict": "near",
 "names": [
 "netlinx"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6611,
+"oth_ok": 67,
+"own": 6,
+"own_ok": 4,
+"own_near": 1,
+"far": 0.010134624111329602
+}
 },
 "nftables@forest": {
 "oth": 13043,
@@ -4133,7 +7045,14 @@
 "verdict": "unmeasured",
 "names": [
 "nftables"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "nginx": {
 "oth": 13036,
@@ -4148,7 +7067,17 @@
 "verdict": "near",
 "names": [
 "nginx"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 90,
+"own": 3,
+"own_near": 2,
+"own_ok": 1,
+"far": 0.013607499244027819
+}
 },
 "nickel": {
 "oth": 13040,
@@ -4162,7 +7091,16 @@
 "verdict": "candidates",
 "names": [
 "nickel"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 510,
+"own": 2,
+"own_ok": 2,
+"far": 0.07709750566893424
+}
 },
 "nim": {
 "oth": 13009,
@@ -4178,7 +7116,17 @@
 "verdict": "broken",
 "names": [
 "nim"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 3,
+"oth": 6601,
+"oth_ok": 765,
+"own": 16,
+"own_ok": 5,
+"own_near": 4,
+"far": 0.11589153158612331
+}
 },
 "nim_format_string": {
 "oth": 13043,
@@ -4187,7 +7135,14 @@
 "verdict": "permissive",
 "names": [
 "nim_format_string"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4007,
+"far": 0.605561432673417
+}
 },
 "ninja": {
 "oth": 13043,
@@ -4197,7 +7152,14 @@
 "verdict": "unmeasured",
 "names": [
 "ninja"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 18,
+"far": 0.002720265981562642
+}
 },
 "nix": {
 "oth": 13018,
@@ -4212,7 +7174,17 @@
 "verdict": "candidates",
 "names": [
 "nix"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 512,
+"own": 10,
+"own_near": 1,
+"own_ok": 9,
+"far": 0.07749356742848494
+}
 },
 "norg": {
 "oth": 13043,
@@ -4222,7 +7194,14 @@
 "verdict": "unmeasured",
 "names": [
 "norg"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2248,
+"far": 0.33973099591960104
+}
 },
 "norg_meta": {
 "oth": 13043,
@@ -4231,7 +7210,14 @@
 "verdict": "unmeasured",
 "names": [
 "norg_meta"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 27,
+"far": 0.004080398972343962
+}
 },
 "note@forest": {
 "oth": 13043,
@@ -4241,7 +7227,14 @@
 "verdict": "permissive",
 "names": [
 "note"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4726,
+"far": 0.7142209460480581
+}
 },
 "nqc": {
 "oth": 13043,
@@ -4251,7 +7244,14 @@
 "verdict": "unmeasured",
 "names": [
 "nqc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 109,
+"far": 0.01647272177724044
+}
 },
 "nu@forest": {
 "oth": 13040,
@@ -4265,7 +7265,16 @@
 "verdict": "weak",
 "names": [
 "nu"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 861,
+"own": 2,
+"own_ok": 1,
+"far": 0.13015873015873017
+}
 },
 "nushell": {
 "oth": 13039,
@@ -4278,7 +7287,14 @@
 "verdict": "candidates",
 "names": [
 "nushell"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 863,
+"far": 0.1304216412271422
+}
 },
 "objc": {
 "oth": 12987,
@@ -4293,7 +7309,17 @@
 "verdict": "good",
 "names": [
 "objc"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6597,
+"oth_ok": 126,
+"own": 20,
+"own_near": 6,
+"own_ok": 13,
+"far": 0.019099590723055934
+}
 },
 "objdump@forest": {
 "oth": 13043,
@@ -4302,7 +7328,14 @@
 "verdict": "unmeasured",
 "names": [
 "objdump"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1,
+"far": 0.0001511258878645912
+}
 },
 "objectscript_routine@intersystems": {
 "oth": 13006,
@@ -4318,7 +7351,17 @@
 "names": [
 "M",
 "ObjectScript"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6604,
+"oth_ok": 70,
+"own": 13,
+"own_ok": 9,
+"own_near": 1,
+"far": 0.010599636583888553
+}
 },
 "ocaml": {
 "oth": 13014,
@@ -4331,7 +7374,16 @@
 "verdict": "candidates",
 "names": [
 "ocaml"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"oth_ok": 447,
+"own": 11,
+"own_ok": 10,
+"far": 0.06766575840145322
+}
 },
 "ocaml_interface": {
 "oth": 13014,
@@ -4345,7 +7397,16 @@
 "verdict": "weak",
 "names": [
 "OCaml"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"oth_ok": 1,
+"own": 11,
+"own_ok": 2,
+"far": 0.00015137753557372085
+}
 },
 "ocamllex": {
 "oth": 13014,
@@ -4356,7 +7417,14 @@
 "verdict": "weak",
 "names": [
 "OCaml"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"own": 11,
+"far": 0.0
+}
 },
 "odin": {
 "oth": 13036,
@@ -4371,7 +7439,16 @@
 "verdict": "near",
 "names": [
 "odin"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 93,
+"own": 5,
+"own_ok": 4,
+"far": 0.014065335753176044
+}
 },
 "ohm": {
 "oth": 13043,
@@ -4382,7 +7459,14 @@
 "verdict": "broken",
 "names": [
 "ohm"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 2,
+"oth": 6617,
+"oth_ok": 5,
+"far": 0.000755629439322956
+}
 },
 "opencl": {
 "oth": 13041,
@@ -4396,7 +7480,15 @@
 "verdict": "unmeasured",
 "names": [
 "opencl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 101,
+"own": 1,
+"far": 0.01526602176541717
+}
 },
 "openscad": {
 "oth": 13019,
@@ -4411,7 +7503,16 @@
 "verdict": "good",
 "names": [
 "openscad"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 22,
+"own": 12,
+"own_ok": 12,
+"far": 0.0033308099924299773
+}
 },
 "org": {
 "oth": 13040,
@@ -4425,7 +7526,17 @@
 "verdict": "permissive",
 "names": [
 "org"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 6532,
+"own": 2,
+"own_ok": 1,
+"own_near": 1,
+"far": 0.9874527588813303
+}
 },
 "ott@forest": {
 "oth": 13043,
@@ -4434,7 +7545,14 @@
 "verdict": "unmeasured",
 "names": [
 "ott"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "pact@forest": {
 "oth": 13041,
@@ -4448,7 +7566,14 @@
 "verdict": "unmeasured",
 "names": [
 "pact"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 480,
+"far": 0.07254042617500378
+}
 },
 "pascal": {
 "oth": 12994,
@@ -4462,7 +7587,17 @@
 "verdict": "weak",
 "names": [
 "pascal"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6592,
+"oth_ok": 16,
+"own": 25,
+"own_ok": 12,
+"own_near": 4,
+"far": 0.0024271844660194173
+}
 },
 "passwd": {
 "oth": 13043,
@@ -4470,7 +7605,13 @@
 "verdict": "unmeasured",
 "names": [
 "passwd"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "pem": {
 "oth": 13035,
@@ -4484,7 +7625,17 @@
 "verdict": "permissive",
 "names": [
 "Public Key"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 6518,
+"own": 5,
+"own_near": 1,
+"own_ok": 3,
+"far": 0.985783424077435
+}
 },
 "penrose": {
 "oth": 13043,
@@ -4494,7 +7645,14 @@
 "verdict": "unmeasured",
 "names": [
 "penrose"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 86,
+"far": 0.012996826356354843
+}
 },
 "perl": {
 "oth": 12985,
@@ -4508,7 +7666,16 @@
 "verdict": "candidates",
 "names": [
 "perl"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6583,
+"oth_ok": 350,
+"own": 34,
+"own_ok": 31,
+"far": 0.053167248974631626
+}
 },
 "perm@forest": {
 "oth": 13043,
@@ -4517,7 +7684,14 @@
 "verdict": "unmeasured",
 "names": [
 "perm"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2,
+"far": 0.0003022517757291824
+}
 },
 "pest": {
 "oth": 13043,
@@ -4526,7 +7700,14 @@
 "verdict": "unmeasured",
 "names": [
 "pest"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "pgn": {
 "oth": 13043,
@@ -4535,7 +7716,14 @@
 "verdict": "unmeasured",
 "names": [
 "pgn"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 85,
+"far": 0.012845700468490252
+}
 },
 "php": {
 "oth": 12995,
@@ -4550,7 +7738,17 @@
 "verdict": "permissive",
 "names": [
 "php"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6585,
+"oth_ok": 6392,
+"own": 32,
+"own_ok": 30,
+"own_near": 1,
+"far": 0.9706909643128322
+}
 },
 "php_only@forest": {
 "oth": 13043,
@@ -4560,7 +7758,14 @@
 "verdict": "unmeasured",
 "names": [
 "php_only"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 82,
+"far": 0.012392322804896478
+}
 },
 "phpdoc": {
 "oth": 13043,
@@ -4568,7 +7773,13 @@
 "verdict": "unmeasured",
 "names": [
 "phpdoc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "pic@forest": {
 "oth": 571,
@@ -4578,7 +7789,14 @@
 "verdict": "broken",
 "names": [
 "pic"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 142,
+"oth": 293,
+"oth_ok": 6,
+"far": 0.020477815699658702
+}
 },
 "picat": {
 "oth": 13040,
@@ -4590,7 +7808,16 @@
 "verdict": "good",
 "names": [
 "picat"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 6,
+"own": 1,
+"own_ok": 1,
+"far": 0.0009068923821039903
+}
 },
 "pint@forest": {
 "oth": 13043,
@@ -4599,7 +7826,14 @@
 "verdict": "unmeasured",
 "names": [
 "pint"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "pioasm@forest": {
 "oth": 13043,
@@ -4610,7 +7844,14 @@
 "verdict": "broken",
 "names": [
 "pioasm"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 3,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "pkl": {
 "oth": 13040,
@@ -4624,7 +7865,16 @@
 "verdict": "good",
 "names": [
 "pkl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 18,
+"own": 1,
+"own_ok": 1,
+"far": 0.002720677146311971
+}
 },
 "plantuml": {
 "oth": 13036,
@@ -4636,7 +7886,40 @@
 "verdict": "weak",
 "names": [
 "plantuml"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"own": 4,
+"own_ok": 2,
+"far": 0.0
+}
+},
+"plsql@loop": {
+"oth": 13015,
+"oth_ok": 49,
+"timeout": 1,
+"own": 28,
+"own_ok": 15,
+"ling": 8,
+"ling_ok": 7,
+"own_near": 3,
+"far": 0.003764886669227814,
+"verdict": "weak",
+"names": [
+"PLSQL"
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6601,
+"oth_ok": 26,
+"own": 16,
+"own_ok": 8,
+"own_near": 2,
+"far": 0.003938797151946675
+}
 },
 "po": {
 "oth": 13042,
@@ -4647,7 +7930,14 @@
 "verdict": "unmeasured",
 "names": [
 "Gettext Catalog"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "poe_filter": {
 "oth": 13043,
@@ -4656,7 +7946,14 @@
 "verdict": "unmeasured",
 "names": [
 "poe_filter"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "pony": {
 "oth": 13010,
@@ -4671,7 +7968,16 @@
 "verdict": "good",
 "names": [
 "pony"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 12,
+"own": 12,
+"own_ok": 10,
+"far": 0.0018168054504163512
+}
 },
 "postgres": {
 "oth": 12978,
@@ -4686,7 +7992,16 @@
 "names": [
 "PLpgSQL",
 "SQL"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6582,
+"oth_ok": 8,
+"own": 35,
+"own_ok": 19,
+"far": 0.001215436037678517
+}
 },
 "postscript": {
 "oth": 13025,
@@ -4700,7 +8015,16 @@
 "verdict": "candidates",
 "names": [
 "postscript"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6609,
+"oth_ok": 2114,
+"own": 8,
+"own_ok": 8,
+"far": 0.31986684823725225
+}
 },
 "powershell": {
 "oth": 13014,
@@ -4715,7 +8039,17 @@
 "verdict": "near",
 "names": [
 "powershell"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6604,
+"oth_ok": 706,
+"own": 13,
+"own_ok": 9,
+"own_near": 2,
+"far": 0.10690490611750454
+}
 },
 "printf": {
 "oth": 13043,
@@ -4724,7 +8058,14 @@
 "verdict": "permissive",
 "names": [
 "printf"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5717,
+"far": 0.8639867009218679
+}
 },
 "prisma": {
 "oth": 13038,
@@ -4737,7 +8078,16 @@
 "verdict": "good",
 "names": [
 "prisma"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"own": 3,
+"own_ok": 2,
+"own_near": 1,
+"far": 0.0
+}
 },
 "problog@forest": {
 "oth": 13043,
@@ -4747,7 +8097,14 @@
 "verdict": "unmeasured",
 "names": [
 "problog"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 12,
+"far": 0.0018135106543750944
+}
 },
 "prolog": {
 "oth": 13011,
@@ -4762,7 +8119,17 @@
 "verdict": "weak",
 "names": [
 "prolog"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 13,
+"own": 14,
+"own_ok": 5,
+"own_near": 2,
+"far": 0.001968802059669847
+}
 },
 "promela": {
 "oth": 13033,
@@ -4775,7 +8142,16 @@
 "verdict": "weak",
 "names": [
 "promela"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 17,
+"own": 4,
+"own_ok": 1,
+"far": 0.002570694087403599
+}
 },
 "promql": {
 "oth": 13042,
@@ -4785,7 +8161,14 @@
 "verdict": "unmeasured",
 "names": [
 "promql"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 58,
+"far": 0.00876530149614629
+}
 },
 "properties": {
 "oth": 13039,
@@ -4796,7 +8179,16 @@
 "verdict": "permissive",
 "names": [
 "properties"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 6284,
+"own": 3,
+"own_ok": 3,
+"far": 0.9501058361052314
+}
 },
 "proto": {
 "oth": 13038,
@@ -4809,7 +8201,16 @@
 "verdict": "good",
 "names": [
 "proto"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 4,
+"own": 1,
+"own_ok": 1,
+"far": 0.0006045949214026602
+}
 },
 "proverif": {
 "oth": 13043,
@@ -4819,7 +8220,14 @@
 "verdict": "unmeasured",
 "names": [
 "proverif"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 12,
+"far": 0.0018135106543750944
+}
 },
 "proxima@forest": {
 "oth": 13043,
@@ -4828,7 +8236,14 @@
 "verdict": "unmeasured",
 "names": [
 "proxima"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1908,
+"far": 0.28834819404564
+}
 },
 "prql": {
 "oth": 13042,
@@ -4839,7 +8254,16 @@
 "verdict": "unmeasured",
 "names": [
 "prql"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 11,
+"own": 1,
+"own_ok": 1,
+"far": 0.0016626360338573155
+}
 },
 "psv": {
 "oth": 13043,
@@ -4848,7 +8272,14 @@
 "verdict": "permissive",
 "names": [
 "psv"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6373,
+"far": 0.9631252833610398
+}
 },
 "ptx": {
 "oth": 13043,
@@ -4857,7 +8288,14 @@
 "verdict": "unmeasured",
 "names": [
 "ptx"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "pug": {
 "oth": 13039,
@@ -4872,7 +8310,16 @@
 "verdict": "near",
 "names": [
 "pug"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 403,
+"own": 1,
+"own_ok": 1,
+"far": 0.060912938331318014
+}
 },
 "puppet": {
 "oth": 13034,
@@ -4886,7 +8333,16 @@
 "verdict": "weak",
 "names": [
 "puppet"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 168,
+"own": 5,
+"own_ok": 4,
+"far": 0.025408348457350273
+}
 },
 "purescript": {
 "oth": 13017,
@@ -4901,7 +8357,17 @@
 "verdict": "near",
 "names": [
 "purescript"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6604,
+"oth_ok": 23,
+"own": 13,
+"own_ok": 10,
+"own_near": 2,
+"far": 0.0034827377347062386
+}
 },
 "pymanifest": {
 "oth": 13043,
@@ -4910,7 +8376,14 @@
 "verdict": "unmeasured",
 "names": [
 "pymanifest"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "pyrope@forest": {
 "oth": 13043,
@@ -4920,7 +8393,14 @@
 "verdict": "unmeasured",
 "names": [
 "pyrope"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 240,
+"far": 0.03627021308750189
+}
 },
 "python": {
 "oth": 12989,
@@ -4935,7 +8415,17 @@
 "verdict": "candidates",
 "names": [
 "python"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6592,
+"oth_ok": 225,
+"own": 25,
+"own_ok": 24,
+"own_near": 1,
+"far": 0.03413228155339806
+}
 },
 "qbe@forest": {
 "oth": 13043,
@@ -4944,7 +8434,14 @@
 "verdict": "unmeasured",
 "names": [
 "qbe"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "ql": {
 "oth": 13037,
@@ -4957,7 +8454,16 @@
 "verdict": "good",
 "names": [
 "ql"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 4,
+"own": 5,
+"own_ok": 5,
+"far": 0.0006049606775559589
+}
 },
 "qmldir": {
 "oth": 13043,
@@ -4966,7 +8472,14 @@
 "verdict": "unmeasured",
 "names": [
 "qmldir"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 79,
+"far": 0.011938945141302705
+}
 },
 "qmljs": {
 "oth": 13019,
@@ -4980,7 +8493,16 @@
 "verdict": "good",
 "names": [
 "QML"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 1,
+"own": 12,
+"own_ok": 12,
+"far": 0.0001514004542013626
+}
 },
 "quakec@forest": {
 "oth": 13040,
@@ -4993,7 +8515,16 @@
 "verdict": "weak",
 "names": [
 "quakec"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 8,
+"own": 2,
+"own_ok": 1,
+"far": 0.0012093726379440665
+}
 },
 "query": {
 "oth": 13043,
@@ -5002,7 +8533,14 @@
 "verdict": "unmeasured",
 "names": [
 "query"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 30,
+"far": 0.004533776635937736
+}
 },
 "quint": {
 "oth": 13040,
@@ -5015,7 +8553,16 @@
 "verdict": "good",
 "names": [
 "quint"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 14,
+"own": 2,
+"own_ok": 2,
+"far": 0.0021164021164021165
+}
 },
 "r": {
 "oth": 13004,
@@ -5030,7 +8577,17 @@
 "verdict": "candidates",
 "names": [
 "r"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6594,
+"oth_ok": 897,
+"own": 23,
+"own_ok": 21,
+"own_near": 1,
+"far": 0.13603275705186532
+}
 },
 "racket": {
 "oth": 13015,
@@ -5044,7 +8601,16 @@
 "verdict": "candidates",
 "names": [
 "racket"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6606,
+"oth_ok": 2935,
+"own": 11,
+"own_ok": 11,
+"far": 0.4442930669088707
+}
 },
 "ralph@forest": {
 "oth": 13043,
@@ -5054,7 +8620,14 @@
 "verdict": "unmeasured",
 "names": [
 "ralph"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "rasi": {
 "oth": 13043,
@@ -5063,7 +8636,14 @@
 "verdict": "unmeasured",
 "names": [
 "rasi"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "razor": {
 "oth": 13041,
@@ -5076,7 +8656,15 @@
 "verdict": "unmeasured",
 "names": [
 "razor"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 24,
+"own": 1,
+"far": 0.0036275695284159614
+}
 },
 "rbs": {
 "oth": 13042,
@@ -5089,7 +8677,14 @@
 "verdict": "unmeasured",
 "names": [
 "rbs"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 39,
+"far": 0.005893909626719057
+}
 },
 "rcl@forest": {
 "oth": 13043,
@@ -5100,7 +8695,14 @@
 "verdict": "broken",
 "names": [
 "rcl"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 113,
+"far": 0.017077225328698806
+}
 },
 "re2c": {
 "oth": 13043,
@@ -5109,7 +8711,14 @@
 "verdict": "permissive",
 "names": [
 "re2c"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6582,
+"far": 0.9947105939247393
+}
 },
 "readline": {
 "oth": 13042,
@@ -5122,7 +8731,16 @@
 "verdict": "unmeasured",
 "names": [
 "readline"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 6,
+"own": 1,
+"own_ok": 1,
+"far": 0.0009068923821039903
+}
 },
 "reason": {
 "oth": 13025,
@@ -5137,7 +8755,17 @@
 "verdict": "weak",
 "names": [
 "reason"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 166,
+"own": 9,
+"own_near": 1,
+"own_ok": 1,
+"far": 0.025121065375302662
+}
 },
 "regex": {
 "oth": 13039,
@@ -5150,7 +8778,16 @@
 "verdict": "candidates",
 "names": [
 "regex"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 2068,
+"own": 4,
+"own_ok": 4,
+"far": 0.31271737486768486
+}
 },
 "rego": {
 "oth": 13041,
@@ -5161,7 +8798,14 @@
 "verdict": "unmeasured",
 "names": [
 "rego"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 13,
+"far": 0.0019646365422396855
+}
 },
 "requirements": {
 "oth": 13039,
@@ -5174,7 +8818,16 @@
 "verdict": "good",
 "names": [
 "Pip Requirements"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 33,
+"own": 1,
+"own_ok": 1,
+"far": 0.004987908101571947
+}
 },
 "rescript": {
 "oth": 13036,
@@ -5188,7 +8841,16 @@
 "verdict": "candidates",
 "names": [
 "rescript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 188,
+"own": 2,
+"own_ok": 2,
+"far": 0.02842025699168556
+}
 },
 "rifleconf": {
 "oth": 13043,
@@ -5197,7 +8859,14 @@
 "verdict": "unmeasured",
 "names": [
 "rifleconf"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "risor@forest": {
 "oth": 13043,
@@ -5207,7 +8876,14 @@
 "verdict": "unmeasured",
 "names": [
 "risor"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 206,
+"far": 0.03113193290010579
+}
 },
 "rnoweb@forest": {
 "oth": 13043,
@@ -5216,7 +8892,14 @@
 "verdict": "permissive",
 "names": [
 "rnoweb"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6478,
+"far": 0.9789935015868219
+}
 },
 "robot": {
 "oth": 13035,
@@ -5229,7 +8912,16 @@
 "verdict": "weak",
 "names": [
 "RobotFramework"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 11,
+"own": 5,
+"own_ok": 1,
+"far": 0.001663641863278887
+}
 },
 "robots@forest": {
 "oth": 13042,
@@ -5244,7 +8936,14 @@
 "verdict": "unmeasured",
 "names": [
 "robots"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 2,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "robots_txt": {
 "oth": 13042,
@@ -5259,7 +8958,14 @@
 "verdict": "unmeasured",
 "names": [
 "robots_txt"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "roc": {
 "oth": 13037,
@@ -5272,7 +8978,15 @@
 "verdict": "weak",
 "names": [
 "roc"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 490,
+"own": 4,
+"far": 0.07409647663692727
+}
 },
 "ron": {
 "oth": 13042,
@@ -5285,7 +8999,14 @@
 "verdict": "unmeasured",
 "names": [
 "ron"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 105,
+"far": 0.015868218225782077
+}
 },
 "rpmspec": {
 "oth": 13039,
@@ -5299,7 +9020,17 @@
 "verdict": "near",
 "names": [
 "rpmspec"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 8,
+"own": 2,
+"own_ok": 1,
+"own_near": 1,
+"far": 0.0012093726379440665
+}
 },
 "rshtml": {
 "oth": 13043,
@@ -5308,7 +9039,14 @@
 "verdict": "permissive",
 "names": [
 "rshtml"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5670,
+"far": 0.8568837841922321
+}
 },
 "rst": {
 "oth": 13038,
@@ -5322,7 +9060,17 @@
 "verdict": "candidates",
 "names": [
 "rst"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 2731,
+"own": 4,
+"own_ok": 3,
+"own_near": 1,
+"far": 0.4129744442764252
+}
 },
 "rstml@forest": {
 "oth": 13043,
@@ -5332,7 +9080,14 @@
 "verdict": "unmeasured",
 "names": [
 "rstml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1922,
+"far": 0.2904639564757443
+}
 },
 "rsx@forest": {
 "oth": 13043,
@@ -5341,7 +9096,13 @@
 "verdict": "unmeasured",
 "names": [
 "rsx"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "rtf": {
 "oth": 13041,
@@ -5353,7 +9114,15 @@
 "verdict": "unmeasured",
 "names": [
 "Rich Text Format"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"own": 2,
+"own_near": 1,
+"far": 0.0
+}
 },
 "rtx@forest": {
 "oth": 13043,
@@ -5363,7 +9132,14 @@
 "verdict": "unmeasured",
 "names": [
 "rtx"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1,
+"far": 0.0001511258878645912
+}
 },
 "ruby": {
 "oth": 12968,
@@ -5378,7 +9154,17 @@
 "verdict": "candidates",
 "names": [
 "ruby"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6576,
+"oth_ok": 626,
+"own": 41,
+"own_ok": 36,
+"own_near": 1,
+"far": 0.09519464720194647
+}
 },
 "runescript@forest": {
 "oth": 13043,
@@ -5389,7 +9175,14 @@
 "verdict": "broken",
 "names": [
 "runescript"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "rust": {
 "oth": 13009,
@@ -5404,7 +9197,17 @@
 "verdict": "good",
 "names": [
 "rust"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6596,
+"oth_ok": 34,
+"own": 21,
+"own_ok": 16,
+"own_near": 2,
+"far": 0.005154639175257732
+}
 },
 "rust_with_rstml@forest": {
 "oth": 13043,
@@ -5414,7 +9217,14 @@
 "verdict": "unmeasured",
 "names": [
 "rust_with_rstml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 49,
+"far": 0.007405168505364969
+}
 },
 "sage@forest": {
 "oth": 13040,
@@ -5428,7 +9238,16 @@
 "verdict": "candidates",
 "names": [
 "sage"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 252,
+"own": 1,
+"own_ok": 1,
+"far": 0.0380894800483676
+}
 },
 "sas": {
 "oth": 13014,
@@ -5442,7 +9261,17 @@
 "verdict": "near",
 "names": [
 "sas"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"oth_ok": 486,
+"own": 12,
+"own_ok": 8,
+"own_near": 3,
+"far": 0.07358062074186222
+}
 },
 "scala": {
 "oth": 12984,
@@ -5456,7 +9285,16 @@
 "verdict": "candidates",
 "names": [
 "scala"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6585,
+"oth_ok": 530,
+"own": 32,
+"own_ok": 27,
+"far": 0.08048595292331055
+}
 },
 "scfg": {
 "oth": 13043,
@@ -5465,7 +9303,14 @@
 "verdict": "unmeasured",
 "names": [
 "scfg"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2908,
+"far": 0.43947408191023124
+}
 },
 "scheme": {
 "oth": 13008,
@@ -5479,7 +9324,17 @@
 "verdict": "candidates",
 "names": [
 "scheme"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6597,
+"oth_ok": 1441,
+"own": 20,
+"own_ok": 16,
+"own_near": 3,
+"far": 0.21843262088828255
+}
 },
 "scss": {
 "oth": 13035,
@@ -5494,7 +9349,16 @@
 "verdict": "weak",
 "names": [
 "scss"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 17,
+"own": 4,
+"own_ok": 2,
+"far": 0.002570694087403599
+}
 },
 "sdml@forest": {
 "oth": 13043,
@@ -5502,7 +9366,13 @@
 "verdict": "unmeasured",
 "names": [
 "sdml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "sflog": {
 "oth": 13043,
@@ -5510,7 +9380,13 @@
 "verdict": "unmeasured",
 "names": [
 "sflog"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "sgf": {
 "oth": 13043,
@@ -5519,7 +9395,13 @@
 "verdict": "unmeasured",
 "names": [
 "sgf"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "shellcheckrc": {
 "oth": 13042,
@@ -5531,7 +9413,14 @@
 "verdict": "unmeasured",
 "names": [
 "shellcheckrc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "shosts@forest": {
 "oth": 13043,
@@ -5540,7 +9429,14 @@
 "verdict": "unmeasured",
 "names": [
 "shosts"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "simula@forest": {
 "oth": 13040,
@@ -5552,7 +9448,15 @@
 "verdict": "weak",
 "names": [
 "simula"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"own": 2,
+"own_ok": 2,
+"far": 0.0
+}
 },
 "slang": {
 "oth": 13037,
@@ -5566,7 +9470,15 @@
 "verdict": "weak",
 "names": [
 "slang"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 245,
+"own": 3,
+"far": 0.03704263683096462
+}
 },
 "slim": {
 "oth": 13038,
@@ -5580,7 +9492,16 @@
 "verdict": "candidates",
 "names": [
 "slim"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 2516,
+"own": 3,
+"own_ok": 2,
+"far": 0.38040520108859993
+}
 },
 "slint": {
 "oth": 13040,
@@ -5593,7 +9514,16 @@
 "verdict": "good",
 "names": [
 "slint"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 3,
+"own": 2,
+"own_ok": 2,
+"far": 0.00045351473922902497
+}
 },
 "slisp": {
 "oth": 13043,
@@ -5602,7 +9532,14 @@
 "verdict": "unmeasured",
 "names": [
 "slisp"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "smali": {
 "oth": 13033,
@@ -5614,7 +9551,15 @@
 "verdict": "good",
 "names": [
 "smali"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"own": 4,
+"own_ok": 4,
+"far": 0.0
+}
 },
 "smalltalk": {
 "oth": 13008,
@@ -5628,7 +9573,17 @@
 "verdict": "weak",
 "names": [
 "smalltalk"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6591,
+"oth_ok": 129,
+"own": 26,
+"own_near": 3,
+"own_ok": 4,
+"far": 0.01957214383249886
+}
 },
 "smithy": {
 "oth": 13041,
@@ -5641,7 +9596,14 @@
 "verdict": "unmeasured",
 "names": [
 "smithy"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "sml": {
 "oth": 13028,
@@ -5657,7 +9619,17 @@
 "verdict": "candidates",
 "names": [
 "sml"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 588,
+"own": 7,
+"own_ok": 5,
+"own_near": 1,
+"far": 0.08895612708018154
+}
 },
 "snakemake": {
 "oth": 13039,
@@ -5671,7 +9643,16 @@
 "verdict": "candidates",
 "names": [
 "snakemake"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 245,
+"own": 3,
+"own_ok": 3,
+"far": 0.03704263683096462
+}
 },
 "snl": {
 "oth": 13043,
@@ -5681,7 +9662,14 @@
 "verdict": "unmeasured",
 "names": [
 "snl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "sol@forest": {
 "oth": 13043,
@@ -5691,7 +9679,14 @@
 "verdict": "unmeasured",
 "names": [
 "sol"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 79,
+"far": 0.011938945141302705
+}
 },
 "solidity": {
 "oth": 13041,
@@ -5703,7 +9698,16 @@
 "verdict": "unmeasured",
 "names": [
 "solidity"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 9,
+"own": 1,
+"own_ok": 1,
+"far": 0.0013603385731559856
+}
 },
 "sop@forest": {
 "oth": 13043,
@@ -5713,7 +9717,14 @@
 "verdict": "unmeasured",
 "names": [
 "sop"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 13,
+"far": 0.0019646365422396855
+}
 },
 "soql": {
 "oth": 13043,
@@ -5721,7 +9732,13 @@
 "verdict": "unmeasured",
 "names": [
 "soql"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "sosl": {
 "oth": 13043,
@@ -5729,7 +9746,13 @@
 "verdict": "unmeasured",
 "names": [
 "sosl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "souffle": {
 "oth": 13043,
@@ -5738,7 +9761,14 @@
 "verdict": "unmeasured",
 "names": [
 "Souffl\u00e9"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "sourcepawn": {
 "oth": 13039,
@@ -5752,7 +9782,14 @@
 "verdict": "near",
 "names": [
 "sourcepawn"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 82,
+"far": 0.012392322804896478
+}
 },
 "sparql": {
 "oth": 13037,
@@ -5765,7 +9802,16 @@
 "verdict": "weak",
 "names": [
 "sparql"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 11,
+"own": 3,
+"own_ok": 2,
+"far": 0.001663138796492289
+}
 },
 "spicedb": {
 "oth": 13043,
@@ -5774,7 +9820,14 @@
 "verdict": "unmeasured",
 "names": [
 "spicedb"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "spicy@forest": {
 "oth": 13043,
@@ -5784,7 +9837,14 @@
 "verdict": "unmeasured",
 "names": [
 "spicy"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 39,
+"far": 0.005893909626719057
+}
 },
 "sql": {
 "oth": 13002,
@@ -5797,7 +9857,16 @@
 "verdict": "weak",
 "names": [
 "sql"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6594,
+"oth_ok": 15,
+"own": 23,
+"own_ok": 8,
+"far": 0.0022747952684258415
+}
 },
 "sql_bigquery": {
 "oth": 13002,
@@ -5811,7 +9880,16 @@
 "verdict": "weak",
 "names": [
 "SQL"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6594,
+"oth_ok": 19,
+"own": 23,
+"own_ok": 7,
+"far": 0.002881407340006066
+}
 },
 "sqlite@forest": {
 "oth": 13043,
@@ -5821,7 +9899,14 @@
 "verdict": "broken",
 "names": [
 "sqlite"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 15,
+"far": 0.002266888317968868
+}
 },
 "squirrel": {
 "oth": 13019,
@@ -5836,7 +9921,17 @@
 "verdict": "candidates",
 "names": [
 "squirrel"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6607,
+"oth_ok": 515,
+"own": 10,
+"own_ok": 8,
+"own_near": 1,
+"far": 0.07794763130013622
+}
 },
 "ssh_client_config@forest": {
 "oth": 13043,
@@ -5845,7 +9940,14 @@
 "verdict": "unmeasured",
 "names": [
 "ssh_client_config"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 16,
+"far": 0.0024180142058334592
+}
 },
 "ssh_config": {
 "oth": 13035,
@@ -5859,7 +9961,17 @@
 "verdict": "near",
 "names": [
 "ssh_config"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 6,
+"own": 5,
+"own_near": 4,
+"own_ok": 1,
+"far": 0.0009074410163339383
+}
 },
 "stan": {
 "oth": 13036,
@@ -5873,7 +9985,16 @@
 "verdict": "weak",
 "names": [
 "stan"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 3,
+"own": 3,
+"own_near": 1,
+"far": 0.00045358330813426064
+}
 },
 "starlark": {
 "oth": 13031,
@@ -5887,7 +10008,16 @@
 "verdict": "candidates",
 "names": [
 "starlark"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 218,
+"own": 5,
+"own_ok": 5,
+"far": 0.03297035692679976
+}
 },
 "strace": {
 "oth": 13043,
@@ -5896,7 +10026,14 @@
 "verdict": "unmeasured",
 "names": [
 "strace"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 24,
+"far": 0.003627021308750189
+}
 },
 "streamdevice_proto@forest": {
 "oth": 13043,
@@ -5905,7 +10042,14 @@
 "verdict": "unmeasured",
 "names": [
 "streamdevice_proto"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 14,
+"far": 0.002115762430104277
+}
 },
 "strictdoc": {
 "oth": 13043,
@@ -5913,7 +10057,13 @@
 "verdict": "unmeasured",
 "names": [
 "strictdoc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "structurizr@forest": {
 "oth": 13043,
@@ -5922,7 +10072,14 @@
 "verdict": "unmeasured",
 "names": [
 "structurizr"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 17,
+"far": 0.0025691400936980503
+}
 },
 "styled": {
 "oth": 13043,
@@ -5932,7 +10089,14 @@
 "verdict": "unmeasured",
 "names": [
 "styled"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 17,
+"far": 0.0025691400936980503
+}
 },
 "styx": {
 "oth": 13043,
@@ -5941,7 +10105,14 @@
 "verdict": "unmeasured",
 "names": [
 "styx"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1009,
+"far": 0.15248602085537252
+}
 },
 "supercollider@forest": {
 "oth": 13013,
@@ -5956,7 +10127,17 @@
 "verdict": "weak",
 "names": [
 "supercollider"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6599,
+"oth_ok": 24,
+"own": 18,
+"own_ok": 3,
+"own_near": 5,
+"far": 0.003636914684043037
+}
 },
 "superhtml": {
 "oth": 13043,
@@ -5966,7 +10147,14 @@
 "verdict": "unmeasured",
 "names": [
 "superhtml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2705,
+"far": 0.4087955266737192
+}
 },
 "surface@forest": {
 "oth": 13043,
@@ -5975,7 +10163,14 @@
 "verdict": "unmeasured",
 "names": [
 "surface"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2416,
+"far": 0.36512014508085233
+}
 },
 "surrealql@forest": {
 "oth": 13040,
@@ -5990,7 +10185,16 @@
 "verdict": "broken",
 "names": [
 "surrealql"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 2,
+"oth": 6615,
+"oth_ok": 118,
+"own": 2,
+"own_ok": 1,
+"far": 0.01783824640967498
+}
 },
 "sus@forest": {
 "oth": 13042,
@@ -6001,7 +10205,14 @@
 "verdict": "unmeasured",
 "names": [
 "sus"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "svelte": {
 "oth": 13039,
@@ -6017,7 +10228,17 @@
 "verdict": "broken",
 "names": [
 "svelte"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 5,
+"oth": 6614,
+"oth_ok": 3089,
+"own": 3,
+"own_ok": 1,
+"own_near": 1,
+"far": 0.4670396129422437
+}
 },
 "sway": {
 "oth": 13038,
@@ -6032,7 +10253,17 @@
 "verdict": "near",
 "names": [
 "sway"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 36,
+"own": 3,
+"own_ok": 2,
+"own_near": 1,
+"far": 0.005442999697611128
+}
 },
 "swift": {
 "oth": 12974,
@@ -6047,7 +10278,17 @@
 "verdict": "candidates",
 "names": [
 "swift"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6585,
+"oth_ok": 147,
+"own": 32,
+"own_ok": 27,
+"own_near": 1,
+"far": 0.02232346241457859
+}
 },
 "sxhkdrc": {
 "oth": 13043,
@@ -6056,7 +10297,14 @@
 "verdict": "unmeasured",
 "names": [
 "sxhkdrc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 19,
+"far": 0.002871391869427233
+}
 },
 "syphon@forest": {
 "oth": 13043,
@@ -6065,7 +10313,14 @@
 "verdict": "unmeasured",
 "names": [
 "syphon"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 352,
+"far": 0.05319631252833611
+}
 },
 "sysml": {
 "oth": 13043,
@@ -6075,7 +10330,14 @@
 "verdict": "unmeasured",
 "names": [
 "sysml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2,
+"far": 0.0003022517757291824
+}
 },
 "systemrdl": {
 "oth": 13043,
@@ -6085,7 +10347,14 @@
 "verdict": "unmeasured",
 "names": [
 "systemrdl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "systemtap": {
 "oth": 13042,
@@ -6097,7 +10366,16 @@
 "verdict": "unmeasured",
 "names": [
 "systemtap"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 25,
+"own": 1,
+"own_ok": 1,
+"far": 0.0037787182587666265
+}
 },
 "systemverilog": {
 "oth": 13015,
@@ -6112,7 +10390,17 @@
 "verdict": "good",
 "names": [
 "systemverilog"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 48,
+"own": 15,
+"own_ok": 13,
+"own_near": 1,
+"far": 0.007270524083611027
+}
 },
 "t32": {
 "oth": 13043,
@@ -6122,7 +10410,14 @@
 "verdict": "unmeasured",
 "names": [
 "t32"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 134,
+"far": 0.02025086897385522
+}
 },
 "tablegen": {
 "oth": 13035,
@@ -6136,7 +10431,16 @@
 "verdict": "good",
 "names": [
 "tablegen"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 4,
+"own": 4,
+"own_ok": 4,
+"far": 0.0006048691970361409
+}
 },
 "tact": {
 "oth": 13040,
@@ -6150,7 +10454,16 @@
 "verdict": "near",
 "names": [
 "tact"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 5,
+"own": 1,
+"own_ok": 1,
+"far": 0.0007557436517533253
+}
 },
 "talon@forest": {
 "oth": 13041,
@@ -6164,7 +10477,14 @@
 "verdict": "unmeasured",
 "names": [
 "talon"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 13,
+"far": 0.0019646365422396855
+}
 },
 "task": {
 "oth": 13043,
@@ -6173,7 +10493,14 @@
 "verdict": "permissive",
 "names": [
 "task"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6182,
+"far": 0.9342602387789029
+}
 },
 "tcl": {
 "oth": 12712,
@@ -6188,7 +10515,17 @@
 "verdict": "candidates",
 "names": [
 "tcl"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6438,
+"oth_ok": 1252,
+"own": 179,
+"own_ok": 166,
+"own_near": 10,
+"far": 0.19447033240136688
+}
 },
 "teal": {
 "oth": 13040,
@@ -6202,7 +10539,16 @@
 "verdict": "weak",
 "names": [
 "teal"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 135,
+"own": 2,
+"own_ok": 1,
+"far": 0.02040816326530612
+}
 },
 "templ": {
 "oth": 13042,
@@ -6215,7 +10561,14 @@
 "verdict": "unmeasured",
 "names": [
 "templ"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 119,
+"far": 0.017983980655886352
+}
 },
 "tera": {
 "oth": 13043,
@@ -6225,7 +10578,14 @@
 "verdict": "permissive",
 "names": [
 "tera"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6391,
+"far": 0.9658455493426024
+}
 },
 "terra@forest": {
 "oth": 13032,
@@ -6240,7 +10600,17 @@
 "verdict": "weak",
 "names": [
 "terra"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 167,
+"own": 4,
+"own_ok": 2,
+"own_near": 1,
+"far": 0.025253288976258885
+}
 },
 "terraform": {
 "oth": 13029,
@@ -6254,7 +10624,16 @@
 "verdict": "good",
 "names": [
 "terraform"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6609,
+"oth_ok": 80,
+"own": 8,
+"own_ok": 5,
+"far": 0.012104705704342564
+}
 },
 "test": {
 "oth": 13043,
@@ -6262,7 +10641,13 @@
 "verdict": "unmeasured",
 "names": [
 "test"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "textproto": {
 "oth": 13038,
@@ -6276,7 +10661,16 @@
 "verdict": "good",
 "names": [
 "textproto"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6613,
+"oth_ok": 4,
+"own": 4,
+"own_ok": 4,
+"far": 0.0006048691970361409
+}
 },
 "thrift": {
 "oth": 13038,
@@ -6289,7 +10683,16 @@
 "verdict": "good",
 "names": [
 "thrift"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6612,
+"oth_ok": 19,
+"own": 5,
+"own_ok": 5,
+"far": 0.0028735632183908046
+}
 },
 "tiger@forest": {
 "oth": 13043,
@@ -6300,7 +10703,14 @@
 "verdict": "broken",
 "names": [
 "tiger"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 50,
+"far": 0.00755629439322956
+}
 },
 "tlaplus": {
 "oth": 13021,
@@ -6314,7 +10724,15 @@
 "verdict": "good",
 "names": [
 "TLA"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"own": 12,
+"own_ok": 12,
+"far": 0.0
+}
 },
 "tmux": {
 "oth": 13043,
@@ -6323,7 +10741,14 @@
 "verdict": "unmeasured",
 "names": [
 "tmux"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 18,
+"far": 0.002720265981562642
+}
 },
 "todolang@forest": {
 "oth": 13043,
@@ -6332,7 +10757,14 @@
 "verdict": "unmeasured",
 "names": [
 "todolang"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1,
+"far": 0.0001511258878645912
+}
 },
 "todotxt": {
 "oth": 13042,
@@ -6343,7 +10775,14 @@
 "verdict": "permissive",
 "names": [
 "todotxt"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5661,
+"far": 0.8555236512014508
+}
 },
 "toml": {
 "oth": 13029,
@@ -6356,7 +10795,16 @@
 "verdict": "good",
 "names": [
 "toml"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 11,
+"own": 9,
+"own_ok": 8,
+"far": 0.0016646489104116223
+}
 },
 "tort@forest": {
 "oth": 13043,
@@ -6365,7 +10813,14 @@
 "verdict": "permissive",
 "names": [
 "tort"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 5142,
+"far": 0.7770893153997279
+}
 },
 "tql": {
 "oth": 13043,
@@ -6375,7 +10830,14 @@
 "verdict": "unmeasured",
 "names": [
 "tql"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 125,
+"far": 0.0188907359830739
+}
 },
 "tsql": {
 "oth": 13027,
@@ -6387,7 +10849,15 @@
 "verdict": "weak",
 "names": [
 "tsql"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 19,
+"own": 9,
+"far": 0.0028753026634382567
+}
 },
 "tsv": {
 "oth": 13040,
@@ -6401,7 +10871,16 @@
 "verdict": "permissive",
 "names": [
 "tsv"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 6446,
+"own": 1,
+"own_ok": 1,
+"far": 0.9743047158403869
+}
 },
 "tsx": {
 "oth": 13032,
@@ -6416,7 +10895,17 @@
 "verdict": "candidates",
 "names": [
 "tsx"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 299,
+"own": 9,
+"own_ok": 8,
+"own_near": 1,
+"far": 0.04524818401937046
+}
 },
 "tup@forest": {
 "oth": 13043,
@@ -6425,7 +10914,14 @@
 "verdict": "unmeasured",
 "names": [
 "tup"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 44,
+"far": 0.006649539066042013
+}
 },
 "turtle": {
 "oth": 13038,
@@ -6439,7 +10935,16 @@
 "verdict": "good",
 "names": [
 "turtle"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 11,
+"own": 2,
+"own_ok": 2,
+"far": 0.0016628873771730914
+}
 },
 "twig": {
 "oth": 13039,
@@ -6450,7 +10955,16 @@
 "verdict": "permissive",
 "names": [
 "twig"
-]
+],
+"verdict_dev": "permissive",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 6413,
+"own": 3,
+"own_ok": 2,
+"far": 0.9696099183550045
+}
 },
 "twolc@forest": {
 "oth": 13043,
@@ -6458,7 +10972,13 @@
 "verdict": "unmeasured",
 "names": [
 "twolc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "typescript": {
 "oth": 13011,
@@ -6473,7 +10993,16 @@
 "verdict": "candidates",
 "names": [
 "typescript"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6604,
+"oth_ok": 268,
+"own": 13,
+"own_ok": 13,
+"far": 0.04058146577831617
+}
 },
 "typespec": {
 "oth": 13041,
@@ -6487,7 +11016,14 @@
 "verdict": "unmeasured",
 "names": [
 "typespec"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "typoscript": {
 "oth": 13042,
@@ -6499,7 +11035,14 @@
 "verdict": "unmeasured",
 "names": [
 "typoscript"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 60,
+"far": 0.009067553271875473
+}
 },
 "typst": {
 "oth": 13040,
@@ -6512,7 +11055,14 @@
 "verdict": "candidates",
 "names": [
 "typst"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2241,
+"far": 0.3386731147045489
+}
 },
 "udev": {
 "oth": 13043,
@@ -6521,7 +11071,14 @@
 "verdict": "unmeasured",
 "names": [
 "udev"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "uiua@forest": {
 "oth": 13041,
@@ -6532,7 +11089,15 @@
 "verdict": "unmeasured",
 "names": [
 "uiua"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 947,
+"own": 1,
+"far": 0.14313784764207982
+}
 },
 "ungrammar": {
 "oth": 13043,
@@ -6542,7 +11107,14 @@
 "verdict": "unmeasured",
 "names": [
 "ungrammar"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "unison": {
 "oth": 13041,
@@ -6554,7 +11126,16 @@
 "verdict": "unmeasured",
 "names": [
 "unison"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 74,
+"own": 1,
+"own_ok": 1,
+"far": 0.011185006045949214
+}
 },
 "ursa@forest": {
 "oth": 13041,
@@ -6565,7 +11146,15 @@
 "verdict": "unmeasured",
 "names": [
 "ursa"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 158,
+"own": 2,
+"far": 0.023885109599395313
+}
 },
 "usd@forest": {
 "oth": 13042,
@@ -6576,7 +11165,16 @@
 "verdict": "unmeasured",
 "names": [
 "usd"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 62,
+"own": 1,
+"own_ok": 1,
+"far": 0.009371221281741234
+}
 },
 "uxntal": {
 "oth": 13041,
@@ -6588,7 +11186,16 @@
 "verdict": "unmeasured",
 "names": [
 "uxntal"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 95,
+"own": 1,
+"own_ok": 1,
+"far": 0.01435912938331318
+}
 },
 "v": {
 "oth": 13013,
@@ -6603,7 +11210,17 @@
 "verdict": "weak",
 "names": [
 "v"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6602,
+"oth_ok": 303,
+"own": 15,
+"own_near": 3,
+"own_ok": 4,
+"far": 0.045895183277794606
+}
 },
 "vala": {
 "oth": 13017,
@@ -6616,7 +11233,17 @@
 "verdict": "near",
 "names": [
 "vala"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6601,
+"oth_ok": 71,
+"own": 16,
+"own_ok": 11,
+"own_near": 2,
+"far": 0.010755946068777458
+}
 },
 "varlink": {
 "oth": 13043,
@@ -6624,7 +11251,13 @@
 "verdict": "unmeasured",
 "names": [
 "varlink"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "vb": {
 "oth": 13041,
@@ -6635,7 +11268,37 @@
 "verdict": "unmeasured",
 "names": [
 "vb"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 6,
+"own": 1,
+"far": 0.0009068923821039903
+}
+},
+"vba@loop": {
+"oth": 13029,
+"oth_ok": 20,
+"own": 14,
+"ling": 11,
+"ling_ok": 0,
+"own_near": 1,
+"own_ok": 1,
+"far": 0.0015350372246526979,
+"verdict": "weak",
+"names": [
+"Visual Basic 6.0"
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 11,
+"own": 7,
+"far": 0.0016641452344931921
+}
 },
 "vento": {
 "oth": 13042,
@@ -6650,7 +11313,14 @@
 "verdict": "permissive",
 "names": [
 "vento"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 6490,
+"far": 0.9808070122411969
+}
 },
 "verilog": {
 "oth": 13000,
@@ -6665,7 +11335,17 @@
 "verdict": "near",
 "names": [
 "verilog"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6593,
+"own": 24,
+"own_ok": 15,
+"oth_ok": 10,
+"own_near": 4,
+"far": 0.0015167602002123465
+}
 },
 "vhdl": {
 "oth": 13017,
@@ -6680,7 +11360,16 @@
 "verdict": "good",
 "names": [
 "vhdl"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6608,
+"oth_ok": 21,
+"own": 9,
+"own_ok": 8,
+"far": 0.0031779661016949155
+}
 },
 "vhs": {
 "oth": 13042,
@@ -6693,7 +11382,14 @@
 "verdict": "unmeasured",
 "names": [
 "vhs"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 11,
+"far": 0.0016623847665105033
+}
 },
 "vim": {
 "oth": 13006,
@@ -6707,7 +11403,17 @@
 "verdict": "near",
 "names": [
 "vim"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6598,
+"oth_ok": 652,
+"own": 19,
+"own_ok": 12,
+"own_near": 4,
+"far": 0.0988178235829039
+}
 },
 "vimdoc": {
 "oth": 13042,
@@ -6720,7 +11426,14 @@
 "verdict": "unmeasured",
 "names": [
 "Vim Help File"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 437,
+"far": 0.06604201299682635
+}
 },
 "virdant@forest": {
 "oth": 13043,
@@ -6729,7 +11442,14 @@
 "verdict": "unmeasured",
 "names": [
 "virdant"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "virgil@forest": {
 "oth": 13042,
@@ -6741,7 +11461,16 @@
 "verdict": "unmeasured",
 "names": [
 "virgil"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"own": 1,
+"own_ok": 1,
+"oth_ok": 3,
+"far": 0.00045344619105199517
+}
 },
 "vrl": {
 "oth": 13043,
@@ -6751,7 +11480,14 @@
 "verdict": "unmeasured",
 "names": [
 "vrl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 151,
+"far": 0.02282000906755327
+}
 },
 "vue": {
 "oth": 13037,
@@ -6765,7 +11501,16 @@
 "verdict": "good",
 "names": [
 "vue"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6614,
+"oth_ok": 102,
+"own": 3,
+"own_ok": 3,
+"far": 0.015421832476564862
+}
 },
 "wast": {
 "oth": 13013,
@@ -6778,7 +11523,16 @@
 "verdict": "weak",
 "names": [
 "wast"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"own": 12,
+"own_ok": 7,
+"oth_ok": 2,
+"far": 0.0003028009084027252
+}
 },
 "wat": {
 "oth": 13013,
@@ -6792,7 +11546,16 @@
 "verdict": "weak",
 "names": [
 "WebAssembly"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6605,
+"own": 12,
+"own_ok": 3,
+"oth_ok": 2,
+"far": 0.0003028009084027252
+}
 },
 "wbproto@forest": {
 "dead": 15,
@@ -6803,7 +11566,14 @@
 "verdict": "broken",
 "names": [
 "wbproto"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 6,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "wdl": {
 "oth": 13039,
@@ -6817,7 +11587,16 @@
 "verdict": "weak",
 "names": [
 "wdl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 11,
+"own": 1,
+"own_near": 1,
+"far": 0.0016626360338573155
+}
 },
 "werk": {
 "oth": 13043,
@@ -6827,7 +11606,14 @@
 "verdict": "unmeasured",
 "names": [
 "werk"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 7,
+"far": 0.0010578812150521385
+}
 },
 "wesl": {
 "oth": 13043,
@@ -6838,7 +11624,14 @@
 "verdict": "broken",
 "names": [
 "wesl"
-]
+],
+"verdict_dev": "broken",
+"dev": {
+"dead": 1,
+"oth": 6617,
+"oth_ok": 42,
+"far": 0.00634728729031283
+}
 },
 "wgsl": {
 "oth": 13042,
@@ -6850,7 +11643,15 @@
 "verdict": "unmeasured",
 "names": [
 "wgsl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 3,
+"own": 1,
+"far": 0.00045344619105199517
+}
 },
 "wgsl_bevy": {
 "oth": 13043,
@@ -6859,7 +11660,14 @@
 "verdict": "unmeasured",
 "names": [
 "wgsl_bevy"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 4,
+"far": 0.0006045035514583648
+}
 },
 "wikitext": {
 "oth": 13039,
@@ -6873,7 +11681,16 @@
 "verdict": "near",
 "names": [
 "wikitext"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 2734,
+"own": 1,
+"own_near": 1,
+"far": 0.41324062877871826
+}
 },
 "wit": {
 "oth": 13042,
@@ -6886,7 +11703,14 @@
 "verdict": "unmeasured",
 "names": [
 "wit"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "wolfram": {
 "oth": 13007,
@@ -6901,7 +11725,17 @@
 "verdict": "weak",
 "names": [
 "wolfram"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6596,
+"oth_ok": 275,
+"own": 21,
+"own_ok": 6,
+"own_near": 4,
+"far": 0.041691934505761065
+}
 },
 "woml@forest": {
 "oth": 13043,
@@ -6910,7 +11744,14 @@
 "verdict": "unmeasured",
 "names": [
 "woml"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 212,
+"far": 0.03203868822729333
+}
 },
 "wtf@forest": {
 "oth": 13043,
@@ -6919,7 +11760,14 @@
 "verdict": "unmeasured",
 "names": [
 "wtf"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "x86asm": {
 "oth": 13042,
@@ -6929,7 +11777,15 @@
 "verdict": "unmeasured",
 "names": [
 "x86asm"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6616,
+"oth_ok": 21,
+"own": 1,
+"far": 0.0031741233373639662
+}
 },
 "xcompose": {
 "oth": 13042,
@@ -6942,7 +11798,14 @@
 "verdict": "unmeasured",
 "names": [
 "xcompose"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "xfst@forest": {
 "oth": 13043,
@@ -6951,7 +11814,14 @@
 "verdict": "unmeasured",
 "names": [
 "xfst"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 614,
+"far": 0.092791295148859
+}
 },
 "xit": {
 "oth": 13043,
@@ -6960,7 +11830,14 @@
 "verdict": "unmeasured",
 "names": [
 "xit"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 1186,
+"far": 0.17923530300740517
+}
 },
 "xml": {
 "oth": 12872,
@@ -6975,7 +11852,17 @@
 "verdict": "good",
 "names": [
 "xml"
-]
+],
+"verdict_dev": "good",
+"dev": {
+"dead": 0,
+"oth": 6528,
+"own": 89,
+"own_ok": 83,
+"oth_ok": 74,
+"own_near": 2,
+"far": 0.01133578431372549
+}
 },
 "xquery": {
 "oth": 13013,
@@ -6990,7 +11877,17 @@
 "verdict": "weak",
 "names": [
 "xquery"
-]
+],
+"verdict_dev": "weak",
+"dev": {
+"dead": 0,
+"oth": 6603,
+"oth_ok": 77,
+"own": 14,
+"own_ok": 8,
+"own_near": 1,
+"far": 0.011661366045736787
+}
 },
 "xresources": {
 "oth": 13043,
@@ -6999,7 +11896,14 @@
 "verdict": "unmeasured",
 "names": [
 "X Resources"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 15,
+"far": 0.002266888317968868
+}
 },
 "xtc": {
 "oth": 13043,
@@ -7008,7 +11912,14 @@
 "verdict": "unmeasured",
 "names": [
 "xtc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 2,
+"far": 0.0003022517757291824
+}
 },
 "yadl@forest": {
 "oth": 13043,
@@ -7018,7 +11929,14 @@
 "verdict": "unmeasured",
 "names": [
 "yadl"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 36,
+"far": 0.005440531963125284
+}
 },
 "yaml": {
 "oth": 12997,
@@ -7031,7 +11949,16 @@
 "verdict": "candidates",
 "names": [
 "yaml"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6587,
+"oth_ok": 2075,
+"own": 30,
+"own_ok": 29,
+"far": 0.31501442234704724
+}
 },
 "yang": {
 "oth": 13039,
@@ -7043,7 +11970,15 @@
 "verdict": "good",
 "names": [
 "yang"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"own": 2,
+"own_ok": 2,
+"far": 0.0
+}
 },
 "yara": {
 "oth": 13039,
@@ -7056,7 +11991,16 @@
 "verdict": "weak",
 "names": [
 "yara"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 3,
+"own": 2,
+"own_ok": 1,
+"far": 0.00045351473922902497
+}
 },
 "yaral@forest": {
 "oth": 13043,
@@ -7065,7 +12009,14 @@
 "verdict": "unmeasured",
 "names": [
 "yaral"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 3,
+"far": 0.0004533776635937736
+}
 },
 "yarnlock@forest": {
 "oth": 13043,
@@ -7073,7 +12024,13 @@
 "verdict": "unmeasured",
 "names": [
 "yarnlock"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "yuck": {
 "oth": 13043,
@@ -7083,7 +12040,14 @@
 "verdict": "unmeasured",
 "names": [
 "yuck"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 798,
+"far": 0.12059845851594378
+}
 },
 "yul": {
 "oth": 13041,
@@ -7095,7 +12059,15 @@
 "verdict": "unmeasured",
 "names": [
 "yul"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"own": 2,
+"own_ok": 2,
+"far": 0.0
+}
 },
 "zathurarc@forest": {
 "oth": 13043,
@@ -7104,7 +12076,14 @@
 "verdict": "unmeasured",
 "names": [
 "zathurarc"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 6,
+"far": 0.0009067553271875472
+}
 },
 "zeek@forest": {
 "oth": 13038,
@@ -7118,7 +12097,16 @@
 "verdict": "good",
 "names": [
 "zeek"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6615,
+"oth_ok": 32,
+"own": 2,
+"own_ok": 2,
+"far": 0.004837490551776266
+}
 },
 "zig": {
 "oth": 13033,
@@ -7133,7 +12121,17 @@
 "verdict": "good",
 "names": [
 "zig"
-]
+],
+"verdict_dev": "near",
+"dev": {
+"dead": 0,
+"oth": 6610,
+"oth_ok": 52,
+"own": 7,
+"own_ok": 4,
+"own_near": 3,
+"far": 0.007866868381240545
+}
 },
 "ziggy": {
 "oth": 13043,
@@ -7142,7 +12140,14 @@
 "verdict": "unmeasured",
 "names": [
 "ziggy"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 71,
+"far": 0.010729938038385976
+}
 },
 "ziggy_schema": {
 "oth": 13043,
@@ -7150,7 +12155,13 @@
 "verdict": "unmeasured",
 "names": [
 "ziggy_schema"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"far": 0.0
+}
 },
 "zoomba@forest": {
 "oth": 13043,
@@ -7160,7 +12171,14 @@
 "verdict": "unmeasured",
 "names": [
 "zoomba"
-]
+],
+"verdict_dev": "unmeasured",
+"dev": {
+"dead": 0,
+"oth": 6617,
+"oth_ok": 181,
+"far": 0.027353785703491007
+}
 },
 "zsh": {
 "oth": 12942,
@@ -7175,6 +12193,16 @@
 "verdict": "candidates",
 "names": [
 "zsh"
-]
+],
+"verdict_dev": "candidates",
+"dev": {
+"dead": 0,
+"oth": 6560,
+"oth_ok": 1500,
+"own": 57,
+"own_ok": 48,
+"own_near": 1,
+"far": 0.22865853658536586
+}
 }
 }

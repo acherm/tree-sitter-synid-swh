@@ -18,8 +18,11 @@ WHAT = {"good": "parses its language, and at most 2 % of other files: a clean pa
         "unmeasured": "fewer than 3 files of its language in the benchmark"}
 
 
+SYNTHESIZED = {d.name for d in (paths.ROOT / "grammars").iterdir() if d.is_dir()}  # grammars/<name>/ holds their source
+
+
 def origin(g):
-    return ("synthesized here" if g == "golo" else "go-sitter-forest's catalogue, built here" if g.endswith("@forest")
+    return ("synthesized here" if g.split("@")[0] in SYNTHESIZED else "go-sitter-forest's catalogue, built here" if g.endswith("@forest")
             else "other repositories, built here" if "@" in g else "tree-sitter-language-pack 2.1.0")
 
 

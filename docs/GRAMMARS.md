@@ -1,7 +1,7 @@
 # Grammars: what we have, where they come from
 
-**tl;dr** 606 grammars are measured on every benchmark: the 426 of tree-sitter-language-pack 2.1.0,
-168 harvested from go-sitter-forest's catalogue, 11 built from other repositories, 1 synthesized
+**tl;dr** 611 grammars are measured on every benchmark: the 426 of tree-sitter-language-pack 2.1.0,
+168 harvested from go-sitter-forest's catalogue, 14 built from other repositories, 3 synthesized
 here. Counts by verdict, language and
 extension: [results/INVENTORY.md](../results/INVENTORY.md).
 
@@ -48,7 +48,19 @@ benchmark's indicators very little.
 
 ## Synthesized
 
-[grammars/golo/](../grammars/golo/): a Golo grammar written by an LLM from the language's official
-JavaCC grammar, with half of the benchmark's Golo files held out. 520 lines, no external scanner,
-5 iterations; 20 of 21 held-out files parse cleanly, none of the 12,990 files in other languages.
-Notes of the session: [grammars/golo/NOTES.md](../grammars/golo/NOTES.md).
+Three grammars written by an LLM agent from the language's definition, each judged on files its
+author never saw.
+
+| language | grammar | its language's files parsed | other files parsed | note |
+|---|---|---:|---:|---|
+| Golo | [grammars/golo/](../grammars/golo/), 520 lines | 51 of 53 (20 of 21 held out) | 0 of 12,990 | from the official JavaCC grammar; done by hand, before the loop |
+| Arc | [grammars/arc/](../grammars/arc/), 424 lines | 20 of 23 (5 of 5 on validation) | 2 of 13,020 | a Lisp: a file must contain an Arc-specific construct, and forms of other Lisps are refused |
+| AMPL | [grammars/ampl/](../grammars/ampl/), 893 lines | 18 of 20 (3 of 3 on validation) | 38 of 13,023 | AMPL and GNU MathProg; second version, after a first one was sent back |
+
+Arc and AMPL came from work orders of the loop ([SELF_IMPROVEMENT.md](SELF_IMPROVEMENT.md)): the
+agent gets the development half's files of the language and a sample of other files, never the
+rest. The two files labelled AMPL that the grammar refuses are not AMPL (a Dynare model and another
+`.mod` dialect): their labels were given by a tool, and the grammar is right about them.
+
+Three grammars fetched by the loop from known repositories (PL/SQL, ANTLR, VBA) were rejected: each
+parses half or less of its language's development files.

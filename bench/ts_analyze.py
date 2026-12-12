@@ -35,6 +35,9 @@ THIRD = {  # grammars built from repositories outside the pack → Linguist name
     "magma@edgarcosta": ["Magma"], "mercury@nadia": ["Mercury"], "make@tsg": ["Makefile"], "golo": ["Golo"],
 }
 MANUAL.update(THIRD)
+_loop = paths.RESULTS / "loop_grammars.json"  # grammars added by the loop: name → languages
+if _loop.exists():
+    MANUAL.update(json.loads(_loop.read_text()))
 
 
 def complete_grammars(benches):
@@ -46,6 +49,12 @@ def complete_grammars(benches):
 def keys(names):
     ks = {score.name_key(n) for n in names}
     return ks | {k for a in list(ks) for k in score.LINGUIST_NAMES.get(a, ())}
+
+
+def split(case_id):
+    """development (half of the files: verdicts, thresholds and every proposal are made on it), validation (a
+    quarter: decides whether a proposal is kept), test (a quarter: reported, never used to decide)"""
+    return ("dev", "dev", "validation", "test")[hashlib.sha1(case_id.encode()).digest()[1] % 4]
 
 
 def fold(case_id):

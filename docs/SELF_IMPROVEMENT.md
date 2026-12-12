@@ -59,13 +59,12 @@ LLM calls spent (cost to save). Today:
 <!-- gen:losses -->
 | # | cause | files | LLM calls it costs | the LLM rescues | still wrong | who can act |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | The extension is unknown or absent | 22.0 % | 1,790 | 885 | 1,379 | mapping: new extensions; context; heuristics |
-| 2 | The true language has no usable grammar | 7.2 % | 707 | 656 | 88 | grammars: harvest, repair or synthesize |
-| 3 | The true language is not among the extension's candidates | 4.8 % | 458 | 183 | 309 | mapping: add the language, or weights |
-| 4 | The true language's grammar leaves errors on the file | 4.6 % | 474 | 458 | 16 | grammars: dialects, preprocessor, relax |
-| 5 | Synid's wrong answer was kept | 3.6 % | 0 | 0 | 370 | Synid; a refuting grammar |
-| 6 | Several candidates parse | 0.5 % | 55 | 44 | 11 | queries that tell them apart; nested languages |
-| 7 | A wrong language parses (and the right one does not) | 0.1 % | 0 | 0 | 6 | content check; stricter grammar |
+| 1 | The extension is unknown or absent | 22.4 % | 442 | 218 | 355 | mapping: new extensions; context; heuristics |
+| 2 | The true language has no usable grammar | 7.4 % | 178 | 164 | 26 | grammars: harvest, repair or synthesize |
+| 3 | The true language's grammar leaves errors on the file | 4.7 % | 119 | 114 | 5 | grammars: dialects, preprocessor, relax |
+| 4 | The true language is not among the extension's candidates | 4.4 % | 107 | 51 | 61 | mapping: add the language, or weights |
+| 5 | Synid's wrong answer was kept | 3.5 % | 0 | 0 | 90 | Synid; a refuting grammar |
+| 6 | Several candidates parse | 0.4 % | 10 | 8 | 2 | queries that tell them apart; nested languages |
 <!-- /gen -->
 
 **3 · Propose.** One agent, one component, one change — small enough to be judged alone.
@@ -102,12 +101,12 @@ mapping, the registry and the thresholds that deployment uses are regenerated.
 <!-- gen:indicators -->
 | indicator | today |
 |---|---:|
-| workflow right | 78.8 % |
-| files sent to the LLM | 33.9 % |
+| workflow right | 78.9 % |
+| files sent to the LLM | 33.5 % |
 | right with no LLM at all | 60.9 % |
 | right with an LLM for about 13 % of files | 70.4 % |
-| settled by tree-sitter, and right | 6.3 %, 88.2 % |
-| files not settled rightly without an LLM | 42.9 % |
+| settled by tree-sitter, and right | 6.2 %, 89.3 % |
+| files not settled rightly without an LLM | 42.8 % |
 <!-- /gen -->
 
 Coverage (languages and extensions with a usable grammar) and robustness (hangs, crashes,
@@ -120,14 +119,14 @@ The cost curve is the thing to move, not one number:
 | LLM asked for | files sent to the LLM | right | gain per 100 calls |
 |---|---:|---:|---:|
 | nothing: Synid, the mapping and tree-sitter only | 0 % | 60.9 % | |
-| + single-language extension, Synid gives none | 1.7 % | 62.2 % | +80 |
-| + ambiguous extension, Synid gives none | 9.8 % | 68.3 % | +75 |
-| + ambiguous extension, Synid names a language outside it | 11.6 % | 69.6 % | +71 |
-| + single-language extension, Synid names another | 13.0 % | 70.4 % | +59 |
-| + no candidate, Synid's language refuted by its grammar | 18.9 % | 73.3 % | +49 |
-| + no candidate, Synid gives none | 30.4 % | 78.6 % | +45 |
-| + ambiguous extension, Synid's pick refuted by its grammar | 33.9 % | 78.8 % | +7 |
-| every file (Jev alone, among candidates) | 100 % | 80.5 % | |
+| + single-language extension, Synid names another | 1.4 % | 62.0 % | +78 |
+| + single-language extension, Synid gives none | 2.9 % | 63.2 % | +77 |
+| + ambiguous extension, Synid gives none | 10.6 % | 69.0 % | +76 |
+| + ambiguous extension, Synid names a language outside it | 12.6 % | 70.4 % | +69 |
+| + no candidate, Synid gives none | 24.5 % | 76.2 % | +48 |
+| + no candidate, Synid's language refuted by its grammar | 29.9 % | 78.7 % | +47 |
+| + ambiguous extension, Synid's pick refuted by its grammar | 33.5 % | 78.9 % | +5 |
+| every file (Jev alone, among candidates) | 100 % | 80.4 % | |
 <!-- /gen -->
 
 An improvement is anything that lifts this curve: a grammar that settles files without a call
@@ -135,15 +134,16 @@ moves it left; a better mapping moves it up.
 
 **Orders of magnitude for cost.** The LLM is the only step paid per file.
 <!-- gen:costnote -->
-At Jev's price (about $0.0002 a call), a million files cost $200 with one call each and $1,000 with five. The workflow costs $68 to $339 for 78.8 % right; stopping after the cases that gain most (13 % of files), $26 to $130 for 70.4 %. One call when the LLM chooses among a few candidates, more when it must search a long list.
+At Jev's price (about $0.0002 a call), a million files cost $200 with one call each and $1,000 with five. The workflow costs $67 to $335 for 78.9 % right; stopping after the cases that gain most (13 % of files), $25 to $126 for 70.4 %. One call when the LLM chooses among a few candidates, more when it must search a long list.
 <!-- /gen -->
 Tree-sitter costs compute: 6.5 ms per parse on average here, for a few candidate grammars per file
 rather than hundreds; hangs are the risk, not the average. Synid's cost was not measured.
 
 ## Guardrails
 
-- **No fitting to the test.** Development half for the agent, held-out half for the decision.
-  Today the grammars' verdicts are measured in-sample: the split is the first thing to build.
+- **No fitting to the test.** Three parts: the development half for the agents and the verdicts,
+  the validation quarter for the decision, the test quarter for the report only. The validation
+  quarter is consulted at every proposal, so it wears out: the test quarter is what stays honest.
 - **Humans own the ground truth.** Labels and mapping are proposed by agents, approved by experts.
 - **One change at a time**, each traceable and reversible.
 - **A budget per iteration**: LLM calls, compute, and the number of attempts on one cause before
@@ -151,18 +151,35 @@ rather than hundreds; hangs are the risk, not the average. Synid's cost was not 
 - **The benchmark is not the archive.** Periodic samples of deployment (stratified by case and by
   trust level) are labelled and added, so the loop does not optimise for hello-world programs.
 
+## The first version: `bench/loop.py`
+
+<!-- gen:loop -->
+The loop proposes on the development half, decides on the validation quarter, and reports on the test quarter. Its target is one number, the utility: the share of files labelled rightly minus 0.1 × the share sent to the LLM (a point of accuracy is worth 10 points of LLM calls; a setting). A change to the pipeline is accepted if the utility rises on both; a grammar, if on the validation quarter it parses at least 70 % of its language's files and at most 2 % of the others, and the utility does not fall. A gain that the validation quarter has no file to confirm is left pending, for an expert.
+
+So far: 87 proposals ([results/LOOP.md](../results/LOOP.md)).
+
+| agent | accepted | pending | rejected |
+|---|---:|---:|---:|
+| grammar | 2 | 0 | 0 |
+| harvest | 0 | 0 | 3 |
+| mapping | 1 | 7 | 73 |
+| policy | 0 | 0 | 1 |
+
+Accepted: .fsf may be XML; grammar ampl@loop for AMPL; grammar arc@loop for Arc.
+
+On the test quarter, from the loop's first start to now: right 78.4 % → 78.9 %, files sent to the LLM 34.36 % → 33.5 %.
+<!-- /gen -->
+
 ## What exists, what is missing
 
 | piece | state |
 |---|---|
-| benchmark run, indicators, loss attribution, cost curve | exists (`bench/`) |
+| benchmark run, indicators, loss attribution, cost curve | exists (`bench/ts_pipeline.py`) |
+| development / validation / test split | exists (`ts_analyze.split`) |
+| orchestrator: queue, acceptance rule, log | exists (`bench/loop.py`) |
+| policy agent, mapping agent, harvest agent | exist, automatic |
+| grammar agent | half: the loop writes the work order and judges the result; an LLM agent writes the grammar, launched by hand |
 | dashboard with snapshots | exists (`ts_dashboard.py --record`) |
-| harvesting grammars from a catalogue; building from a repository | exists (`ts_harvest.py`, `ts_extra.py`) |
-| one synthesized grammar, made by this procedure by hand | exists (`grammars/golo/`) |
-| development / held-out split for verdicts and thresholds | **missing — first** |
-| orchestrator: pick the top cause, launch the agent, apply the acceptance rule | missing |
-| mapping agent, query agent, Synid actions | missing |
+| query agent, Synid actions, LLM-step agent | missing |
+| fresh LLM answers when the mapping changes (the simulation replays stored ones) | missing |
 | deployment samples flowing back into the benchmark | missing |
-
-A first automatic iteration could be narrow: the grammar agent only, on the languages of cause 2,
-ranked by files, with the acceptance rule above.

@@ -79,7 +79,8 @@ def main():
         exts.append({"e": e, "f": pop.get(e, 0), "k": k, "c": [[l, v] for l, v in zip(ls, vs)]})
     exts.sort(key=lambda x: -x["f"])
 
-    origin = collections.Counter("synthesized" if g == "golo" else "catalogue" if g.endswith("@forest")
+    synthesized = {d.name for d in (paths.ROOT / "grammars").iterdir() if d.is_dir()}
+    origin = collections.Counter("synthesized" if g.split("@")[0] in synthesized else "catalogue" if g.endswith("@forest")
                                  else "other repositories" if "@" in g else "pack" for g in stats)
     meta = {
         "date": datetime.date.today().isoformat(),

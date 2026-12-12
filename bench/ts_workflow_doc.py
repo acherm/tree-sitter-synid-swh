@@ -32,7 +32,7 @@ def main():
     g = lambda t, k: t.get(k, 0)
     wf, calls = p(tot["right"], n, 1), p(tot["llm"], n)
     gen = {}
-    gen["tldr"] = (f"Run on synid-bench, this workflow is right on {wf} of the files while asking an LLM for {calls} of them. "
+    gen["tldr"] = (f"On a held-out quarter of synid-bench, this workflow is right on {wf} of the files while asking an LLM for {calls} of them. "
                    f"Synid alone is right on {p(tot['synid_alone'], n, 1)}; Jev asked for every file, on {p(tot['jev_alone'], n, 1)} "
                    f"when it chooses among the extension's candidates and {p(tot['jev836_alone'], n, 1)} over Linguist's 836 languages. "
                    f"With no LLM at all the workflow reaches {p(d['curve'][0]['right'], n, 1)}.")
@@ -112,7 +112,7 @@ flowchart LR
     lo = ["| # | cause | files | LLM calls it costs | the LLM rescues | still wrong | who can act |", "|---:|---|---:|---:|---:|---:|---|"]
     for r, c in enumerate(order, 1):
         x = L.get(c["key"])
-        if x:
+        if x and x.get("n"):
             lo.append(f"| {r} | {c['label']} | {p(x['n'], n, 1)} | {x['llm']:,} | {x['llm_right']:,} | {x['wrong']:,} | {c['lever']} |")
     gen["losses"] = "\n".join(lo)
     gen["indicators"] = "\n".join([
@@ -121,7 +121,34 @@ flowchart LR
         f"| right with no LLM at all | {p(d['curve'][0]['right'], n, 1)} |",
         f"| right with an LLM for about {p(knee['calls'], n)} of files | {p(knee['right'], n, 1)} |",
         f"| settled by tree-sitter, and right | {p(tot['tree-sitter'], n, 1)}, {p(tot['tree-sitter:right'], tot['tree-sitter'], 1)} |",
-        f"| files not settled rightly without an LLM | {p(sum(x['n'] for x in L.values()), n, 1)} |"])
+        f"| files not settled rightly without an LLM | {p(sum(x.get('n', 0) for x in L.values()), n, 1)} |"])
+
+    # the loop's log, in brief
+    logp = paths.RESULTS / "loop_log.jsonl"
+    rows = [json.loads(l) for l in open(logp)] if logp.exists() else []
+    props = list({(r["agent"], r["proposal"]): r for r in rows if r["agent"] != "loop"}.values())
+    runs = [r for r in rows if r["agent"] == "loop"]
+    lam = rows[0]["lambda"] if rows else 0.1
+    lp = [f"The loop proposes on the development half, decides on the validation quarter, and reports on the test quarter. "
+          f"Its target is one number, the utility: the share of files labelled rightly minus {lam} × the share sent to the LLM "
+          f"(a point of accuracy is worth {1 / lam:.0f} points of LLM calls; a setting). A change to the pipeline is accepted if the "
+          "utility rises on both; a grammar, if on the validation quarter it parses at least 70 % of its language's files and at "
+          "most 2 % of the others, and the utility does not fall. A gain that the validation quarter has no file to confirm is "
+          "left pending, for an expert.", ""]
+    if props:
+        import collections
+        c = collections.Counter((r["agent"], r["decision"]) for r in props)
+        lp += [f"So far: {len(props)} proposals ([results/LOOP.md](../results/LOOP.md)).", "",
+               "| agent | accepted | pending | rejected |", "|---|---:|---:|---:|"]
+        for a_ in sorted({r["agent"] for r in props}):
+            lp.append(f"| {a_} | {c[(a_, 'accepted')]} | {c[(a_, 'pending')]} | {c[(a_, 'rejected')]} |")
+        acc = [r["proposal"] for r in props if r["decision"] == "accepted"]
+        lp += ["", "Accepted: " + ("; ".join(acc) if acc else "nothing yet") + "."]
+    if len(runs) >= 2:
+        a0, a1 = runs[0]["test"], tot
+        lp += ["", f"On the test quarter, from the loop's first start to now: right {a0['right']} % → {100 * a1['right'] / n:.1f} %, "
+                   f"files sent to the LLM {a0['llm']} % → {100 * a1['llm'] / n:.1f} %."]
+    gen["loop"] = "\n".join(lp)
 
     for name in ("WORKFLOW.md", "SELF_IMPROVEMENT.md"):
         path = paths.ROOT / "docs" / name

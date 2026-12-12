@@ -1,6 +1,6 @@
 # Limits
 
-**tl;dr** The figures are measured on a benchmark, not on the archive; the mapping's verdicts are in-sample; names are matched by name; one synthesized grammar, for an easy language.
+**tl;dr** The figures are measured on a benchmark, not on the archive; the workflow is reported on a held-out quarter, the descriptive reports on all files; names are matched by name; one synthesized grammar, for an easy language.
 
 ## Thresholds
 
@@ -8,9 +8,14 @@ A grammar's verdict comes from its parses of the benchmark's files (`bench/ts_co
 
 ## Limits
 
-- **In-sample verdicts.** The mapping's verdicts and the thresholds (70 % clean, 2 % false accepts,
-  1 % of bytes in error) were set on the files the `check` figures are measured on. The weights of
-  `LEVERS.md` are cross-fitted; the `check` figures are not.
+- **What is held out, and what is not.** The files are split three ways by a hash of their
+  identifier: the grammars' verdicts are measured on the development half, the loop accepts changes
+  on the validation quarter, and the workflow's figures ([results/PIPELINE.md](../results/PIPELINE.md))
+  are reported on the test quarter, which decides nothing. The thresholds themselves (70 % clean,
+  2 % false accepts, 1 % of bytes in error, 5 kinds of nodes) were chosen while looking at all the
+  files, before the split existed; and the reports that describe grammars and coverage
+  (`REPORT.md`, `COVERAGE.md`, `INVENTORY.md`, the dashboard, `mapping.json`) use all the files, as
+  a description should. In-sample and held-out figures of the workflow differ by half a point.
 - **The benchmark is not the archive.** synid-bench spreads its files over many rare languages
   (hello-world programs, Rosetta Code). Rates per grammar often rest on fewer than 30 files; nothing
   here says how often a file drawn from Software Heritage parses.

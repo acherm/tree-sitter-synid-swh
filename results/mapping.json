@@ -6895,6 +6895,20 @@
     }
    ]
   },
+  "AMPL": {
+   "grammars": [
+    {
+     "lang": "native:ampl@loop",
+     "verdict": "good",
+     "measured": {
+      "own_files": 20,
+      "clean": 18,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0029
+     }
+    }
+   ]
+  },
   "AngelScript": {
    "grammars": [
     {
@@ -6905,6 +6919,20 @@
       "clean": 31,
       "within_1pct": 2,
       "false_accept_rate": 0.0085
+     }
+    }
+   ]
+  },
+  "ANTLR": {
+   "grammars": [
+    {
+     "lang": "native:antlr4@loop",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 23,
+      "clean": 12,
+      "within_1pct": 4,
+      "false_accept_rate": 0.0
      }
     }
    ]
@@ -6943,6 +6971,20 @@
       "clean": 11,
       "within_1pct": 11,
       "false_accept_rate": 0.0334
+     }
+    }
+   ]
+  },
+  "Arc": {
+   "grammars": [
+    {
+     "lang": "native:arc@loop",
+     "verdict": "good",
+     "measured": {
+      "own_files": 23,
+      "clean": 20,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0002
      }
     }
    ]
@@ -10562,6 +10604,16 @@
   "PLSQL": {
    "grammars": [
     {
+     "lang": "native:plsql@loop",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 28,
+      "clean": 15,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0038
+     }
+    },
+    {
      "lang": "native:tsql@pack-2.1.0",
      "verdict": "weak",
      "measured": {
@@ -12251,6 +12303,20 @@
       "clean": 23,
       "within_1pct": 9,
       "false_accept_rate": 0.1004
+     }
+    }
+   ]
+  },
+  "Visual Basic 6.0": {
+   "grammars": [
+    {
+     "lang": "native:vba@loop",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 14,
+      "clean": 1,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0015
      }
     }
    ]

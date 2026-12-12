@@ -1,0 +1,17 @@
+{
+  "grammars": [
+    {
+      "name": "ampl",
+      "camelcase": "Ampl",
+      "scope": "source.ampl",
+      "path": ".",
+      "file-types": ["mod", "ampl", "run", "dat"]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "AMPL / GNU MathProg grammar for tree-sitter",
+    "links": { "repository": "https://example.invalid/tree-sitter-ampl" }
+  }
+}

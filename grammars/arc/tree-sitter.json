@@ -1,0 +1,19 @@
+{
+  "grammars": [
+    {
+      "name": "arc",
+      "camelcase": "Arc",
+      "scope": "source.arc",
+      "path": ".",
+      "file-types": ["arc"]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Arc grammar for tree-sitter",
+    "authors": [{ "name": "anonymous" }],
+    "links": { "repository": "https://example.invalid/tree-sitter-arc" }
+  },
+  "bindings": { "c": true }
+}

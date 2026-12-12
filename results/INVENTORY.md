@@ -7,40 +7,40 @@
 | origin | grammars measured on every benchmark |
 |---|---:|
 | tree-sitter-language-pack 2.1.0 | 426 |
-| other repositories, built here | 11 |
+| other repositories, built here | 14 |
 | go-sitter-forest's catalogue, built here | 168 |
-| synthesized here | 1 |
-| **total** | **606** |
+| synthesized here | 3 |
+| **total** | **611** |
 
 One more (plain MUMPS) was built and set aside: it times out on half of the files. 3 harvested grammars have incomplete runs.
 
-The 606 measured grammars, by verdict:
+The 611 measured grammars, by verdict:
 
 | verdict | grammars | meaning |
 |---|---:|---|
-| good | 70 | parses its language, and at most 2 % of other files: a clean parse confirms |
+| good | 72 | parses its language, and at most 2 % of other files: a clean parse confirms |
 | candidates | 57 | parses its language, and more than 2 % of other files: tells candidates apart |
 | near | 41 | its language's files within 1 % of bytes in error |
-| weak | 80 | fails most of its language's files |
+| weak | 83 | fails most of its language's files |
 | permissive | 58 | parses at least half of all files: says nothing without a content check |
 | broken | 20 | hangs or crashes |
 | unmeasured | 280 | fewer than 3 files of its language in the benchmark |
 
 ## Languages
 
-Of GitHub Linguist's 836 languages, 342 have at least one measured grammar (40.9 %); 177 have one whose answer means something (good, candidates or near).
+Of GitHub Linguist's 836 languages, 346 have at least one measured grammar (41.4 %); 179 have one whose answer means something (good, candidates or near).
 
 | best grammar of the language | Linguist languages | all languages of the mapping |
 |---|---:|---:|
-| good | 72 | 74 |
+| good | 74 | 76 |
 | candidates | 63 | 71 |
 | near | 42 | 46 |
-| weak | 78 | 80 |
+| weak | 80 | 82 |
 | permissive | 31 | 33 |
 | broken | 4 | 5 |
 | unmeasured | 52 | 69 |
-| no grammar | 494 | — |
-| **total** | **836** | **378** with a grammar |
+| no grammar | 490 | — |
+| **total** | **836** | **382** with a grammar |
 Beyond Linguist, PL-ultimate-llm's taxonomy has 1,272 languages that claim a file extension; their status, ranked by files in Software Heritage, is in [COVERAGE.md](COVERAGE.md).
 
 ## File extensions
@@ -49,13 +49,13 @@ The mapping knows 2,030 extensions (PL-ultimate-llm's extension → language cla
 
 | extensions | count | share of the mapping's extensions | share of Software Heritage's files |
 |---|---:|---:|---:|
-| every candidate language has a usable grammar | 554 | 27.3 % | 31.1 % |
-| some candidate language has a usable grammar | 105 | 5.2 % | 30.5 % |
-| grammars, none usable (weak, permissive, broken, unmeasured) | 337 | 16.6 % | 10.3 % |
-| no grammar | 1,034 | 50.9 % | 15.4 % |
+| every candidate language has a usable grammar | 557 | 27.4 % | 31.1 % |
+| some candidate language has a usable grammar | 106 | 5.2 % | 30.7 % |
+| grammars, none usable (weak, permissive, broken, unmeasured) | 340 | 16.7 % | 10.3 % |
+| no grammar | 1,027 | 50.6 % | 15.2 % |
 | extensions the mapping does not know | — | — | 12.7 % |
 
-388 extensions have several candidate languages — where a parse can decide; 78 of them have a usable grammar for every candidate, 105 for some.
+388 extensions have several candidate languages — where a parse can decide; 78 of them have a usable grammar for every candidate, 106 for some.
 
 The largest extensions without a usable grammar: `.png` (1140 M), `.md` (961 M), `.jpg` (827 M), `.txt` (798 M), `.csv` (377 M), `.web` (328 M), `.meta` (283 M), `.pdf` (150 M), `.svg` (148 M), `.scss` (109 M), `.gz` (93 M), `.jpeg` (70 M), `.o` (67 M), `.bin` (66 M), `.po` (63 M).
 
