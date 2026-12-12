@@ -79,10 +79,11 @@ def main():
         exts.append({"e": e, "f": pop.get(e, 0), "k": k, "c": [[l, v] for l, v in zip(ls, vs)]})
     exts.sort(key=lambda x: -x["f"])
 
-    origin = collections.Counter("synthesized" if g == "golo" else "other repositories" if "@" in g else "pack" for g in stats)
+    origin = collections.Counter("synthesized" if g == "golo" else "catalogue" if g.endswith("@forest")
+                                 else "other repositories" if "@" in g else "pack" for g in stats)
     meta = {
         "date": datetime.date.today().isoformat(),
-        "grammars": {"measured": len(stats), "pending": len(harvested), **origin},
+        "grammars": {"measured": len(stats), "catalogue": 0, **origin},
         "verdicts": collections.Counter(s["verdict"] for s in stats.values()),
         "swh_total": total, "swh_known": sum(pop.values()),
     }
@@ -287,7 +288,7 @@ function render() {
   const m = D.meta;
   $("#lede").textContent = `What a tree-sitter grammar supports well, partly, or not at all, and what is at stake. ` +
     `${m.grammars.measured} grammars measured on synid-bench (${m.grammars.pack} from tree-sitter-language-pack, ` +
-    `${m.grammars["other repositories"]} from other repositories, ${m.grammars.synthesized} synthesized); ${m.grammars.pending} more are built and not yet measured. Snapshot of ${m.date}.`;
+    `${m.grammars.catalogue} harvested from a catalogue, ${m.grammars["other repositories"]} from other repositories, ${m.grammars.synthesized} synthesized). Snapshot of ${m.date}.`;
 
   // tiles
   const tiles = $("#tiles"); tiles.replaceChildren();

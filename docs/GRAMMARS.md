@@ -1,8 +1,8 @@
 # Grammars: what we have, where they come from
 
-**tl;dr** 609 grammars are built, 438 of them measured on every benchmark: the 426 of
-tree-sitter-language-pack 2.1.0, 11 built from other repositories, 1 synthesized here; 171 more come
-from go-sitter-forest's catalogue and are still being measured. Counts by verdict, language and
+**tl;dr** 606 grammars are measured on every benchmark: the 426 of tree-sitter-language-pack 2.1.0,
+168 harvested from go-sitter-forest's catalogue, 11 built from other repositories, 1 synthesized
+here. Counts by verdict, language and
 extension: [results/INVENTORY.md](../results/INVENTORY.md).
 
 ## The pack
@@ -41,7 +41,10 @@ go-sitter-forest's `grammars.json` lists 516 grammars with pinned revisions; 152
 by name. `bench/ts_harvest.py` fetched each at its revision and built those with a committed
 parser: 171 grammars ([results/harvested_grammars.txt](../results/harvested_grammars.txt); 12
 repositories could not be fetched, 12 have no committed parser — a `grammar.js` is never executed
-here). Their parses were still running at the time of this snapshot.
+here). 168 are measured on every benchmark; three (animationtxt, context, pdxinfo) loop on some
+files in a way the per-file alarm does not stop, and are left out. Most harvested grammars are for
+configuration formats and niche languages: they add 28 of Linguist's languages, and move the
+benchmark's indicators very little.
 
 ## Synthesized
 

@@ -6782,6 +6782,20 @@
   ]
  },
  "languages": {
+  "ABAP": {
+   "grammars": [
+    {
+     "lang": "native:abap@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 26,
+      "clean": 0,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0043
+     }
+    }
+   ]
+  },
   "ABNF": {
    "grammars": [
     {
@@ -7082,6 +7096,20 @@
     }
    ]
   },
+  "Bend": {
+   "grammars": [
+    {
+     "lang": "native:bend@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0034
+     }
+    }
+   ]
+  },
   "BibTeX": {
    "grammars": [
     {
@@ -7134,6 +7162,34 @@
       "clean": 2,
       "within_1pct": 0,
       "false_accept_rate": 0.573
+     }
+    }
+   ]
+  },
+  "Blueprint": {
+   "grammars": [
+    {
+     "lang": "native:blueprint@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
+  "BQN": {
+   "grammars": [
+    {
+     "lang": "native:bqn@forest",
+     "verdict": "good",
+     "measured": {
+      "own_files": 4,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0171
      }
     }
    ]
@@ -7218,6 +7274,20 @@
       "clean": 0,
       "within_1pct": 2,
       "false_accept_rate": 0.0054
+     }
+    }
+   ]
+  },
+  "CAP CDS": {
+   "grammars": [
+    {
+     "lang": "native:cds@forest",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0007
      }
     }
    ]
@@ -7636,6 +7706,20 @@
     }
    ]
   },
+  "DataWeave": {
+   "grammars": [
+    {
+     "lang": "native:dataweave@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 20,
+      "clean": 0,
+      "within_1pct": 3,
+      "false_accept_rate": 0.0227
+     }
+    }
+   ]
+  },
   "Debian Package Control File": {
    "grammars": [
     {
@@ -8020,6 +8104,20 @@
       "clean": 1,
       "within_1pct": 1,
       "false_accept_rate": 0.0005
+     }
+    }
+   ]
+  },
+  "Factor": {
+   "grammars": [
+    {
+     "lang": "native:factor@forest",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 25,
+      "clean": 22,
+      "within_1pct": 0,
+      "false_accept_rate": 0.6122
      }
     }
    ]
@@ -8949,6 +9047,20 @@
     }
    ]
   },
+  "Hy": {
+   "grammars": [
+    {
+     "lang": "native:hy@forest",
+     "verdict": "near",
+     "measured": {
+      "own_files": 30,
+      "clean": 16,
+      "within_1pct": 7,
+      "false_accept_rate": 0.4238
+     }
+    }
+   ]
+  },
   "IDL": {
    "grammars": [
     {
@@ -9001,6 +9113,20 @@
       "clean": 15,
       "within_1pct": 19,
       "false_accept_rate": 0.0106
+     }
+    }
+   ]
+  },
+  "Ink": {
+   "grammars": [
+    {
+     "lang": "native:ink@forest",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 6,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.3437
      }
     }
    ]
@@ -9061,6 +9187,20 @@
     }
    ]
   },
+  "Jasmin": {
+   "grammars": [
+    {
+     "lang": "native:jasmin@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 10,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0006
+     }
+    }
+   ]
+  },
   "Java": {
    "grammars": [
     {
@@ -9105,6 +9245,16 @@
   },
   "Jinja": {
    "grammars": [
+    {
+     "lang": "native:jinja@forest",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 8,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.7985
+     }
+    },
     {
      "lang": "native:htmldjango@pack-2.1.0",
      "verdict": "permissive",
@@ -9151,6 +9301,20 @@
       "clean": 48,
       "within_1pct": 2,
       "false_accept_rate": 0.0081
+     }
+    }
+   ]
+  },
+  "JSON with Comments": {
+   "grammars": [
+    {
+     "lang": "native:jsonc@forest",
+     "verdict": "good",
+     "measured": {
+      "own_files": 30,
+      "clean": 28,
+      "within_1pct": 2,
+      "false_accept_rate": 0.0083
      }
     }
    ]
@@ -9239,6 +9403,20 @@
     }
    ]
   },
+  "KerboScript": {
+   "grammars": [
+    {
+     "lang": "native:kos@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.061
+     }
+    }
+   ]
+  },
   "Koka": {
    "grammars": [
     {
@@ -9277,6 +9455,20 @@
       "clean": 0,
       "within_1pct": 0,
       "false_accept_rate": 0.0074
+     }
+    }
+   ]
+  },
+  "Latte": {
+   "grammars": [
+    {
+     "lang": "native:latte@forest",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.5435
      }
     }
    ]
@@ -9337,6 +9529,20 @@
     }
    ]
   },
+  "LilyPond": {
+   "grammars": [
+    {
+     "lang": "native:lilypond@forest",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.574
+     }
+    }
+   ]
+  },
   "Linker Script": {
    "grammars": [
     {
@@ -9371,6 +9577,20 @@
       "clean": 17,
       "within_1pct": 1,
       "false_accept_rate": 0.9751
+     }
+    }
+   ]
+  },
+  "Liquidsoap": {
+   "grammars": [
+    {
+     "lang": "native:liquidsoap@forest",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0659
      }
     }
    ]
@@ -9465,6 +9685,20 @@
       "clean": 52,
       "within_1pct": 21,
       "false_accept_rate": 0.0154
+     }
+    }
+   ]
+  },
+  "M3U": {
+   "grammars": [
+    {
+     "lang": "native:hlsplaylist@forest",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.8485
      }
     }
    ]
@@ -9615,6 +9849,20 @@
     }
    ]
   },
+  "mips": {
+   "grammars": [
+    {
+     "lang": "native:mips@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.058
+     }
+    }
+   ]
+  },
   "Mirah": {
    "grammars": [
     {
@@ -9709,6 +9957,34 @@
       "clean": 0,
       "within_1pct": 0,
       "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Mustache": {
+   "grammars": [
+    {
+     "lang": "native:mustache@forest",
+     "verdict": "permissive",
+     "measured": {
+      "own_files": 4,
+      "clean": 4,
+      "within_1pct": 0,
+      "false_accept_rate": 0.9112
+     }
+    }
+   ]
+  },
+  "mxml": {
+   "grammars": [
+    {
+     "lang": "native:mxml@forest",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.4219
      }
     }
    ]
@@ -9853,6 +10129,20 @@
     }
    ]
   },
+  "Nu": {
+   "grammars": [
+    {
+     "lang": "native:nu@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.1271
+     }
+    }
+   ]
+  },
   "Nushell": {
    "grammars": [
     {
@@ -9919,6 +10209,20 @@
       "clean": 44,
       "within_1pct": 0,
       "false_accept_rate": 0.3173
+     }
+    }
+   ]
+  },
+  "ObjDump": {
+   "grammars": [
+    {
+     "lang": "native:objdump@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0001
      }
     }
    ]
@@ -10127,6 +10431,20 @@
     }
    ]
   },
+  "Pact": {
+   "grammars": [
+    {
+     "lang": "native:pact@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0742
+     }
+    }
+   ]
+  },
   "Pascal": {
    "grammars": [
     {
@@ -10166,6 +10484,20 @@
       "clean": 45,
       "within_1pct": 1,
       "false_accept_rate": 0.9703
+     }
+    }
+   ]
+  },
+  "Pic": {
+   "grammars": [
+    {
+     "lang": "native:pic@forest",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0263
      }
     }
    ]
@@ -10491,6 +10823,16 @@
      }
     },
     {
+     "lang": "native:sage@forest",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0381
+     }
+    },
+    {
      "lang": "native:python_orchard@pack-2.1.0",
      "verdict": "candidates",
      "measured": {
@@ -10512,6 +10854,20 @@
       "clean": 23,
       "within_1pct": 0,
       "false_accept_rate": 0.0001
+     }
+    }
+   ]
+  },
+  "QuakeC": {
+   "grammars": [
+    {
+     "lang": "native:quakec@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 3,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0015
      }
     }
    ]
@@ -10701,6 +11057,16 @@
   "Robots Exclusion Rules": {
    "grammars": [
     {
+     "lang": "native:robots@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0005
+     }
+    },
+    {
      "lang": "native:robots_txt@pack-2.1.0",
      "verdict": "unmeasured",
      "measured": {
@@ -10830,6 +11196,16 @@
       "clean": 12,
       "within_1pct": 0,
       "false_accept_rate": 0.0322
+     }
+    },
+    {
+     "lang": "native:sage@forest",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0381
      }
     },
     {
@@ -11064,6 +11440,20 @@
     }
    ]
   },
+  "Soong": {
+   "grammars": [
+    {
+     "lang": "native:bp@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 0,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0012
+     }
+    }
+   ]
+  },
   "SourcePawn": {
    "grammars": [
     {
@@ -11209,6 +11599,16 @@
      }
     },
     {
+     "lang": "native:sage@forest",
+     "verdict": "candidates",
+     "measured": {
+      "own_files": 3,
+      "clean": 3,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0381
+     }
+    },
+    {
      "lang": "native:python_orchard@pack-2.1.0",
      "verdict": "candidates",
      "measured": {
@@ -11230,6 +11630,34 @@
       "clean": 6,
       "within_1pct": 3,
       "false_accept_rate": 0.0215
+     }
+    }
+   ]
+  },
+  "SuperCollider": {
+   "grammars": [
+    {
+     "lang": "native:supercollider@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 30,
+      "clean": 8,
+      "within_1pct": 6,
+      "false_accept_rate": 0.0043
+     }
+    }
+   ]
+  },
+  "SurrealQL": {
+   "grammars": [
+    {
+     "lang": "native:surrealql@forest",
+     "verdict": "broken",
+     "measured": {
+      "own_files": 3,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0173
      }
     }
    ]
@@ -11318,6 +11746,20 @@
     }
    ]
   },
+  "Talon": {
+   "grammars": [
+    {
+     "lang": "native:talon@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 2,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0013
+     }
+    }
+   ]
+  },
   "Tape": {
    "grammars": [
     {
@@ -11370,6 +11812,20 @@
       "clean": 1,
       "within_1pct": 0,
       "false_accept_rate": 0.0177
+     }
+    }
+   ]
+  },
+  "Terra": {
+   "grammars": [
+    {
+     "lang": "native:terra@forest",
+     "verdict": "weak",
+     "measured": {
+      "own_files": 11,
+      "clean": 6,
+      "within_1pct": 1,
+      "false_accept_rate": 0.0252
      }
     }
    ]
@@ -11608,6 +12064,34 @@
     }
    ]
   },
+  "uiua": {
+   "grammars": [
+    {
+     "lang": "native:uiua@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 2,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.145
+     }
+    }
+   ]
+  },
+  "usd": {
+   "grammars": [
+    {
+     "lang": "native:usd@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 1,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0111
+     }
+    }
+   ]
+  },
   "Uxntal": {
    "grammars": [
     {
@@ -11742,6 +12226,16 @@
       "clean": 1,
       "within_1pct": 0,
       "false_accept_rate": 0.0689
+     }
+    },
+    {
+     "lang": "native:help@forest",
+     "verdict": "unmeasured",
+     "measured": {
+      "own_files": 1,
+      "clean": 0,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0
      }
     }
    ]
@@ -11990,6 +12484,20 @@
       "clean": 2,
       "within_1pct": 0,
       "false_accept_rate": 0.0
+     }
+    }
+   ]
+  },
+  "Zeek": {
+   "grammars": [
+    {
+     "lang": "native:zeek@forest",
+     "verdict": "good",
+     "measured": {
+      "own_files": 5,
+      "clean": 5,
+      "within_1pct": 0,
+      "false_accept_rate": 0.0048
      }
     }
    ]

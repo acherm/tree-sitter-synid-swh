@@ -16,11 +16,12 @@ We ran every grammar we could get on the 13,043 labelled files of synid-bench (1
 
 | | |
 |---|---|
-| **Grammars** | **609** built: 426 from tree-sitter-language-pack, 11 from other repositories, 1 synthesized, 171 harvested from a catalogue. **438** are measured on every benchmark (the harvested ones are in progress). |
-| **Of those 438** | 66 good · 53 tell candidates apart · 40 near · 69 weak · 43 accept almost anything · 8 hang or crash · 159 not measurable (too few files) |
-| **Languages** | Of GitHub Linguist's 836 languages, **314** have a grammar and **172** have one whose answer means something. |
-| **File extensions** | Of the 2,030 extensions of the mapping, **650** have a usable grammar for at least one candidate language (549 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
+| **Grammars** | **606** measured on every benchmark: 426 from tree-sitter-language-pack, 168 harvested from a catalogue, 11 from other repositories, 1 synthesized. |
+| **Their verdicts** | 70 good · 57 tell candidates apart · 41 near · 80 weak · 58 accept almost anything · 20 hang or crash · 280 not measurable (too few files) |
+| **Languages** | Of GitHub Linguist's 836 languages, **342** have a grammar and **179** have one whose answer means something. |
+| **File extensions** | Of the 2,030 extensions of the mapping, **660** have a usable grammar for at least one candidate language (560 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
 | **Ambiguous extensions** | 388 extensions have several candidate languages; 183 of them have a usable grammar for some or all candidates. |
+| **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt: right on **74.3 %** of the benchmark with an LLM call for 31 % of files (Jev alone, a call per file: 73.3 %; Synid alone: 55.4 %). |
 
 **[Dashboard](docs/dashboard.html)** (one self-contained HTML page: download and open it): every
 language and extension, covered, partly covered or missing, ranked by the files at stake.
@@ -31,8 +32,10 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
 
 ## What we found
 
-1. **A clean parse alone is not near ground truth.** A file parses cleanly under 51 grammars at the
-   median; 43 grammars accept more than half of all files (Markdown, PHP, templates, CSV…).
+1. **A clean parse alone is not near ground truth.** A file parses cleanly under 65 grammars at the
+   median; 58 grammars accept more than half of all files (Markdown, PHP, templates, CSV…). Asking
+   for some structure in the tree (at least 5 kinds of nodes) removes 71 % of the wrong parses and
+   keeps 94.5 % of the right ones.
 2. **As a check on a candidate answer, it is strong.** When Synid names a language and that
    language's strict grammar parses the file cleanly, Synid is right 98.6 % of the time; when the
    grammar leaves errors, 53.7 %.
@@ -42,7 +45,7 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
    see [Limits](docs/LIMITS.md).
 4. **Failure is not conclusive.** Half of the files are in a language without a grammar, and a
    quarter of the others fail their own grammar (C: 52 of 92 files clean).
-5. **Grammars hang and crash.** 177 of 438 timed out, hung or crashed at least once; the packaged
+5. **Grammars hang and crash.** 267 of 606 timed out, hung or crashed at least once; the packaged
    COBOL grammar never returned on 242 files. Scale needs timeouts and isolation.
 6. **Existing grammars outside the pack help, unevenly.** RPGLE went from no grammar to 391 of 765
    files parsed cleanly; Mercury and plain MUMPS stay unusable.
@@ -52,6 +55,8 @@ grammars → verdict: [results/mapping.json](results/mapping.json).
    C++, C, CSS) weigh far more files than the hundreds of languages without any grammar.
 
 Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev) ·
+[PIPELINE.md](results/PIPELINE.md) (the workflow, its cost, its losses by cause) ·
+[CONTENT.md](results/CONTENT.md) (what a clean tree contains) ·
 [LEVERS.md](results/LEVERS.md) (a weight per grammar; graded error ratio) ·
 [TS_CLASSIFIER.md](results/TS_CLASSIFIER.md) (the `check` command on the benchmark).
 
@@ -59,10 +64,12 @@ Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev
 
 | | tl;dr |
 |---|---|
-| [Grammars](docs/GRAMMARS.md) | Where the 609 grammars come from; the 11 from other repositories, measured one by one; 53 more repositories found and not yet tested. |
+| [Grammars](docs/GRAMMARS.md) | Where the 606 grammars come from; the 11 from other repositories, measured one by one; 53 more repositories found and not yet tested. |
 | [Changes to ts_classifier](docs/TS_CLASSIFIER.md) | Native grammars in the registry, a `survey` command and a `check` command driven by the mapping. On a private fork, as ts_classifier is not public. |
 | [Replay](docs/REPLAY.md) | Every analysis replays in minutes from the packed parses, without any benchmark file. Parsing again needs the files: three benchmarks come with synid-bench, the others are fetched. |
 | [Limits](docs/LIMITS.md) | A benchmark, not the archive; in-sample verdicts; names matched by name; few files per language. |
+| [Workflow](docs/WORKFLOW.md) | Who decides a file's language, case by case: the extension's candidates, Synid, tree-sitter, an LLM on doubt. What each step is worth, what it costs, and where the losses are. |
+| [Self-improving pipeline](docs/SELF_IMPROVEMENT.md) | A loop — measure, diagnose, propose, test, decide, release — in which agents change one component at a time and a held-out half of the benchmark decides. A design, not yet built. |
 | [Open questions](docs/OPEN_QUESTIONS.md) | The head grammars, a content check for permissive grammars, hang protection, synthesis on harder languages, a held-out evaluation on real repositories. |
 
 ## Layout

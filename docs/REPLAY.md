@@ -12,9 +12,10 @@ export SYNID_BENCH=/path/to/synid-bench PY=.venv/bin/python   # or paths.local.j
 
 ### 1. Revisit the analyses — no benchmark file, no parsing (minutes)
 
-`results/parses/` holds the outcome of all 5.7 million parses in a compact form (2.7 MB; what is
+`results/parses/` holds the outcome of all 7.9 million parses in a compact form (4.3 MB; what is
 kept and what is not: `bench/ts_parses.py`). Checked on a fresh clone of synid-bench without the
-contents of eight benchmarks: the three reports and the coverage table come out identical.
+contents of eight benchmarks: the reports, the coverage table and the inventory come out identical
+(two medians of `CONTENT.md` differ by rounding).
 
 ```bash
 $PY bench/ts_parses.py unpack             # → out/<bench>/<grammar>.jsonl, out/sizes.json
@@ -23,6 +24,8 @@ $PY bench/ts_levers.py                    # → out/LEVERS.md
 export PL_ULTIMATE_LLM=/path/to/PL-ultimate-llm   # https://github.com/acherm/PL-ultimate-llm
 $PY bench/ts_coverage.py                  # → out/COVERAGE.md, COVERAGE.csv, grammar_stats.json
 $PY bench/ts_inventory.py                 # → out/INVENTORY.md
+$PY bench/ts_content.py                   # → out/CONTENT.md   (what clean trees contain)
+$PY bench/ts_pipeline.py                  # → out/PIPELINE.md  (the workflow, its cost, its losses by cause)
 $PY bench/ts_dashboard.py                 # → out/dashboard.html (--record "note": add a row to its Evolution table)
 ```
 

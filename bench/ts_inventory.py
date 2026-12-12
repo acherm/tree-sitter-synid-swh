@@ -19,7 +19,8 @@ WHAT = {"good": "parses its language, and at most 2 % of other files: a clean pa
 
 
 def origin(g):
-    return "synthesized here" if g == "golo" else "other repositories, built here" if "@" in g else "tree-sitter-language-pack 2.1.0"
+    return ("synthesized here" if g == "golo" else "go-sitter-forest's catalogue, built here" if g.endswith("@forest")
+            else "other repositories, built here" if "@" in g else "tree-sitter-language-pack 2.1.0")
 
 
 def main():
@@ -35,12 +36,13 @@ def main():
 
     w("## Grammars\n")
     by = collections.Counter(origin(g) for g in stats)
-    w("| origin | grammars | measured on every benchmark |\n|---|---:|---|")
-    for o in ("tree-sitter-language-pack 2.1.0", "other repositories, built here", "synthesized here"):
-        w(f"| {o} | {by[o]} | yes |")
-    w(f"| go-sitter-forest's catalogue, built here | {len(harvested)} | not yet (parses in progress) |")
-    w(f"| **total** | **{len(stats) + len(harvested)}** | {len(stats)} |")
-    w("\nOne more (plain MUMPS) was built and set aside: it times out on half of the files.\n")
+    pending = [h for h in harvested if h + "@forest" not in stats]
+    w("| origin | grammars measured on every benchmark |\n|---|---:|")
+    for o in ("tree-sitter-language-pack 2.1.0", "other repositories, built here", "go-sitter-forest's catalogue, built here", "synthesized here"):
+        w(f"| {o} | {by[o]} |")
+    w(f"| **total** | **{len(stats)}** |")
+    w("\nOne more (plain MUMPS) was built and set aside: it times out on half of the files."
+      + (f" {len(pending)} harvested grammars have incomplete runs." if pending else "") + "\n")
     w(f"The {len(stats)} measured grammars, by verdict:\n")
     v = collections.Counter(s["verdict"] for s in stats.values())
     w("| verdict | grammars | meaning |\n|---|---:|---|")
@@ -66,10 +68,6 @@ def main():
         w(f"| {k} | {c1[k]} | {c2[k]} |")
     w(f"| no grammar | {c1[None]} | — |")
     w(f"| **total** | **{len(ling)}** | **{len(langs)}** with a grammar |")
-    hk = {h: keys([h]) for h in harvested}
-    new = sorted({n for n in ling if not find(n) and any(hk[h] & keys([n]) for h in harvested)})
-    w(f"\nBy name, the harvested grammars would add {len(new)} of Linguist's languages once measured"
-      + (": " + ", ".join(new[:40]) + ("…" if len(new) > 40 else "") if new else "") + ".\n")
     rows = list(csv.DictReader(open(OUT / "COVERAGE.csv")))
     w(f"Beyond Linguist, PL-ultimate-llm's taxonomy has {len(rows):,} languages that claim a file extension; "
       "their status, ranked by files in Software Heritage, is in [COVERAGE.md](COVERAGE.md).\n")

@@ -10,5 +10,17 @@
   "partial_files": 51.1,
   "missing": 391,
   "missing_files": 3.0
+ },
+ {
+  "date": "2026-12-12",
+  "note": "171 grammars harvested from a catalogue; content check",
+  "grammars": 606,
+  "languages": 620,
+  "covered": 99,
+  "covered_files": 45.9,
+  "partial": 155,
+  "partial_files": 51.2,
+  "missing": 366,
+  "missing_files": 2.9
  }
 ]
