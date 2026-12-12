@@ -7,6 +7,7 @@
  "verdict_override": {
   "plsql@loop": "rejected",
   "antlr4@loop": "rejected",
-  "vba@loop": "rejected"
+  "vba@loop": "rejected",
+  "raku@loop": "rejected"
  }
 }

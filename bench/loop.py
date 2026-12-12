@@ -2,7 +2,9 @@
 """The self-improving loop (docs/SELF_IMPROVEMENT.md), first version.
 
     loop.py status                         indicators per split, and the queue of targets (development half)
-    loop.py auto [--rounds N] [--harvest N] run the automatic agents until none of their proposals is accepted
+    loop.py plan                           the targets ranked by expected gain per effort → results/LOOP_PLAN.md
+    loop.py auto [--budget E] [--orders K] the pipeline's settings, then the plan's targets by priority within a budget
+                                           of effort; writes work orders for the K best grammars to synthesize
     loop.py order "<language>"             prepare a work order for a grammar agent (a person or an LLM)
     loop.py try grammar <symbol> <dir> --language "<language>" [--generate]
                                            build that grammar, parse the benchmark with it, accept or reject it
@@ -235,12 +237,14 @@ def try_grammar(agent, name, directory, language, policy, before, generate=False
     return True, policy, ind
 
 
-def harvest_agent(policy, before, recs, limit):
+def harvest_agent(policy, before, recs, limit, only=None):
     repos, done = known_repositories(), 0
     tried = {json.loads(l)["proposal"] for l in open(LOG)} if LOG.exists() else set()
     for lang, n in language_queue(recs, ("no grammar",)).most_common():
         if done >= limit:
             break
+        if only and lang != only:
+            continue
         url = next((u for k, u in repos.items() if keys([k]) & keys([lang])), None)
         if not url or any(f"for {lang}" in t and "grammar " in t for t in tried):
             continue
@@ -264,51 +268,193 @@ def harvest_agent(policy, before, recs, limit):
     return policy, before
 
 
+# ── planning: what to try first ────────────────────────────────────────────────────────────────────
+# effort of one attempt, in rough units (1 ≈ seconds of compute and a glance by an expert; 5 ≈ a quarter of an
+# hour of an LLM agent; 8 ≈ a change in a tool we do not own)
+EFFORT = {"policy": 0.2, "mapping": 1, "harvest": 2, "query": 3, "synthesize": 5, "repair": 5, "synid": 8}
+AGENT_OF = {"policy": "policy", "mapping": "mapping", "harvest": "harvest", "synthesize": "grammar", "repair": "grammar"}
+
+
+def success_rates():
+    """how often each kind of action has been accepted so far (pending counts half), smoothed: the loop's memory
+    of what pays"""
+    rows = [json.loads(l) for l in open(LOG)] if LOG.exists() else []
+    last = {(r["agent"], r["proposal"]): r["decision"] for r in rows if r["agent"] != "loop"}
+    n, ok = collections.Counter(), collections.Counter()
+    for (agent, _), d in last.items():
+        n[agent] += 1
+        ok[agent] += {"accepted": 1, "pending": 0.5}.get(d, 0)
+    return {a: (ok[AGENT_OF.get(a, a)] + 1) / (n[AGENT_OF.get(a, a)] + 2) for a in EFFORT}, last
+
+
+def plan(policy=None):
+    """every target the development half points to, with what it costs today (an upper bound of the gain), what
+    is reachable when that can be simulated, the effort of an attempt, and a priority: expected gain per effort"""
+    policy = policy or tp.policy_file()
+    recs, ind = measure(policy)
+    n, u0 = ind["dev"]["n"], utility(ind["dev"])
+    dev = [r for r in recs if r["split"] == "dev" and r["cause"]]
+    rates, tried = success_rates()
+    repos = known_repositories()
+    stake = lambda rs: 100 * (sum(not r["right"] for r in rs) + LAMBDA * sum(r["step"] == "llm" for r in rs)) / n
+    gain = lambda p: 100 * (utility(measure(p)[1]["dev"]) - u0)
+    targets = []
+
+    def add(target, action, rs, reachable=None, note="", **extra):
+        up = stake(rs)
+        g = up if reachable is None else reachable
+        targets.append({"target": target, "action": action, "files": len(rs), "wrong": sum(not r["right"] for r in rs),
+                        "llm": sum(r["step"] == "llm" for r in rs), "upper": round(up, 3),
+                        "reachable": None if reachable is None else round(reachable, 3), "effort": EFFORT[action],
+                        "rate": round(rates[action], 2), "priority": round(max(g, 0) * rates[action] / EFFORT[action], 4), "note": note,
+                        **extra})
+
+    # a grammar per language: what a perfect one would bring is simulated
+    by_lang = collections.defaultdict(list)
+    for r in dev:
+        if r["cause"] in ("no grammar", "own errors") and r["label"] != "Text":
+            by_lang[r["label"]].append(r)
+    for lang, rs in by_lang.items():
+        url = next((u for k, u in repos.items() if keys([k]) & keys([lang])), None)
+        has = sum(r["cause"] == "own errors" for r in rs) > len(rs) / 2
+        past = [d for (a, pr), d in tried.items() if pr.endswith(f"for {lang}")]
+        if "accepted" in past:
+            continue
+        action = "repair" if has else "harvest" if url and not past else "synthesize"
+        note = ("a grammar exists and fails on these files" if has else (url or "").replace("https://", "") if action == "harvest"
+                else "a repository was tried and rejected" if past else "no grammar known")
+        add(lang, action, rs, gain({**policy, "oracle": [lang]}), note, url=url)
+    # the mapping, per extension: only an upper bound (the LLM's answers are stored, so a better list of
+    # candidates cannot show its effect)
+    by_ext = collections.defaultdict(list)
+    for r in dev:
+        if r["cause"] in ("no candidate", "mapping misses") and r["ext"] and r["label"] != "Text":
+            by_ext[r["ext"]].append(r)
+    for ext, rs in by_ext.items():
+        if len(rs) < 2:
+            continue
+        labels = [l for l, k in collections.Counter(r["label"] for r in rs).items() if k >= 2]
+        labels = [l for l in labels if not any(pr == f"{ext} may be {l}" for (_, pr) in tried)]
+        if labels:
+            add(ext, "mapping", rs, None, "may be " + ", ".join(labels[:4]) + "; gain not measurable without new LLM answers", labels=labels)
+    by_ext = collections.defaultdict(list)
+    for r in dev:
+        if r["cause"] == "several parse":
+            by_ext[r["ext"]].append(r)
+    for ext, rs in by_ext.items():
+        add(ext or "(no extension)", "query", rs, None, "several candidates parse: a query to tell them apart")
+    by_ext = collections.defaultdict(list)
+    for r in dev:
+        if r["cause"] == "synid kept":
+            by_ext[r["ext"] or "(no extension)"].append(r)
+    for ext, rs in by_ext.items():
+        if len(rs) >= 3:
+            add(ext, "synid", rs, None, "Synid's wrong answer is kept; labels: " + ", ".join(sorted({r["label"] for r in rs})[:4]))
+    targets.sort(key=lambda t: -t["priority"])
+    # areas: what each component could bring at most, all its targets together
+    langs = [t["target"] for t in targets if t["action"] in ("harvest", "synthesize", "repair")]
+    areas = [("Grammars: a perfect grammar for every language in the queue", gain({**policy, "oracle": langs}), len(langs), "simulated"),
+             ("Mapping: extensions it does not know, or lacks the language for", stake([r for r in dev if r["cause"] in ("no candidate", "mapping misses") and r["ext"]]),
+              sum(t["action"] == "mapping" for t in targets), "upper bound: needs new LLM answers to measure"),
+             ("… of which the extensions where a language comes back at least twice", sum(t["upper"] for t in targets if t["action"] == "mapping"),
+              sum(t["action"] == "mapping" for t in targets), "upper bound"),
+             ("No file name or extension: only the content can tell", stake([r for r in dev if r["cause"] == "no candidate" and not r["ext"]]), 0,
+              "upper bound: the LLM, Synid, context"),
+             ("Synid: wrong answers that are kept", stake([r for r in dev if r["cause"] == "synid kept"]),
+              sum(t["action"] == "synid" for t in targets), "upper bound"),
+             ("Queries: several candidates parse, or a wrong one does", stake([r for r in dev if r["cause"] in ("several parse", "loose parse")]),
+              sum(t["action"] == "query" for t in targets), "upper bound"),
+             ("LLM step: a perfect LLM on the files sent to it", 100 * sum(r["step"] == "llm" and not r["right"] for r in recs if r["split"] == "dev") / n,
+              0, "upper bound")]
+    return targets, areas, ind, rates
+
+
+def cmd_plan():
+    targets, areas, ind, rates = plan()
+    R = ["# The loop's plan: what to try first\n",
+         f"*From the development half ({ind['dev']['n']:,} files), by `bench/loop.py plan`. Gains are in points of utility "
+         f"(right − {LAMBDA} × sent to the LLM; today {100 * utility(ind['dev']):.2f}). **Upper bound**: what the target costs today, "
+         "its files still wrong plus the LLM calls it causes. **Reachable**: the gain if the target were solved perfectly, when that "
+         "can be simulated (a perfect grammar for a language). **Priority**: reachable (else upper bound) × how often that kind of "
+         "action has been accepted so far ÷ the effort of one attempt.*\n",
+         "## Areas\n", "| area | gain at most | targets | |", "|---|---:|---:|---|"]
+    main = sorted((a for a in areas if not a[0].startswith("…")), key=lambda a: -a[1])
+    for name, g, k, how in main:
+        R.append(f"| {name} | {g:+.2f} | {k or ''} | {how} |")
+        if name.startswith("Mapping"):
+            for sub in (a for a in areas if a[0].startswith("…")):
+                R.append(f"| {sub[0]} | {sub[1]:+.2f} | | {sub[3]} |")
+    R += ["\n## Kinds of action\n", "| action | effort of one attempt | accepted so far (smoothed) |", "|---|---:|---:|"]
+    what = {"policy": "a setting of the pipeline", "mapping": "an entry of the mapping (an expert checks it)",
+            "harvest": "build a grammar from a known repository", "query": "a query that tells candidates apart (no agent yet)",
+            "synthesize": "an LLM agent writes a grammar", "repair": "an LLM agent repairs a grammar (no agent yet)",
+            "synid": "a change in Synid (reported to its maintainers)"}
+    for a, e in EFFORT.items():
+        R.append(f"| {a}: {what[a]} | {e} | {100 * rates[a]:.0f} % |")
+    low = [t for t in targets if t["effort"] <= 2][:15]
+    cols = ("| target | action | files | still wrong | LLM calls | upper bound | reachable | priority | note |\n"
+            "|---|---|---:|---:|---:|---:|---:|---:|---|")
+    row = lambda t: (f"| {t['target']} | {t['action']} | {t['files']} | {t['wrong']} | {t['llm']} | {t['upper']:.2f} | "
+                     f"{'' if t['reachable'] is None else format(t['reachable'], '+.2f')} | {t['priority']:.3f} | {t['note']} |")
+    R += ["\n## Low-hanging fruits: an attempt costs little\n", cols] + [row(t) for t in low]
+    R += ["\n## Every target, by priority (the first 40)\n", cols] + [row(t) for t in targets[:40]]
+    R.append(f"\n{len(targets)} targets in all.")
+    (paths.RESULTS / "LOOP_PLAN.md").write_text("\n".join(R) + "\n")
+    print("\n".join(R))
+    return targets
+
+
 # ── commands ────────────────────────────────────────────────────────────────────────────────────────
 def cmd_auto():
-    rounds = int(sys.argv[sys.argv.index("--rounds") + 1]) if "--rounds" in sys.argv else 6
-    n_harvest = int(sys.argv[sys.argv.index("--harvest") + 1]) if "--harvest" in sys.argv else 0
+    """the cheapest first: the pipeline's settings, then the plan's targets by priority, within a budget of effort"""
+    arg = lambda name, d: type(d)(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else d
+    budget, max_orders = arg("--budget", 20.0), arg("--orders", 3)
     policy = tp.policy_file()
     recs, before = measure(policy)
     start = before
     log({"agent": "loop", "proposal": "start", "decision": "", "test": show(before["test"]), "dev": {"before": show(before["dev"])},
          "validation": {"before": show(before["validation"])}})
     print("start", {s: show(before[s]) for s in tp.SPLITS}, flush=True)
-    seen = set()  # a proposal is judged once in a run, unless something was accepted since
-    for rnd in range(1, rounds + 1):
-        print(f"round {rnd}", flush=True)
-        accepted = 0
-        for what, p, ind, detail, expert in policy_agent(policy, before):
-            if what in seen:
-                continue
-            seen.add(what)
+    _, tried = success_rates()
+    for what, p, ind, detail, expert in policy_agent(policy, before):
+        if ("policy", what) not in tried:
             ok, _ = judge("policy", what, before, ind, detail, expert)
             if ok:
-                policy, before, accepted = p, ind, accepted + 1
-        recs, _ = measure(policy)
-        for what, p, _, detail, expert in mapping_agent(policy, before, recs):
-            if what in seen:
-                continue
-            seen.add(what)
-            ext, lang = what.split(" may be ")
-            p = {**policy, "extensions": {**policy["extensions"], ext: policy["extensions"].get(ext, []) + [lang]}}
-            _, ind = measure(p)  # measured again on top of what this round has already accepted
-            ok, _ = judge("mapping", what, before, ind, detail, expert)
-            if ok:
-                policy, before, accepted = p, ind, accepted + 1
-        save(policy)
-        if n_harvest and rnd == 1:
+                policy, before = p, ind
+    targets, _, _, _ = plan(policy)
+    spent, orders, waiting = 0.0, [], collections.Counter()
+    for t in targets:
+        if spent + t["effort"] > budget:
+            continue
+        if t["action"] == "mapping":
+            spent += t["effort"]
+            for lang in t["labels"]:
+                ext = t["target"]
+                p = {**policy, "extensions": {**policy["extensions"], ext: policy["extensions"].get(ext, []) + [lang]}}
+                _, ind = measure(p)
+                ok, _ = judge("mapping", f"{ext} may be {lang}", before, ind, {"development files": t["files"]}, True)
+                if ok:
+                    policy, before = p, ind
+        elif t["action"] == "harvest":
+            spent += t["effort"]
             recs, _ = measure(policy)
-            policy, before = harvest_agent(policy, before, recs, n_harvest)
-            save(policy)
-        if not accepted:
-            break
+            policy, before = harvest_agent(policy, before, recs, 1, only=t["target"])
+        elif t["action"] == "synthesize" and len(orders) < max_orders:
+            orders.append((t["target"], cmd_order(t["target"])))
+        else:
+            waiting[t["action"]] += 1
+        save(policy)
     _, end = measure(policy)
     log({"agent": "loop", "proposal": "end", "decision": "", "test": show(end["test"]), "dev": {"after": show(end["dev"])},
          "validation": {"after": show(end["validation"])}})
     print("end  ", {s: show(end[s]) for s in tp.SPLITS})
-    print("test quarter (reported only):", show(start["test"]), "→", show(end["test"]))
+    print(f"effort spent: {spent:.0f} of {budget:.0f}; test quarter (reported only):", show(start["test"]), "→", show(end["test"]))
+    if orders:
+        print("work orders written for a grammar agent:", ", ".join(f"{l} ({d})" for l, d in orders))
+    if waiting:
+        print("targets left for want of an agent or of budget:", dict(waiting))
     cmd_report()
+    cmd_plan()
 
 
 def cmd_status():
@@ -417,6 +563,8 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "status":
         cmd_status()
+    elif cmd == "plan":
+        cmd_plan()
     elif cmd == "auto":
         cmd_auto()
     elif cmd == "order":

@@ -150,6 +150,15 @@ flowchart LR
                    f"files sent to the LLM {a0['llm']} % → {100 * a1['llm'] / n:.1f} %."]
     gen["loop"] = "\n".join(lp)
 
+    planp = paths.RESULTS / "LOOP_PLAN.md"
+    if planp.exists():  # the areas, and the first low-hanging fruits, from the loop's plan
+        t = planp.read_text()
+        areas = t[t.index("## Areas"):t.index("## Kinds of action")].split("\n", 2)[2].strip()
+        low = t[t.index("## Low-hanging fruits"):t.index("## Every target")].split("\n", 2)[2].strip().split("\n")
+        gen["plan"] = areas + "\n\nThe first low-hanging fruits (an attempt costs little):\n\n" + "\n".join(low[:10])
+    else:
+        gen["plan"] = ""
+
     for name in ("WORKFLOW.md", "SELF_IMPROVEMENT.md"):
         path = paths.ROOT / "docs" / name
         s = path.read_text()

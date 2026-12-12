@@ -156,13 +156,13 @@ rather than hundreds; hangs are the risk, not the average. Synid's cost was not 
 <!-- gen:loop -->
 The loop proposes on the development half, decides on the validation quarter, and reports on the test quarter. Its target is one number, the utility: the share of files labelled rightly minus 0.1 × the share sent to the LLM (a point of accuracy is worth 10 points of LLM calls; a setting). A change to the pipeline is accepted if the utility rises on both; a grammar, if on the validation quarter it parses at least 70 % of its language's files and at most 2 % of the others, and the utility does not fall. A gain that the validation quarter has no file to confirm is left pending, for an expert.
 
-So far: 87 proposals ([results/LOOP.md](../results/LOOP.md)).
+So far: 107 proposals ([results/LOOP.md](../results/LOOP.md)).
 
 | agent | accepted | pending | rejected |
 |---|---:|---:|---:|
 | grammar | 2 | 0 | 0 |
-| harvest | 0 | 0 | 3 |
-| mapping | 1 | 7 | 73 |
+| harvest | 0 | 0 | 4 |
+| mapping | 1 | 8 | 91 |
 | policy | 0 | 0 | 1 |
 
 Accepted: .fsf may be XML; grammar ampl@loop for AMPL; grammar arc@loop for Arc.
@@ -170,13 +170,74 @@ Accepted: .fsf may be XML; grammar ampl@loop for AMPL; grammar arc@loop for Arc.
 On the test quarter, from the loop's first start to now: right 78.4 % → 78.9 %, files sent to the LLM 34.36 % → 33.5 %.
 <!-- /gen -->
 
+## Prioritising: low-hanging fruits first
+
+Before acting, the loop plans (`bench/loop.py plan`, [results/LOOP_PLAN.md](../results/LOOP_PLAN.md)).
+For every target the development half points to — a language without a working grammar, an
+extension the mapping does not know, a pair of candidates that both parse, an answer of Synid's
+that nothing questions — it estimates:
+
+- **what the target costs today**: its files still wrong, plus the LLM calls it causes — an upper
+  bound of the gain;
+- **what is reachable**, when that can be simulated: the pipeline is re-run as if the language had
+  a perfect grammar;
+- **the effort of one attempt**: seconds for a setting or a mapping entry, minutes to build a
+  grammar from a repository, a quarter of an hour of an LLM agent to write one, a request to
+  another team for Synid;
+- **how often that kind of action has been accepted so far** — the loop's memory of what pays.
+
+Priority is expected gain per effort. `auto` then works through the targets in that order within
+a budget of effort, and writes work orders for the best grammars to synthesize.
+
+By area, in points of utility on the development half:
+
+<!-- gen:plan -->
+| area | gain at most | targets | |
+|---|---:|---:|---|
+| Mapping: extensions it does not know, or lacks the language for | +13.83 | 37 | upper bound: needs new LLM answers to measure |
+| … of which the extensions where a language comes back at least twice | +1.04 | | upper bound |
+| LLM step: a perfect LLM on the files sent to it | +11.92 |  | upper bound |
+| No file name or extension: only the content can tell | +4.56 |  | upper bound: the LLM, Synid, context |
+| Synid: wrong answers that are kept | +3.77 | 13 | upper bound |
+| Grammars: a perfect grammar for every language in the queue | +2.38 | 226 | simulated |
+| Queries: several candidates parse, or a wrong one does | +0.24 | 9 | upper bound |
+
+The first low-hanging fruits (an attempt costs little):
+
+| target | action | files | still wrong | LLM calls | upper bound | reachable | priority | note |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| .peri | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be Peri; gain not measurable without new LLM answers |
+| .p5i | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be Perl5i; gain not measurable without new LLM answers |
+| .processing-r | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be Processing.R; gain not measurable without new LLM answers |
+| .quackery | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be Quackery; gain not measurable without new LLM answers |
+| .sapbot | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be SapbotVM; gain not measurable without new LLM answers |
+| .sidef | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be Sidef; gain not measurable without new LLM answers |
+| .simpol | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be SIMPOL; gain not measurable without new LLM answers |
+| .spad | mapping | 2 | 2 | 2 | 0.04 |  | 0.003 | may be SPAD; gain not measurable without new LLM answers |
+<!-- /gen -->
+
+What this says today:
+
+- **Grammars are not where this benchmark's points are.** A perfect grammar for every one of the
+  226 languages in the queue would bring about 2.4 points: the LLM already gets most of those files
+  right, and a call saved is worth a tenth of a file gained. Grammars matter for cost, for
+  explanation, and for the second objective (parsing the archive) more than for this score.
+- **The mapping's stake is large but mostly out of reach here**: most unknown extensions occur
+  once in the development half (invented extensions of Rosetta Code and hello-world collections),
+  so nothing can be learned for them. Where a language comes back, the stake is about one point,
+  and measuring it needs new LLM answers (cents).
+- **The largest stakes belong to the LLM step and to Synid**, which this loop does not change yet.
+- **The priorities are the benchmark's.** On a sample of the archive, where a few languages hold
+  most files, the same plan would rank the grammars of the head first: the plan should be
+  recomputed there before investing.
+
 ## What exists, what is missing
 
 | piece | state |
 |---|---|
 | benchmark run, indicators, loss attribution, cost curve | exists (`bench/ts_pipeline.py`) |
 | development / validation / test split | exists (`ts_analyze.split`) |
-| orchestrator: queue, acceptance rule, log | exists (`bench/loop.py`) |
+| orchestrator: plan by expected gain per effort, acceptance rule, log | exists (`bench/loop.py`) |
 | policy agent, mapping agent, harvest agent | exist, automatic |
 | grammar agent | half: the loop writes the work order and judges the result; an LLM agent writes the grammar, launched by hand |
 | dashboard with snapshots | exists (`ts_dashboard.py --record`) |

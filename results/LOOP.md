@@ -8,14 +8,16 @@
 |---|---|---:|---:|---:|
 | 2026-12-12 | start | 78.4 % | 34.36 % | 60.04 % |
 | 2026-12-12 | end | 78.9 % | 33.86 % | 60.55 % |
+| 2026-12-12 | start | 78.9 % | 33.5 % | 60.9 % |
+| 2026-12-12 | end | 78.9 % | 33.5 % | 60.9 % |
 
 ## Proposals
 
 | agent | accepted | pending (no evidence on validation) | rejected |
 |---|---:|---:|---:|
 | grammar | 2 | 0 | 0 |
-| harvest | 0 | 0 | 3 |
-| mapping | 1 | 7 | 73 |
+| harvest | 0 | 0 | 4 |
+| mapping | 1 | 8 | 91 |
 | policy | 0 | 0 | 1 |
 
 ### Accepted
@@ -37,6 +39,7 @@
 | mapping | .clipper may be xBase | +0.03 | +0.00 | development files: 2; **needs an expert's approval** |
 | mapping | .mad may be MAD | +0.03 | +0.00 | development files: 2; **needs an expert's approval** |
 | mapping | .minil may be MINIL | +0.03 | +0.00 | development files: 2; **needs an expert's approval** |
+| mapping | .php may be HTML | +0.03 | +0.00 | development files: 4; **needs an expert's approval** |
 
 ### Rejected
 
@@ -119,3 +122,8 @@
 | harvest | grammar antlr4@loop for ANTLR | +0.01 | +0.02 | verdict on the development half: weak; its language's development files parsed: 4 of 11; other development files parsed: 0.00 %; no gain on the development half |
 | harvest | grammar vba@loop for Visual Basic 6.0 | -0.02 | +0.00 | verdict on the development half: weak; its language's development files parsed: 0 of 7; other development files parsed: 0.17 %; no gain on the development half |
 | mapping | .minizinc may be MiniZinc | +0.00 | +0.00 | development files: 2; no gain on the development half |
+| mapping | .basic may be MSX Basic | +0.01 | +0.04 | development files: 70; no gain on the development half |
+| mapping | .basic may be Palo Alto Tiny BASIC | +0.01 | +0.04 | development files: 70; no gain on the development half |
+| mapping | .basic may be QL SuperBASIC | +0.01 | +0.04 | development files: 70; no gain on the development half |
+
+… and 16 more in `loop_log.jsonl`.

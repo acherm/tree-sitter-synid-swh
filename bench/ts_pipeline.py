@@ -80,6 +80,10 @@ def data(synid=SYNID, jev=LLM):
     local = OUT / "mapping.json"
     D["exts"] = json.load(open(local if local.exists() else paths.RESULTS / "mapping.json"))["extensions"]
     D["gkeys"] = {g: keys(D["stats"][g]["names"]) for g in D["stats"]}
+    D["by_label"] = collections.defaultdict(set)  # name key → the cases labelled with that language
+    for i, c in D["cases"].items():
+        for k in keys(a for a in c["accept"].split(";") if a):
+            D["by_label"][k].add(i)
     _cache[key] = D
     return D
 
@@ -98,6 +102,15 @@ def simulate(policy=None, synid=SYNID, jev=LLM, routes=None):
     for g in usable:
         for k in D["gkeys"][g]:
             by_key[k].add(g)
+    clean = D["clean"]
+    if P.get("oracle"):  # what if these languages had a perfect grammar? (the loop's estimate of what is reachable)
+        clean = dict(clean)
+        for lang in P["oracle"]:
+            g = "oracle:" + lang
+            clean[g] = {i: 99 for k in keys([lang]) for i in D["by_label"].get(k, ())}
+            usable.add(g); strict.add(g)
+            for k in keys([lang]):
+                by_key[k].add(g)
     exts = {**D["exts"], **{e: sorted(set(D["exts"].get(e, [])) | set(v)) for e, v in P["extensions"].items()}}
     K = P["kinds"]
     memo = {}
@@ -121,7 +134,7 @@ def simulate(policy=None, synid=SYNID, jev=LLM, routes=None):
         gs = grammars_of(lang)
         if not gs:
             return "none"
-        ok = [g for g in gs if D["clean"][g].get(i, -1) >= K]
+        ok = [g for g in gs if clean[g].get(i, -1) >= K]
         if any(g in strict for g in ok):
             return "strict"
         return "clean" if ok else "errors"

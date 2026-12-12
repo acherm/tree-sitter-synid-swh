@@ -29,6 +29,7 @@ $PY bench/ts_pipeline.py                  # → out/PIPELINE.md  (the workflow, 
                                           #   --kinds 0, --also permissive, --synid <run>, --jev <run>: policy variants
 $PY bench/ts_workflow_doc.py              # writes those figures into docs/WORKFLOW.md and docs/SELF_IMPROVEMENT.md
 $PY bench/loop.py status                  # the loop: indicators per split, queue of targets (docs/SELF_IMPROVEMENT.md)
+$PY bench/loop.py plan                    # … its targets ranked by expected gain per effort → results/LOOP_PLAN.md
 # $PY bench/loop.py auto                  # … its automatic agents; needs the benchmark files to build grammars
 # paid (about $0.25, an OpenRouter key, and the benchmark files): Jev with tree-sitter's evidence
 # $PY bench/ts_jev_arms.py                # → out/JEV_ARMS.md

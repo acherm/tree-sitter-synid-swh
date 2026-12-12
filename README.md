@@ -22,7 +22,7 @@ We ran every grammar we could get on the 13,043 labelled files of synid-bench (1
 | **File extensions** | Of the 2,030 extensions of the mapping, **663** have a usable grammar for at least one candidate language (557 for every candidate). They hold about **62 %** of the files with an extension in Software Heritage. |
 | **Ambiguous extensions** | 388 extensions have several candidate languages; 184 of them have a usable grammar for some or all candidates. |
 | **The workflow** | Mapping, Synid, tree-sitter, then an LLM only on doubt. On a held-out quarter of the benchmark: right on **78.9 %** of files with an LLM call for 34 % of them, and on about 70 % with a call for 13 %. Synid alone: 55.4 %. Jev asked for every file: 80.4 % among the extension's candidates, 73.5 % over 836 languages. |
-| **The loop** | A first self-improving loop proposes changes on half of the benchmark and keeps those a held-out quarter confirms: 87 proposals, 3 accepted (two synthesized grammars, one mapping entry). |
+| **The loop** | A first self-improving loop ranks targets by expected gain per effort, proposes changes on half of the benchmark and keeps those a held-out quarter confirms: 3 accepted so far (two synthesized grammars, one mapping entry). Its plan says where the points are: mostly outside grammars. |
 
 **[Dashboard](docs/dashboard.html)** (one self-contained HTML page: download and open it): every
 language and extension, covered, partly covered or missing, ranked by the files at stake.
@@ -73,7 +73,7 @@ Reports: [REPORT.md](results/REPORT.md) (the matrix, cascades with Synid and Jev
 | [Replay](docs/REPLAY.md) | Every analysis replays in minutes from the packed parses, without any benchmark file. Parsing again needs the files: three benchmarks come with synid-bench, the others are fetched. |
 | [Limits](docs/LIMITS.md) | A benchmark, not the archive; what is held out and what is not; names matched by name; few files per language. |
 | [Workflow](docs/WORKFLOW.md) | Who decides a file's language, case by case: the extension's candidates, Synid, tree-sitter, an LLM on doubt. What each step is worth, what it costs, and where the losses are. |
-| [Self-improving pipeline](docs/SELF_IMPROVEMENT.md) | A loop — measure, diagnose, propose, test, decide, release — in which agents change one component at a time and a held-out part of the benchmark decides. A first version runs (`bench/loop.py`); its log: [results/LOOP.md](results/LOOP.md). |
+| [Self-improving pipeline](docs/SELF_IMPROVEMENT.md) | A loop — measure, diagnose, propose, test, decide, release — in which agents change one component at a time and a held-out part of the benchmark decides. A first version runs (`bench/loop.py`): it plans by expected gain per effort ([results/LOOP_PLAN.md](results/LOOP_PLAN.md)) and logs every proposal ([results/LOOP.md](results/LOOP.md)). |
 | [For Synid](docs/FOR_SYNID.md) | What this experiment suggests for Synid itself: distrust an answer the extension does not propose; return candidates rather than `Text`. |
 | [Open questions](docs/OPEN_QUESTIONS.md) | The head grammars, a content check for permissive grammars, hang protection, synthesis on harder languages, a held-out evaluation on real repositories. |
 
