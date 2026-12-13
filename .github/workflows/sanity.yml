@@ -1,0 +1,16 @@
+name: sanity
+on:
+  push:
+  pull_request:
+jobs:
+  grammars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install tree-sitter tree-sitter-language-pack==2.1.0
+      # 45 small files whose language is beyond doubt: each must parse under its language's grammar.
+      # The two other targets (Synid, ts_classifier's check) need tools that are not public: run them locally.
+      - run: python bench/ts_sanity.py grammars

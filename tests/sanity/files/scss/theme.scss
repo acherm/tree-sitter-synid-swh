@@ -1,0 +1,9 @@
+$primary: #336699;
+
+.card {
+  color: $primary;
+
+  &:hover {
+    color: darken($primary, 10%);
+  }
+}

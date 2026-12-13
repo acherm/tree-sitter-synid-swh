@@ -6782,12 +6782,1282 @@
    "Shell"
   ]
  },
+ "filenames": {
+  ".JUSTFILE": [
+   "Just"
+  ],
+  ".Justfile": [
+   "Just"
+  ],
+  ".Rapp.history": [
+   "R"
+  ],
+  ".Rhistory": [
+   "R"
+  ],
+  ".Rprofile": [
+   "R"
+  ],
+  ".XCompose": [
+   "XCompose"
+  ],
+  ".abbrev_defs": [
+   "Emacs Lisp"
+  ],
+  ".ackrc": [
+   "Option List"
+  ],
+  ".agignore": [
+   "Ignore List"
+  ],
+  ".all-contributorsrc": [
+   "JSON"
+  ],
+  ".arcconfig": [
+   "JSON"
+  ],
+  ".atomignore": [
+   "Ignore List"
+  ],
+  ".auto-changelog": [
+   "JSON"
+  ],
+  ".babelignore": [
+   "Ignore List"
+  ],
+  ".babelrc": [
+   "JSON with Comments"
+  ],
+  ".bash_aliases": [
+   "Shell"
+  ],
+  ".bash_functions": [
+   "Shell"
+  ],
+  ".bash_history": [
+   "Shell"
+  ],
+  ".bash_logout": [
+   "Shell"
+  ],
+  ".bash_profile": [
+   "Shell"
+  ],
+  ".bashrc": [
+   "Shell"
+  ],
+  ".browserslistrc": [
+   "Browserslist"
+  ],
+  ".buckconfig": [
+   "INI"
+  ],
+  ".bzrignore": [
+   "Ignore List"
+  ],
+  ".c8rc": [
+   "JSON"
+  ],
+  ".ckignore": [
+   "Ignore List"
+  ],
+  ".clang-format": [
+   "YAML"
+  ],
+  ".clang-tidy": [
+   "YAML"
+  ],
+  ".clangd": [
+   "YAML"
+  ],
+  ".classpath": [
+   "XML"
+  ],
+  ".coffeelintignore": [
+   "Ignore List"
+  ],
+  ".coveragerc": [
+   "INI"
+  ],
+  ".cproject": [
+   "XML"
+  ],
+  ".cshrc": [
+   "Shell"
+  ],
+  ".curlrc": [
+   "cURL Config"
+  ],
+  ".cvsignore": [
+   "Ignore List"
+  ],
+  ".devcontainer.json": [
+   "JSON with Comments"
+  ],
+  ".dir_colors": [
+   "dircolors"
+  ],
+  ".dircolors": [
+   "dircolors"
+  ],
+  ".dockerignore": [
+   "Ignore List"
+  ],
+  ".easignore": [
+   "Ignore List"
+  ],
+  ".editorconfig": [
+   "EditorConfig"
+  ],
+  ".eleventyignore": [
+   "Ignore List"
+  ],
+  ".emacs": [
+   "Emacs Lisp"
+  ],
+  ".emacs.desktop": [
+   "Emacs Lisp"
+  ],
+  ".env": [
+   "Dotenv"
+  ],
+  ".env.ci": [
+   "Dotenv"
+  ],
+  ".env.dev": [
+   "Dotenv"
+  ],
+  ".env.development": [
+   "Dotenv"
+  ],
+  ".env.development.local": [
+   "Dotenv"
+  ],
+  ".env.example": [
+   "Dotenv"
+  ],
+  ".env.local": [
+   "Dotenv"
+  ],
+  ".env.prod": [
+   "Dotenv"
+  ],
+  ".env.production": [
+   "Dotenv"
+  ],
+  ".env.sample": [
+   "Dotenv"
+  ],
+  ".env.staging": [
+   "Dotenv"
+  ],
+  ".env.template": [
+   "Dotenv"
+  ],
+  ".env.test": [
+   "Dotenv"
+  ],
+  ".env.testing": [
+   "Dotenv"
+  ],
+  ".envrc": [
+   "Shell"
+  ],
+  ".eslint-ignore": [
+   "Ignore List"
+  ],
+  ".eslintignore": [
+   "Ignore List"
+  ],
+  ".eslintrc": [
+   "JSON with Comments",
+   "YAML"
+  ],
+  ".eslintrc.json": [
+   "JSON with Comments"
+  ],
+  ".exrc": [
+   "Vim script"
+  ],
+  ".factor-boot-rc": [
+   "Factor"
+  ],
+  ".factor-rc": [
+   "Factor"
+  ],
+  ".flake8": [
+   "INI"
+  ],
+  ".flaskenv": [
+   "Shell"
+  ],
+  ".gclient": [
+   "Python"
+  ],
+  ".gemrc": [
+   "YAML"
+  ],
+  ".git-blame-ignore-revs": [
+   "Git Revision List"
+  ],
+  ".gitattributes": [
+   "Git Attributes"
+  ],
+  ".gitconfig": [
+   "Git Config"
+  ],
+  ".gitignore": [
+   "Ignore List"
+  ],
+  ".gitmessage": [
+   "Git Commit"
+  ],
+  ".gitmodules": [
+   "Git Config"
+  ],
+  ".gitreview": [
+   "INI"
+  ],
+  ".gn": [
+   "GN"
+  ],
+  ".gnus": [
+   "Emacs Lisp"
+  ],
+  ".gvimrc": [
+   "Vim script"
+  ],
+  ".htaccess": [
+   "ApacheConf"
+  ],
+  ".htmlhintrc": [
+   "JSON"
+  ],
+  ".ignore": [
+   "Ignore List"
+  ],
+  ".imgbotconfig": [
+   "JSON"
+  ],
+  ".inputrc": [
+   "Readline Config"
+  ],
+  ".irbrc": [
+   "Ruby"
+  ],
+  ".jscsrc": [
+   "JSON with Comments"
+  ],
+  ".jshintrc": [
+   "JSON with Comments"
+  ],
+  ".jslintrc": [
+   "JSON with Comments"
+  ],
+  ".justfile": [
+   "Just"
+  ],
+  ".kshrc": [
+   "Shell"
+  ],
+  ".latexmkrc": [
+   "Perl"
+  ],
+  ".login": [
+   "Shell"
+  ],
+  ".luacheckrc": [
+   "Lua"
+  ],
+  ".markdownlintignore": [
+   "Ignore List"
+  ],
+  ".nanorc": [
+   "nanorc"
+  ],
+  ".nodemonignore": [
+   "Ignore List"
+  ],
+  ".npmignore": [
+   "Ignore List"
+  ],
+  ".npmrc": [
+   "NPM Config"
+  ],
+  ".nvimrc": [
+   "Vim script"
+  ],
+  ".nycrc": [
+   "JSON"
+  ],
+  ".oxlintrc.json": [
+   "JSON with Comments"
+  ],
+  ".php": [
+   "PHP"
+  ],
+  ".php_cs": [
+   "PHP"
+  ],
+  ".php_cs.dist": [
+   "PHP"
+  ],
+  ".prettierignore": [
+   "Ignore List"
+  ],
+  ".profile": [
+   "Shell"
+  ],
+  ".project": [
+   "XML"
+  ],
+  ".pryrc": [
+   "Ruby"
+  ],
+  ".pylintrc": [
+   "INI"
+  ],
+  ".releaserc": [
+   "JSON",
+   "YAML"
+  ],
+  ".rgignore": [
+   "Ignore List"
+  ],
+  ".rspec": [
+   "Option List"
+  ],
+  ".scalafix.conf": [
+   "HOCON"
+  ],
+  ".scalafmt.conf": [
+   "HOCON"
+  ],
+  ".secrets.baseline": [
+   "JSON"
+  ],
+  ".shellcheckrc": [
+   "ShellCheck Config"
+  ],
+  ".simplecov": [
+   "Ruby"
+  ],
+  ".spacemacs": [
+   "Emacs Lisp"
+  ],
+  ".stylelintignore": [
+   "Ignore List"
+  ],
+  ".swcrc": [
+   "JSON with Comments"
+  ],
+  ".tern-config": [
+   "JSON"
+  ],
+  ".tern-project": [
+   "JSON"
+  ],
+  ".tgitconfig": [
+   "Git Config"
+  ],
+  ".tm_properties": [
+   "TextMate Properties"
+  ],
+  ".tmux.conf": [
+   "Shell"
+  ],
+  ".vercelignore": [
+   "Ignore List"
+  ],
+  ".vimrc": [
+   "Vim script"
+  ],
+  ".viper": [
+   "Emacs Lisp"
+  ],
+  ".vscodeignore": [
+   "Ignore List"
+  ],
+  ".watchmanconfig": [
+   "JSON"
+  ],
+  ".wgetrc": [
+   "Wget Config"
+  ],
+  ".xinitrc": [
+   "Shell"
+  ],
+  ".xsession": [
+   "Shell"
+  ],
+  ".yardopts": [
+   "Option List"
+  ],
+  ".zlogin": [
+   "Shell"
+  ],
+  ".zlogout": [
+   "Shell"
+  ],
+  ".zprofile": [
+   "Shell"
+  ],
+  ".zshenv": [
+   "Shell"
+  ],
+  ".zshrc": [
+   "Shell"
+  ],
+  "9fs": [
+   "Shell"
+  ],
+  "APKBUILD": [
+   "Alpine Abuild"
+  ],
+  "Android.bp": [
+   "Soong"
+  ],
+  "App.config": [
+   "XML"
+  ],
+  "Appraisals": [
+   "Ruby"
+  ],
+  "BSDmakefile": [
+   "Makefile"
+  ],
+  "BUCK": [
+   "Starlark"
+  ],
+  "BUILD": [
+   "Starlark"
+  ],
+  "BUILD.bazel": [
+   "Starlark"
+  ],
+  "Berksfile": [
+   "Ruby"
+  ],
+  "Brewfile": [
+   "Ruby"
+  ],
+  "Buildfile": [
+   "Ruby"
+  ],
+  "CITATION": [
+   "Text"
+  ],
+  "CITATION.cff": [
+   "YAML"
+  ],
+  "CITATIONS": [
+   "Text"
+  ],
+  "CMakeLists.txt": [
+   "CMake"
+  ],
+  "CODEOWNERS": [
+   "CODEOWNERS"
+  ],
+  "COMMIT_EDITMSG": [
+   "Git Commit"
+  ],
+  "COPYING": [
+   "Text"
+  ],
+  "COPYING.regex": [
+   "Text"
+  ],
+  "COPYRIGHT.regex": [
+   "Text"
+  ],
+  "Caddyfile": [
+   "Caddyfile"
+  ],
+  "Cakefile": [
+   "CoffeeScript"
+  ],
+  "Capfile": [
+   "Ruby"
+  ],
+  "Cargo.lock": [
+   "TOML"
+  ],
+  "Cargo.toml.orig": [
+   "TOML"
+  ],
+  "Cask": [
+   "Emacs Lisp"
+  ],
+  "Containerfile": [
+   "Dockerfile"
+  ],
+  "DEPS": [
+   "Python"
+  ],
+  "DIR_COLORS": [
+   "dircolors"
+  ],
+  "Dangerfile": [
+   "Ruby"
+  ],
+  "Deliverfile": [
+   "Ruby"
+  ],
+  "Dockerfile": [
+   "Dockerfile"
+  ],
+  "Earthfile": [
+   "Earthly"
+  ],
+  "Eask": [
+   "Emacs Lisp"
+  ],
+  "Emakefile": [
+   "Erlang"
+  ],
+  "FONTLOG": [
+   "Text"
+  ],
+  "Fakefile": [
+   "Fancy"
+  ],
+  "Fastfile": [
+   "Ruby"
+  ],
+  "GNUmakefile": [
+   "Makefile"
+  ],
+  "Gemfile": [
+   "Ruby"
+  ],
+  "Gemfile.lock": [
+   "Gemfile.lock"
+  ],
+  "Gopkg.lock": [
+   "TOML"
+  ],
+  "Guardfile": [
+   "Ruby"
+  ],
+  "HOSTS": [
+   "Hosts File",
+   "INI"
+  ],
+  "INSTALL": [
+   "Text"
+  ],
+  "INSTALL.mysql": [
+   "Text"
+  ],
+  "JUSTFILE": [
+   "Just"
+  ],
+  "Jakefile": [
+   "JavaScript"
+  ],
+  "Jarfile": [
+   "Ruby"
+  ],
+  "Jenkinsfile": [
+   "Groovy"
+  ],
+  "Justfile": [
+   "Just"
+  ],
+  "Kbuild": [
+   "Makefile"
+  ],
+  "LICENSE": [
+   "Text"
+  ],
+  "LICENSE.mysql": [
+   "Text"
+  ],
+  "Lexer.x": [
+   "Lex"
+  ],
+  "MANIFEST.MF": [
+   "JAR Manifest"
+  ],
+  "MD5SUMS": [
+   "Checksums"
+  ],
+  "MODULE.bazel": [
+   "Starlark"
+  ],
+  "MODULE.bazel.lock": [
+   "JSON"
+  ],
+  "Makefile": [
+   "Makefile"
+  ],
+  "Makefile.PL": [
+   "Perl"
+  ],
+  "Makefile.am": [
+   "Makefile"
+  ],
+  "Makefile.boot": [
+   "Makefile"
+  ],
+  "Makefile.frag": [
+   "Makefile"
+  ],
+  "Makefile.in": [
+   "Makefile"
+  ],
+  "Makefile.inc": [
+   "Makefile"
+  ],
+  "Makefile.pc": [
+   "Makefile"
+  ],
+  "Makefile.wat": [
+   "Makefile"
+  ],
+  "Mavenfile": [
+   "Ruby"
+  ],
+  "Modulefile": [
+   "Puppet"
+  ],
+  "NEWS": [
+   "Text"
+  ],
+  "Notebook": [
+   "Jupyter Notebook"
+  ],
+  "NuGet.config": [
+   "XML"
+  ],
+  "Nukefile": [
+   "Nu"
+  ],
+  "PKGBUILD": [
+   "Shell"
+  ],
+  "Package.resolved": [
+   "JSON"
+  ],
+  "Phakefile": [
+   "PHP"
+  ],
+  "Pipfile": [
+   "TOML"
+  ],
+  "Pipfile.lock": [
+   "JSON"
+  ],
+  "Podfile": [
+   "Ruby"
+  ],
+  "Procfile": [
+   "Procfile"
+  ],
+  "Project.ede": [
+   "Emacs Lisp"
+  ],
+  "Puppetfile": [
+   "Ruby"
+  ],
+  "README.me": [
+   "Text"
+  ],
+  "README.mysql": [
+   "Text"
+  ],
+  "README.nss": [
+   "Text"
+  ],
+  "README.pc": [
+   "Text"
+  ],
+  "ROOT": [
+   "Isabelle ROOT"
+  ],
+  "Rakefile": [
+   "Ruby"
+  ],
+  "Rexfile": [
+   "Perl"
+  ],
+  "SConscript": [
+   "Python"
+  ],
+  "SConstruct": [
+   "Python"
+  ],
+  "SHA1SUMS": [
+   "Checksums"
+  ],
+  "SHA256SUMS": [
+   "Checksums"
+  ],
+  "SHA256SUMS.txt": [
+   "Checksums"
+  ],
+  "SHA512SUMS": [
+   "Checksums"
+  ],
+  "Settings.StyleCop": [
+   "XML"
+  ],
+  "Singularity": [
+   "Singularity"
+  ],
+  "Slakefile": [
+   "LiveScript"
+  ],
+  "Snakefile": [
+   "Snakemake"
+  ],
+  "Snapfile": [
+   "Ruby"
+  ],
+  "Steepfile": [
+   "Ruby"
+  ],
+  "Thorfile": [
+   "Ruby"
+  ],
+  "Tiltfile": [
+   "Starlark"
+  ],
+  "Vagrantfile": [
+   "Ruby"
+  ],
+  "WORKSPACE": [
+   "Starlark"
+  ],
+  "WORKSPACE.bazel": [
+   "Starlark"
+  ],
+  "WORKSPACE.bzlmod": [
+   "Starlark"
+  ],
+  "Web.Debug.config": [
+   "XML"
+  ],
+  "Web.Release.config": [
+   "XML"
+  ],
+  "Web.config": [
+   "XML"
+  ],
+  "XCompose": [
+   "XCompose"
+  ],
+  "_curlrc": [
+   "cURL Config"
+  ],
+  "_dir_colors": [
+   "dircolors"
+  ],
+  "_dircolors": [
+   "dircolors"
+  ],
+  "_emacs": [
+   "Emacs Lisp"
+  ],
+  "_helpers.tpl": [
+   "Go Template"
+  ],
+  "_redirects": [
+   "Redirect Rules"
+  ],
+  "_vimrc": [
+   "Vim script"
+  ],
+  "abbrev_defs": [
+   "Emacs Lisp"
+  ],
+  "ack": [
+   "Perl"
+  ],
+  "ackrc": [
+   "Option List"
+  ],
+  "ant.xml": [
+   "Ant Build System"
+  ],
+  "apache2.conf": [
+   "ApacheConf"
+  ],
+  "api-extractor.json": [
+   "JSON with Comments"
+  ],
+  "bash_aliases": [
+   "Shell"
+  ],
+  "bash_logout": [
+   "Shell"
+  ],
+  "bash_profile": [
+   "Shell"
+  ],
+  "bashrc": [
+   "Shell"
+  ],
+  "bird.conf": [
+   "BIRD2"
+  ],
+  "browserslist": [
+   "Browserslist"
+  ],
+  "build.xml": [
+   "Ant Build System"
+  ],
+  "buildfile": [
+   "Ruby"
+  ],
+  "buildozer.spec": [
+   "INI"
+  ],
+  "bun.lock": [
+   "JSON"
+  ],
+  "cabal.config": [
+   "Cabal Config"
+  ],
+  "cabal.project": [
+   "Cabal Config"
+  ],
+  "checksums.txt": [
+   "Checksums"
+  ],
+  "cksums": [
+   "Checksums"
+  ],
+  "click.me": [
+   "Text"
+  ],
+  "composer.lock": [
+   "JSON"
+  ],
+  "config.worktree": [
+   "Git Config"
+  ],
+  "configure.ac": [
+   "M4Sugar"
+  ],
+  "contents.lr": [
+   "Markdown"
+  ],
+  "cpanfile": [
+   "Perl"
+  ],
+  "crontab": [
+   "crontab"
+  ],
+  "cshrc": [
+   "Shell"
+  ],
+  "delete.me": [
+   "Text"
+  ],
+  "deno.lock": [
+   "JSON"
+  ],
+  "descrip.mmk": [
+   "Module Management System"
+  ],
+  "descrip.mms": [
+   "Module Management System"
+  ],
+  "dev-requirements.txt": [
+   "Pip Requirements"
+  ],
+  "devcontainer.json": [
+   "JSON with Comments"
+  ],
+  "dir_colors": [
+   "dircolors"
+  ],
+  "dune-project": [
+   "Dune"
+  ],
+  "encodings.dir": [
+   "X Font Directory Index"
+  ],
+  "eqnrc": [
+   "Roff"
+  ],
+  "expr-dist": [
+   "R"
+  ],
+  "file_contexts": [
+   "SELinux Policy"
+  ],
+  "firestore.rules": [
+   "Cloud Firestore Security Rules"
+  ],
+  "flake.lock": [
+   "JSON"
+  ],
+  "fonts.alias": [
+   "X Font Directory Index"
+  ],
+  "fonts.dir": [
+   "X Font Directory Index"
+  ],
+  "fonts.scale": [
+   "X Font Directory Index"
+  ],
+  "fp-lib-table": [
+   "KiCad Layout"
+  ],
+  "genfs_contexts": [
+   "SELinux Policy"
+  ],
+  "gitignore-global": [
+   "Ignore List"
+  ],
+  "gitignore_global": [
+   "Ignore List"
+  ],
+  "glide.lock": [
+   "YAML"
+  ],
+  "go.mod": [
+   "Go Module"
+  ],
+  "go.sum": [
+   "Go Checksums"
+  ],
+  "go.work": [
+   "Go Workspace"
+  ],
+  "go.work.sum": [
+   "Go Checksums"
+  ],
+  "gradlew": [
+   "Shell"
+  ],
+  "gradlew.bat": [
+   "Batchfile"
+  ],
+  "gtkrc": [
+   "GtkRC"
+  ],
+  "gtkrc-2.0": [
+   "GtkRC"
+  ],
+  "gvimrc": [
+   "Vim script"
+  ],
+  "haproxy.cfg": [
+   "HAProxy"
+  ],
+  "hosts": [
+   "Hosts File",
+   "INI"
+  ],
+  "hosts.txt": [
+   "Hosts File"
+  ],
+  "httpd.conf": [
+   "ApacheConf"
+  ],
+  "initial_sids": [
+   "SELinux Policy"
+  ],
+  "inputrc": [
+   "Readline Config"
+  ],
+  "installscript.qs": [
+   "Qt Script"
+  ],
+  "jsconfig.json": [
+   "JSON with Comments"
+  ],
+  "justfile": [
+   "Just"
+  ],
+  "kakrc": [
+   "KakouneScript"
+  ],
+  "kcl.mod": [
+   "KCL"
+  ],
+  "kcl.mod.lock": [
+   "KCL"
+  ],
+  "keep.me": [
+   "Text"
+  ],
+  "kshrc": [
+   "Shell"
+  ],
+  "language-configuration.json": [
+   "JSON with Comments"
+  ],
+  "language-subtag-registry.txt": [
+   "Record Jar"
+  ],
+  "latexmkrc": [
+   "Perl"
+  ],
+  "ld.script": [
+   "Linker Script"
+  ],
+  "lexer.x": [
+   "Lex"
+  ],
+  "login": [
+   "Shell"
+  ],
+  "m3makefile": [
+   "Quake"
+  ],
+  "m3overrides": [
+   "Quake"
+  ],
+  "makefile": [
+   "Makefile"
+  ],
+  "makefile.sco": [
+   "Makefile"
+  ],
+  "man": [
+   "Shell"
+  ],
+  "mcmod.info": [
+   "JSON"
+  ],
+  "md5sum.txt": [
+   "Checksums"
+  ],
+  "meson.build": [
+   "Meson"
+  ],
+  "meson_options.txt": [
+   "Meson"
+  ],
+  "mise.local.lock": [
+   "TOML"
+  ],
+  "mise.lock": [
+   "TOML"
+  ],
+  "mix.lock": [
+   "Elixir"
+  ],
+  "mkfile": [
+   "Makefile"
+  ],
+  "mmn": [
+   "Roff"
+  ],
+  "mmt": [
+   "Roff"
+  ],
+  "mocha.opts": [
+   "Option List"
+  ],
+  "moon.mod": [
+   "MoonBit"
+  ],
+  "moon.pkg": [
+   "MoonBit"
+  ],
+  "mvnw": [
+   "Shell"
+  ],
+  "mvnw.cmd": [
+   "Batchfile"
+  ],
+  "nanorc": [
+   "nanorc"
+  ],
+  "nextflow.config": [
+   "Nextflow"
+  ],
+  "nginx.conf": [
+   "Nginx"
+  ],
+  "nim.cfg": [
+   "Nim"
+  ],
+  "nvimrc": [
+   "Vim script"
+  ],
+  "owh": [
+   "Tcl"
+  ],
+  "package.mask": [
+   "Text"
+  ],
+  "package.use.mask": [
+   "Text"
+  ],
+  "package.use.stable.mask": [
+   "Text"
+  ],
+  "packages.config": [
+   "XML"
+  ],
+  "pdm.lock": [
+   "TOML"
+  ],
+  "pixi.lock": [
+   "YAML"
+  ],
+  "poetry.lock": [
+   "TOML"
+  ],
+  "pom.xml": [
+   "Maven POM"
+  ],
+  "port_contexts": [
+   "SELinux Policy"
+  ],
+  "profile": [
+   "Shell"
+  ],
+  "project.godot": [
+   "Godot Resource"
+  ],
+  "pylintrc": [
+   "INI"
+  ],
+  "read.me": [
+   "Text"
+  ],
+  "readme.1st": [
+   "Text"
+  ],
+  "rebar.config": [
+   "Erlang"
+  ],
+  "rebar.config.lock": [
+   "Erlang"
+  ],
+  "rebar.lock": [
+   "Erlang"
+  ],
+  "requirements-dev.txt": [
+   "Pip Requirements"
+  ],
+  "requirements.lock.txt": [
+   "Pip Requirements"
+  ],
+  "requirements.txt": [
+   "Pip Requirements"
+  ],
+  "riemann.config": [
+   "Clojure"
+  ],
+  "robots.txt": [
+   "Robots Exclusion Rules"
+  ],
+  "security_classes": [
+   "SELinux Policy"
+  ],
+  "ssh-config": [
+   "SSH Config"
+  ],
+  "ssh_config": [
+   "SSH Config"
+  ],
+  "sshconfig": [
+   "SSH Config"
+  ],
+  "sshconfig.snip": [
+   "SSH Config"
+  ],
+  "sshd-config": [
+   "SSH Config"
+  ],
+  "sshd_config": [
+   "SSH Config"
+  ],
+  "starfield": [
+   "Tcl"
+  ],
+  "suite.rc": [
+   "Cylc"
+  ],
+  "test.me": [
+   "Text"
+  ],
+  "tmux.conf": [
+   "Shell"
+  ],
+  "toolchain_installscript.qs": [
+   "Qt Script"
+  ],
+  "torrc": [
+   "Tor Config"
+  ],
+  "troffrc": [
+   "Roff"
+  ],
+  "troffrc-end": [
+   "Roff"
+  ],
+  "tsconfig.json": [
+   "JSON with Comments"
+  ],
+  "tslint.json": [
+   "JSON with Comments"
+  ],
+  "use.mask": [
+   "Text"
+  ],
+  "use.stable.mask": [
+   "Text"
+  ],
+  "uv.lock": [
+   "TOML"
+  ],
+  "vimrc": [
+   "Vim script"
+  ],
+  "vlcrc": [
+   "INI"
+  ],
+  "wscript": [
+   "Python"
+  ],
+  "xcompose": [
+   "XCompose"
+  ],
+  "xinitrc": [
+   "Shell"
+  ],
+  "xmake.lua": [
+   "Xmake"
+  ],
+  "xsession": [
+   "Shell"
+  ],
+  "yarn.lock": [
+   "YAML"
+  ],
+  "zlogin": [
+   "Shell"
+  ],
+  "zlogout": [
+   "Shell"
+  ],
+  "zprofile": [
+   "Shell"
+  ],
+  "zshenv": [
+   "Shell"
+  ],
+  "zshrc": [
+   "Shell"
+  ]
+ },
  "languages": {
   "ABAP": {
    "grammars": [
     {
      "lang": "native:abap@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 26,
       "clean": 0,
@@ -6802,6 +8072,7 @@
     {
      "lang": "native:abnf@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 0,
@@ -6816,6 +8087,7 @@
     {
      "lang": "native:actionscript@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 31,
@@ -6830,6 +8102,7 @@
     {
      "lang": "native:ada@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 27,
@@ -6844,6 +8117,7 @@
     {
      "lang": "native:agda@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 23,
       "clean": 15,
@@ -6858,6 +8132,7 @@
     {
      "lang": "native:aiken@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 0,
@@ -6872,6 +8147,7 @@
     {
      "lang": "native:al@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -6886,6 +8162,7 @@
     {
      "lang": "native:alloy@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 23,
       "clean": 0,
@@ -6900,6 +8177,7 @@
     {
      "lang": "native:ampl@loop",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 20,
       "clean": 18,
@@ -6914,6 +8192,7 @@
     {
      "lang": "native:actionscript@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 37,
       "clean": 31,
@@ -6928,6 +8207,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -6937,25 +8217,12 @@
     }
    ]
   },
-  "ANTLR": {
-   "grammars": [
-    {
-     "lang": "native:antlr4@loop",
-     "verdict": "weak",
-     "measured": {
-      "own_files": 23,
-      "clean": 12,
-      "within_1pct": 4,
-      "false_accept_rate": 0.0
-     }
-    }
-   ]
-  },
   "Apex": {
    "grammars": [
     {
      "lang": "native:apex@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 34,
@@ -6966,6 +8233,7 @@
     {
      "lang": "native:abl@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 32,
       "clean": 25,
@@ -6980,6 +8248,7 @@
     {
      "lang": "native:applescript@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 34,
       "clean": 11,
@@ -6994,6 +8263,7 @@
     {
      "lang": "native:arc@loop",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 23,
       "clean": 20,
@@ -7008,6 +8278,7 @@
     {
      "lang": "native:arduino@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -7022,6 +8293,7 @@
     {
      "lang": "native:asciidoc@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -7036,6 +8308,7 @@
     {
      "lang": "native:nasm@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 38,
       "clean": 15,
@@ -7046,6 +8319,7 @@
     {
      "lang": "native:asm@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 38,
       "clean": 1,
@@ -7060,6 +8334,7 @@
     {
      "lang": "native:astro@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -7074,6 +8349,7 @@
     {
      "lang": "native:apache_avro@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -7088,6 +8364,7 @@
     {
      "lang": "native:awk@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 27,
       "clean": 24,
@@ -7102,6 +8379,7 @@
     {
      "lang": "native:ballerina@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 28,
       "clean": 6,
@@ -7116,6 +8394,7 @@
     {
      "lang": "native:baml@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -7130,6 +8409,7 @@
     {
      "lang": "native:basic@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 1,
@@ -7144,6 +8424,7 @@
     {
      "lang": "native:batch@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 0,
@@ -7158,6 +8439,7 @@
     {
      "lang": "native:bend@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 1,
@@ -7172,6 +8454,7 @@
     {
      "lang": "native:bibtex@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -7186,6 +8469,7 @@
     {
      "lang": "native:bicep@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 5,
@@ -7200,6 +8484,7 @@
     {
      "lang": "native:bitbake@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 3,
@@ -7214,6 +8499,7 @@
     {
      "lang": "native:blade@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7228,6 +8514,7 @@
     {
      "lang": "native:blueprint@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -7242,6 +8529,7 @@
     {
      "lang": "native:bqn@forest",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 3,
@@ -7256,6 +8544,7 @@
     {
      "lang": "native:brightscript@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 23,
       "clean": 11,
@@ -7270,6 +8559,7 @@
     {
      "lang": "native:c@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 92,
       "clean": 52,
@@ -7284,6 +8574,7 @@
     {
      "lang": "native:c@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 92,
       "clean": 52,
@@ -7298,6 +8589,7 @@
     {
      "lang": "native:c3@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -7312,6 +8604,7 @@
     {
      "lang": "native:caddy@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 0,
@@ -7326,6 +8619,7 @@
     {
      "lang": "native:cairo@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 0,
@@ -7340,6 +8634,7 @@
     {
      "lang": "native:cds@forest",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -7354,6 +8649,7 @@
     {
      "lang": "native:capnp@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -7368,6 +8664,7 @@
     {
      "lang": "native:chuck@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 21,
       "clean": 19,
@@ -7382,6 +8679,7 @@
     {
      "lang": "native:circom@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -7396,6 +8694,7 @@
     {
      "lang": "native:clarity@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -7410,6 +8709,7 @@
     {
      "lang": "native:clojure@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 39,
       "clean": 38,
@@ -7424,6 +8724,7 @@
     {
      "lang": "native:cmake@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 34,
       "clean": 33,
@@ -7438,6 +8739,7 @@
     {
      "lang": "native:ibmi_cobol@ibmi",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 578,
       "clean": 246,
@@ -7448,6 +8750,7 @@
     {
      "lang": "native:cobol@seidon",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 413,
       "clean": 76,
@@ -7458,6 +8761,7 @@
     {
      "lang": "native:cobol@yutaro",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 413,
       "clean": 71,
@@ -7468,6 +8772,7 @@
     {
      "lang": "native:cobol@pack-2.1.0",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 413,
       "clean": 71,
@@ -7482,6 +8787,7 @@
     {
      "lang": "native:ql@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 6,
@@ -7496,6 +8802,7 @@
     {
      "lang": "native:cfml@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 17,
       "clean": 17,
@@ -7510,6 +8817,7 @@
     {
      "lang": "native:commonlisp@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 31,
       "clean": 25,
@@ -7520,6 +8828,7 @@
     {
      "lang": "native:ibmi_cl@ibmi",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -7534,6 +8843,7 @@
     {
      "lang": "native:cooklang@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -7548,6 +8858,7 @@
     {
      "lang": "native:cpp@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 89,
       "clean": 60,
@@ -7562,6 +8873,7 @@
     {
      "lang": "native:cypher@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 8,
       "clean": 2,
@@ -7576,6 +8888,7 @@
     {
      "lang": "native:crystal@clt",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 24,
@@ -7586,6 +8899,7 @@
     {
      "lang": "native:crystal@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 14,
       "clean": 8,
@@ -7600,6 +8914,7 @@
     {
      "lang": "native:c_sharp@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 39,
       "clean": 30,
@@ -7614,6 +8929,7 @@
     {
      "lang": "native:css_orchard@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 9,
       "clean": 4,
@@ -7628,6 +8944,7 @@
     {
      "lang": "native:css_orchard@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 9,
       "clean": 4,
@@ -7642,6 +8959,7 @@
     {
      "lang": "native:csv@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7656,6 +8974,7 @@
     {
      "lang": "native:cuda@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 26,
       "clean": 21,
@@ -7670,6 +8989,7 @@
     {
      "lang": "native:cue@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7684,6 +9004,7 @@
     {
      "lang": "native:cylc@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -7698,6 +9019,7 @@
     {
      "lang": "native:cypher@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 2,
@@ -7712,6 +9034,7 @@
     {
      "lang": "native:cython@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -7726,6 +9049,7 @@
     {
      "lang": "native:d@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 33,
@@ -7740,6 +9064,7 @@
     {
      "lang": "native:d2@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -7754,6 +9079,7 @@
     {
      "lang": "native:dart@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 32,
       "clean": 30,
@@ -7768,6 +9094,7 @@
     {
      "lang": "native:dataweave@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 20,
       "clean": 0,
@@ -7782,6 +9109,7 @@
     {
      "lang": "native:debian@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -7796,6 +9124,7 @@
     {
      "lang": "native:desktop@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -7810,6 +9139,7 @@
     {
      "lang": "native:devicetree@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7824,6 +9154,7 @@
     {
      "lang": "native:dhall@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7838,6 +9169,7 @@
     {
      "lang": "native:diff@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -7852,6 +9184,7 @@
     {
      "lang": "native:djot@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -7866,6 +9199,7 @@
     {
      "lang": "native:dockerfile@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 7,
       "clean": 4,
@@ -7880,6 +9214,7 @@
     {
      "lang": "native:dockerfile@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 4,
@@ -7894,6 +9229,7 @@
     {
      "lang": "native:dot@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7908,6 +9244,7 @@
     {
      "lang": "native:dotenv@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 15,
       "clean": 14,
@@ -7922,6 +9259,7 @@
     {
      "lang": "native:dtd@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -7936,6 +9274,7 @@
     {
      "lang": "native:devicetree@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -7950,6 +9289,7 @@
     {
      "lang": "native:mail@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -7964,6 +9304,7 @@
     {
      "lang": "native:earthfile@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -7978,6 +9319,7 @@
     {
      "lang": "native:ebnf@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 5,
@@ -7992,6 +9334,7 @@
     {
      "lang": "native:prolog@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 32,
       "clean": 16,
@@ -8006,6 +9349,7 @@
     {
      "lang": "native:html@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 25,
       "clean": 15,
@@ -8020,6 +9364,7 @@
     {
      "lang": "native:editorconfig@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -8034,6 +9379,7 @@
     {
      "lang": "native:eiffel@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 21,
@@ -8048,6 +9394,7 @@
     {
      "lang": "native:embedded_template@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 13,
       "clean": 13,
@@ -8062,6 +9409,7 @@
     {
      "lang": "native:elixir@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 34,
       "clean": 32,
@@ -8076,6 +9424,7 @@
     {
      "lang": "native:elm@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 20,
@@ -8090,6 +9439,7 @@
     {
      "lang": "native:elvish@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -8104,6 +9454,7 @@
     {
      "lang": "native:elisp@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 35,
@@ -8118,6 +9469,7 @@
     {
      "lang": "native:erlang@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 44,
       "clean": 40,
@@ -8132,6 +9484,7 @@
     {
      "lang": "native:elixir@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 34,
       "clean": 32,
@@ -8146,6 +9499,7 @@
     {
      "lang": "native:fsharp@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 35,
       "clean": 29,
@@ -8156,6 +9510,7 @@
     {
      "lang": "native:fsharp_signature@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 35,
       "clean": 1,
@@ -8170,6 +9525,7 @@
     {
      "lang": "native:factor@forest",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 22,
@@ -8184,6 +9540,7 @@
     {
      "lang": "native:faust@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -8198,6 +9555,7 @@
     {
      "lang": "native:fennel@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 6,
@@ -8212,6 +9570,7 @@
     {
      "lang": "native:forth@pack-2.1.0",
      "verdict": "permissive",
+     "own": false,
      "measured": {
       "own_files": 36,
       "clean": 35,
@@ -8226,6 +9585,7 @@
     {
      "lang": "native:firrtl@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -8240,6 +9600,7 @@
     {
      "lang": "native:fish@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 9,
       "clean": 7,
@@ -8254,6 +9615,7 @@
     {
      "lang": "native:flatbuffers@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -8268,6 +9630,7 @@
     {
      "lang": "native:fluent@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 2,
@@ -8282,6 +9645,7 @@
     {
      "lang": "native:forth@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 35,
@@ -8296,6 +9660,7 @@
     {
      "lang": "native:fortran@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 21,
@@ -8310,6 +9675,7 @@
     {
      "lang": "native:fortran@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 37,
       "clean": 21,
@@ -8324,6 +9690,7 @@
     {
      "lang": "native:freebasic@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 0,
@@ -8338,6 +9705,7 @@
     {
      "lang": "native:func@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -8352,6 +9720,7 @@
     {
      "lang": "native:gcode@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 3,
@@ -8366,6 +9735,7 @@
     {
      "lang": "native:gap@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 20,
       "clean": 15,
@@ -8380,6 +9750,7 @@
     {
      "lang": "native:markdown_inline@pack-2.1.0",
      "verdict": "permissive",
+     "own": false,
      "measured": {
       "own_files": 36,
       "clean": 36,
@@ -8390,6 +9761,7 @@
     {
      "lang": "native:markdown@pack-2.1.0",
      "verdict": "permissive",
+     "own": false,
      "measured": {
       "own_files": 36,
       "clean": 35,
@@ -8404,6 +9776,7 @@
     {
      "lang": "native:gdscript@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 12,
       "clean": 9,
@@ -8418,6 +9791,7 @@
     {
      "lang": "native:gdshader@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 6,
@@ -8432,6 +9806,7 @@
     {
      "lang": "native:gemini@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -8446,6 +9821,7 @@
     {
      "lang": "native:bash@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -8456,6 +9832,7 @@
     {
      "lang": "native:zsh@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -8470,6 +9847,7 @@
     {
      "lang": "native:bash@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -8480,6 +9858,7 @@
     {
      "lang": "native:zsh@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -8494,6 +9873,7 @@
     {
      "lang": "native:solidity@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -8508,6 +9888,7 @@
     {
      "lang": "native:po@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -8522,6 +9903,7 @@
     {
      "lang": "native:gherkin@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 1,
@@ -8536,6 +9918,7 @@
     {
      "lang": "native:gitattributes@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -8550,6 +9933,7 @@
     {
      "lang": "native:gitcommit@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -8564,6 +9948,7 @@
     {
      "lang": "native:git_config@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -8578,6 +9963,7 @@
     {
      "lang": "native:gleam@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 4,
@@ -8592,6 +9978,7 @@
     {
      "lang": "native:glsl@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 45,
       "clean": 25,
@@ -8606,6 +9993,7 @@
     {
      "lang": "native:gn@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 11,
       "clean": 11,
@@ -8620,6 +10008,7 @@
     {
      "lang": "native:gnuplot@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 17,
@@ -8634,6 +10023,7 @@
     {
      "lang": "native:go@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 35,
       "clean": 34,
@@ -8648,6 +10038,7 @@
     {
      "lang": "native:gosum@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -8662,6 +10053,7 @@
     {
      "lang": "native:gomod@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -8676,6 +10068,7 @@
     {
      "lang": "native:gotmpl@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 6,
@@ -8690,6 +10083,7 @@
     {
      "lang": "native:gowork@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -8704,6 +10098,7 @@
     {
      "lang": "native:godot_resource@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -8718,6 +10113,7 @@
     {
      "lang": "native:golo@synth",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 53,
       "clean": 51,
@@ -8732,6 +10128,7 @@
     {
      "lang": "native:groovy@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 36,
       "clean": 12,
@@ -8746,6 +10143,7 @@
     {
      "lang": "native:graphql@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 22,
       "clean": 19,
@@ -8760,6 +10158,7 @@
     {
      "lang": "native:dot@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -8774,6 +10173,7 @@
     {
      "lang": "native:groovy@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 12,
@@ -8788,6 +10188,7 @@
     {
      "lang": "native:hack@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 48,
       "clean": 42,
@@ -8798,6 +10199,7 @@
     {
      "lang": "native:php@pack-2.1.0",
      "verdict": "permissive",
+     "own": false,
      "require": "(php_tag)",
      "measured": {
       "own_files": 48,
@@ -8813,6 +10215,7 @@
     {
      "lang": "native:haml@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 5,
@@ -8827,6 +10230,7 @@
     {
      "lang": "native:glimmer@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 20,
       "clean": 7,
@@ -8841,6 +10245,7 @@
     {
      "lang": "native:ini@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 43,
       "clean": 15,
@@ -8855,6 +10260,7 @@
     {
      "lang": "native:hare@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 5,
@@ -8869,6 +10275,7 @@
     {
      "lang": "native:haskell@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 33,
       "clean": 29,
@@ -8883,6 +10290,7 @@
     {
      "lang": "native:haxe@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 28,
       "clean": 10,
@@ -8897,6 +10305,7 @@
     {
      "lang": "native:hcl@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 14,
       "clean": 11,
@@ -8907,6 +10316,7 @@
     {
      "lang": "native:terraform@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 14,
       "clean": 11,
@@ -8921,6 +10331,7 @@
     {
      "lang": "native:hjson@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -8935,6 +10346,7 @@
     {
      "lang": "native:hlsl@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 3,
@@ -8949,6 +10361,7 @@
     {
      "lang": "native:hocon@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 5,
@@ -8963,6 +10376,7 @@
     {
      "lang": "native:hoon@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -8977,6 +10391,7 @@
     {
      "lang": "native:hosts@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -8991,6 +10406,7 @@
     {
      "lang": "native:haskell@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 33,
       "clean": 29,
@@ -9005,6 +10421,7 @@
     {
      "lang": "native:html@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 15,
@@ -9019,6 +10436,7 @@
     {
      "lang": "native:heex@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 3,
@@ -9029,6 +10447,7 @@
     {
      "lang": "native:elixir@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 34,
       "clean": 32,
@@ -9039,6 +10458,7 @@
     {
      "lang": "native:eex@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -9053,6 +10473,7 @@
     {
      "lang": "native:embedded_template@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 13,
       "clean": 13,
@@ -9067,6 +10488,7 @@
     {
      "lang": "native:razor@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -9081,6 +10503,7 @@
     {
      "lang": "native:http@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 3,
@@ -9095,6 +10518,7 @@
     {
      "lang": "native:hurl@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -9109,6 +10533,7 @@
     {
      "lang": "native:hy@forest",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 16,
@@ -9123,6 +10548,7 @@
     {
      "lang": "native:idl@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 24,
       "clean": 0,
@@ -9137,6 +10563,7 @@
     {
      "lang": "native:idris@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 10,
@@ -9151,6 +10578,7 @@
     {
      "lang": "native:gitignore@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 21,
@@ -9165,6 +10593,7 @@
     {
      "lang": "native:ini@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 43,
       "clean": 15,
@@ -9179,6 +10608,7 @@
     {
      "lang": "native:ink@forest",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 5,
@@ -9193,6 +10623,7 @@
     {
      "lang": "native:ispc@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -9207,6 +10638,7 @@
     {
      "lang": "native:pug@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -9221,6 +10653,7 @@
     {
      "lang": "native:jai@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -9235,6 +10668,7 @@
     {
      "lang": "native:janet@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 7,
@@ -9249,6 +10683,7 @@
     {
      "lang": "native:jasmin@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 10,
       "clean": 0,
@@ -9263,6 +10698,7 @@
     {
      "lang": "native:java_orchard@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 42,
       "clean": 39,
@@ -9277,6 +10713,7 @@
     {
      "lang": "native:properties@pack-2.1.0",
      "verdict": "permissive",
+     "own": false,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -9291,6 +10728,7 @@
     {
      "lang": "native:javascript_orchard@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 76,
       "clean": 70,
@@ -9305,6 +10743,7 @@
     {
      "lang": "native:jinja@forest",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 4,
@@ -9315,6 +10754,7 @@
     {
      "lang": "native:htmldjango@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 3,
@@ -9325,6 +10765,7 @@
     {
      "lang": "native:jinja2@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 0,
@@ -9339,6 +10780,7 @@
     {
      "lang": "native:jq@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 2,
@@ -9353,6 +10795,7 @@
     {
      "lang": "native:json@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 52,
       "clean": 48,
@@ -9367,6 +10810,7 @@
     {
      "lang": "native:jsonc@forest",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 28,
@@ -9377,6 +10821,7 @@
     {
      "lang": "native:json@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 52,
       "clean": 48,
@@ -9391,6 +10836,7 @@
     {
      "lang": "native:json5@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -9405,6 +10851,7 @@
     {
      "lang": "native:json@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 52,
       "clean": 48,
@@ -9419,6 +10866,7 @@
     {
      "lang": "native:jsonnet@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 24,
       "clean": 21,
@@ -9433,6 +10881,7 @@
     {
      "lang": "native:javascript_orchard@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 76,
       "clean": 70,
@@ -9443,6 +10892,7 @@
     {
      "lang": "native:tsx@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 11,
       "clean": 10,
@@ -9457,6 +10907,7 @@
     {
      "lang": "native:julia@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 27,
       "clean": 22,
@@ -9471,6 +10922,7 @@
     {
      "lang": "native:json@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 52,
       "clean": 48,
@@ -9485,6 +10937,7 @@
     {
      "lang": "native:just@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -9499,6 +10952,7 @@
     {
      "lang": "native:kcl@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -9513,6 +10967,7 @@
     {
      "lang": "native:kdl@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 7,
@@ -9527,6 +10982,7 @@
     {
      "lang": "native:kos@forest",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -9541,6 +10997,7 @@
     {
      "lang": "native:koka@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 2,
@@ -9555,6 +11012,7 @@
     {
      "lang": "native:kotlin@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 26,
@@ -9569,6 +11027,7 @@
     {
      "lang": "native:kusto@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 0,
@@ -9583,6 +11042,7 @@
     {
      "lang": "native:latte@forest",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -9597,6 +11057,7 @@
     {
      "lang": "native:lean@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 3,
@@ -9611,6 +11072,7 @@
     {
      "lang": "native:lean@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 8,
       "clean": 3,
@@ -9625,6 +11087,7 @@
     {
      "lang": "native:leo@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 3,
@@ -9639,6 +11102,7 @@
     {
      "lang": "native:less@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -9653,6 +11117,7 @@
     {
      "lang": "native:lilypond@forest",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -9667,6 +11132,7 @@
     {
      "lang": "native:ld@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 3,
@@ -9677,6 +11143,7 @@
     {
      "lang": "native:linkerscript@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 0,
@@ -9691,6 +11158,7 @@
     {
      "lang": "native:liquid@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 17,
@@ -9705,6 +11173,7 @@
     {
      "lang": "native:liquidsoap@forest",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -9719,6 +11188,7 @@
     {
      "lang": "native:haskell_literate@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 3,
@@ -9733,6 +11203,7 @@
     {
      "lang": "native:llvm@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 20,
@@ -9747,6 +11218,7 @@
     {
      "lang": "native:tablegen@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 8,
@@ -9761,6 +11233,7 @@
     {
      "lang": "native:lua@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 34,
@@ -9775,6 +11248,7 @@
     {
      "lang": "native:luau@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 9,
       "clean": 7,
@@ -9789,6 +11263,7 @@
     {
      "lang": "native:objectscript_routine@intersystems",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 27,
@@ -9799,6 +11274,7 @@
     {
      "lang": "native:c@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 92,
       "clean": 52,
@@ -9813,6 +11289,7 @@
     {
      "lang": "native:hlsplaylist@forest",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -9827,6 +11304,7 @@
     {
      "lang": "native:magma@edgarcosta",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -9841,6 +11319,7 @@
     {
      "lang": "native:make@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 41,
       "clean": 28,
@@ -9851,6 +11330,7 @@
     {
      "lang": "native:make@tsg",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 41,
       "clean": 28,
@@ -9865,6 +11345,7 @@
     {
      "lang": "native:markdown_inline@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 36,
@@ -9875,6 +11356,7 @@
     {
      "lang": "native:markdown@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 35,
@@ -9889,6 +11371,7 @@
     {
      "lang": "native:matlab@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 106,
       "clean": 100,
@@ -9903,6 +11386,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -9917,6 +11401,7 @@
     {
      "lang": "native:awk@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 27,
       "clean": 24,
@@ -9931,6 +11416,7 @@
     {
      "lang": "native:markdown@pack-2.1.0",
      "verdict": "permissive",
+     "own": false,
      "measured": {
       "own_files": 36,
       "clean": 35,
@@ -9945,6 +11431,7 @@
     {
      "lang": "native:mercury@nadia",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 1,
@@ -9959,6 +11446,7 @@
     {
      "lang": "native:mermaid@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 11,
       "clean": 4,
@@ -9973,6 +11461,7 @@
     {
      "lang": "native:meson@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 2,
@@ -9987,6 +11476,7 @@
     {
      "lang": "native:yaml@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 46,
       "clean": 44,
@@ -10001,6 +11491,7 @@
     {
      "lang": "native:mips@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -10015,6 +11506,7 @@
     {
      "lang": "native:ruby@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 75,
       "clean": 69,
@@ -10029,6 +11521,7 @@
     {
      "lang": "native:mlir@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 0,
@@ -10043,6 +11536,7 @@
     {
      "lang": "native:mojo@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 1,
@@ -10057,6 +11551,7 @@
     {
      "lang": "native:moonbit@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 9,
       "clean": 8,
@@ -10071,6 +11566,7 @@
     {
      "lang": "native:motoko@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -10085,6 +11581,7 @@
     {
      "lang": "native:m68k@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 11,
       "clean": 8,
@@ -10099,6 +11596,7 @@
     {
      "lang": "native:move@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 0,
@@ -10113,6 +11611,7 @@
     {
      "lang": "native:mustache@forest",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -10127,6 +11626,7 @@
     {
      "lang": "native:mxml@forest",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -10141,6 +11641,7 @@
     {
      "lang": "native:awk@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 27,
       "clean": 24,
@@ -10155,6 +11656,7 @@
     {
      "lang": "native:wolfram@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 36,
       "clean": 10,
@@ -10169,6 +11671,7 @@
     {
      "lang": "native:nearley@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 14,
       "clean": 1,
@@ -10183,6 +11686,7 @@
     {
      "lang": "native:netlinx@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 22,
       "clean": 15,
@@ -10197,6 +11701,7 @@
     {
      "lang": "native:nginx@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 1,
@@ -10211,6 +11716,7 @@
     {
      "lang": "native:nickel@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -10225,6 +11731,7 @@
     {
      "lang": "native:nim@pack-2.1.0",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 34,
       "clean": 9,
@@ -10239,6 +11746,7 @@
     {
      "lang": "native:nim@pack-2.1.0",
      "verdict": "broken",
+     "own": false,
      "measured": {
       "own_files": 34,
       "clean": 9,
@@ -10253,6 +11761,7 @@
     {
      "lang": "native:ninja@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -10267,6 +11776,7 @@
     {
      "lang": "native:nix@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 25,
       "clean": 21,
@@ -10281,6 +11791,7 @@
     {
      "lang": "native:nu@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -10295,6 +11806,7 @@
     {
      "lang": "native:npy@synth",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 992,
       "clean": 990,
@@ -10309,6 +11821,7 @@
     {
      "lang": "native:nu@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -10323,6 +11836,7 @@
     {
      "lang": "native:json@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 52,
       "clean": 48,
@@ -10337,6 +11851,7 @@
     {
      "lang": "native:yaml@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 46,
       "clean": 44,
@@ -10351,6 +11866,7 @@
     {
      "lang": "native:json@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 52,
       "clean": 48,
@@ -10365,6 +11881,7 @@
     {
      "lang": "native:yaml@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 46,
       "clean": 44,
@@ -10379,6 +11896,7 @@
     {
      "lang": "native:objdump@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -10393,6 +11911,7 @@
     {
      "lang": "native:odin@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 7,
       "clean": 4,
@@ -10407,6 +11926,7 @@
     {
      "lang": "native:objc@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 56,
       "clean": 40,
@@ -10421,6 +11941,7 @@
     {
      "lang": "native:abl@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 32,
       "clean": 25,
@@ -10431,6 +11952,7 @@
     {
      "lang": "native:objectscript_routine@intersystems",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 27,
@@ -10445,6 +11967,7 @@
     {
      "lang": "native:ocaml@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 27,
@@ -10455,6 +11978,7 @@
     {
      "lang": "native:ocaml_interface@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 5,
@@ -10465,6 +11989,7 @@
     {
      "lang": "native:ocamllex@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 0,
@@ -10475,6 +12000,7 @@
     {
      "lang": "native:menhir@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 0,
@@ -10489,6 +12015,7 @@
     {
      "lang": "native:odin@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 4,
@@ -10503,6 +12030,7 @@
     {
      "lang": "native:rego@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -10517,6 +12045,7 @@
     {
      "lang": "native:opencl@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -10531,6 +12060,7 @@
     {
      "lang": "native:abl@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 32,
       "clean": 25,
@@ -10545,6 +12075,7 @@
     {
      "lang": "native:bash@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -10555,6 +12086,7 @@
     {
      "lang": "native:zsh@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -10569,6 +12101,7 @@
     {
      "lang": "native:openscad@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 24,
       "clean": 23,
@@ -10583,6 +12116,7 @@
     {
      "lang": "native:org@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -10597,6 +12131,7 @@
     {
      "lang": "native:pact@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -10611,6 +12146,7 @@
     {
      "lang": "native:pascal@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 49,
       "clean": 25,
@@ -10625,6 +12161,7 @@
     {
      "lang": "native:perl@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 58,
       "clean": 55,
@@ -10639,6 +12176,7 @@
     {
      "lang": "native:php@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "require": "(php_tag)",
      "measured": {
       "own_files": 48,
@@ -10654,6 +12192,7 @@
     {
      "lang": "native:pic@forest",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -10668,6 +12207,7 @@
     {
      "lang": "native:requirements@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -10682,6 +12222,7 @@
     {
      "lang": "native:pkl@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -10696,6 +12237,7 @@
     {
      "lang": "native:plantuml@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 2,
@@ -10710,6 +12252,7 @@
     {
      "lang": "native:postgres@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 65,
       "clean": 31,
@@ -10722,18 +12265,9 @@
   "PLSQL": {
    "grammars": [
     {
-     "lang": "native:plsql@loop",
-     "verdict": "weak",
-     "measured": {
-      "own_files": 28,
-      "clean": 15,
-      "within_1pct": 3,
-      "false_accept_rate": 0.0038
-     }
-    },
-    {
      "lang": "native:tsql@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 16,
       "clean": 0,
@@ -10748,6 +12282,7 @@
     {
      "lang": "native:po@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -10762,6 +12297,7 @@
     {
      "lang": "native:pony@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 33,
       "clean": 30,
@@ -10776,6 +12312,7 @@
     {
      "lang": "native:pgn@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -10790,6 +12327,7 @@
     {
      "lang": "native:postscript@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 18,
       "clean": 18,
@@ -10804,6 +12342,7 @@
     {
      "lang": "native:powershell@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 20,
@@ -10818,6 +12357,7 @@
     {
      "lang": "native:prisma@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -10832,6 +12372,7 @@
     {
      "lang": "native:prolog@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 32,
       "clean": 16,
@@ -10846,6 +12387,7 @@
     {
      "lang": "native:promela@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 10,
       "clean": 1,
@@ -10860,6 +12402,7 @@
     {
      "lang": "native:promql@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -10874,6 +12417,7 @@
     {
      "lang": "native:proto@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -10888,6 +12432,7 @@
     {
      "lang": "native:textproto@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -10902,6 +12447,7 @@
     {
      "lang": "native:prql@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -10916,6 +12462,7 @@
     {
      "lang": "native:ptx@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -10930,6 +12477,7 @@
     {
      "lang": "native:pem@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 5,
@@ -10944,6 +12492,7 @@
     {
      "lang": "native:pug@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -10958,6 +12507,7 @@
     {
      "lang": "native:puppet@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 9,
       "clean": 6,
@@ -10972,6 +12522,7 @@
     {
      "lang": "native:purescript@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 26,
       "clean": 17,
@@ -10986,6 +12537,7 @@
     {
      "lang": "native:python_orchard@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 54,
       "clean": 51,
@@ -10996,6 +12548,7 @@
     {
      "lang": "native:starlark@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 12,
       "clean": 12,
@@ -11006,6 +12559,7 @@
     {
      "lang": "native:sage@forest",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -11020,6 +12574,7 @@
     {
      "lang": "native:qmljs@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 24,
       "clean": 23,
@@ -11034,6 +12589,7 @@
     {
      "lang": "native:quakec@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 1,
@@ -11048,6 +12604,7 @@
     {
      "lang": "native:quint@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -11062,6 +12619,7 @@
     {
      "lang": "native:r@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 39,
       "clean": 36,
@@ -11076,6 +12634,7 @@
     {
      "lang": "native:racket@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 28,
       "clean": 27,
@@ -11085,25 +12644,12 @@
     }
    ]
   },
-  "Raku": {
-   "grammars": [
-    {
-     "lang": "native:raku@loop",
-     "verdict": "near",
-     "measured": {
-      "own_files": 42,
-      "clean": 25,
-      "within_1pct": 11,
-      "false_accept_rate": 0.0482
-     }
-    }
-   ]
-  },
   "RBS": {
    "grammars": [
     {
      "lang": "native:rbs@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -11118,6 +12664,7 @@
     {
      "lang": "native:readline@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -11132,6 +12679,7 @@
     {
      "lang": "native:reason@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 18,
       "clean": 2,
@@ -11146,6 +12694,7 @@
     {
      "lang": "native:regex@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -11160,6 +12709,7 @@
     {
      "lang": "native:rust_orchard@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 34,
       "clean": 27,
@@ -11174,6 +12724,7 @@
     {
      "lang": "native:rescript@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 7,
@@ -11188,6 +12739,7 @@
     {
      "lang": "native:rst@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -11202,6 +12754,7 @@
     {
      "lang": "native:rst@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -11216,6 +12769,7 @@
     {
      "lang": "native:rtf@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -11230,6 +12784,7 @@
     {
      "lang": "native:robot@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 3,
@@ -11244,6 +12799,7 @@
     {
      "lang": "native:robots@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -11254,6 +12810,7 @@
     {
      "lang": "native:robots_txt@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -11268,6 +12825,7 @@
     {
      "lang": "native:roc@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 0,
@@ -11282,6 +12840,7 @@
     {
      "lang": "native:ron@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -11296,6 +12855,7 @@
     {
      "lang": "native:ibmi_rpgle@ibmi",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 765,
       "clean": 391,
@@ -11306,6 +12866,7 @@
     {
      "lang": "native:ibmi_rpg400@ibmi",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 765,
       "clean": 761,
@@ -11320,6 +12881,7 @@
     {
      "lang": "native:rpmspec@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 2,
@@ -11334,6 +12896,7 @@
     {
      "lang": "native:ruby@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 75,
       "clean": 69,
@@ -11348,6 +12911,7 @@
     {
      "lang": "native:rust_orchard@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 34,
       "clean": 27,
@@ -11362,6 +12926,7 @@
     {
      "lang": "native:r@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 39,
       "clean": 36,
@@ -11376,6 +12941,7 @@
     {
      "lang": "native:sage@forest",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -11386,6 +12952,7 @@
     {
      "lang": "native:starlark@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 12,
       "clean": 12,
@@ -11396,6 +12963,7 @@
     {
      "lang": "native:python_orchard@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 54,
       "clean": 51,
@@ -11410,6 +12978,7 @@
     {
      "lang": "native:sas@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 29,
       "clean": 15,
@@ -11424,6 +12993,7 @@
     {
      "lang": "native:scala@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 59,
       "clean": 48,
@@ -11438,6 +13008,7 @@
     {
      "lang": "native:scheme@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 35,
       "clean": 31,
@@ -11452,6 +13023,7 @@
     {
      "lang": "native:scheme@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 35,
       "clean": 31,
@@ -11466,6 +13038,7 @@
     {
      "lang": "native:scss@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 4,
@@ -11480,6 +13053,7 @@
     {
      "lang": "native:bash@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -11490,6 +13064,7 @@
     {
      "lang": "native:zsh@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 101,
       "clean": 89,
@@ -11504,6 +13079,7 @@
     {
      "lang": "native:shellcheckrc@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -11518,6 +13094,7 @@
     {
      "lang": "native:slang@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 1,
@@ -11532,6 +13109,7 @@
     {
      "lang": "native:slim@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -11546,6 +13124,7 @@
     {
      "lang": "native:slint@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -11560,6 +13139,7 @@
     {
      "lang": "native:smali@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 10,
       "clean": 10,
@@ -11574,6 +13154,7 @@
     {
      "lang": "native:smalltalk@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 35,
       "clean": 6,
@@ -11588,6 +13169,7 @@
     {
      "lang": "native:smithy@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -11602,6 +13184,7 @@
     {
      "lang": "native:snakemake@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -11616,6 +13199,7 @@
     {
      "lang": "native:solidity@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -11630,6 +13214,7 @@
     {
      "lang": "native:bp@forest",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 0,
       "clean": 0,
@@ -11644,6 +13229,7 @@
     {
      "lang": "native:sourcepawn@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 2,
@@ -11658,6 +13244,7 @@
     {
      "lang": "native:sparql@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 4,
@@ -11672,6 +13259,7 @@
     {
      "lang": "native:sql@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 41,
       "clean": 13,
@@ -11682,6 +13270,7 @@
     {
      "lang": "native:sql_bigquery@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 41,
       "clean": 10,
@@ -11692,6 +13281,7 @@
     {
      "lang": "native:postgres@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 65,
       "clean": 31,
@@ -11706,6 +13296,7 @@
     {
      "lang": "native:tsql@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 16,
       "clean": 0,
@@ -11720,6 +13311,7 @@
     {
      "lang": "native:squirrel@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 24,
       "clean": 17,
@@ -11734,6 +13326,7 @@
     {
      "lang": "native:ssh_config@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 8,
       "clean": 1,
@@ -11748,6 +13341,7 @@
     {
      "lang": "native:stan@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 7,
       "clean": 2,
@@ -11762,6 +13356,7 @@
     {
      "lang": "native:sml@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 15,
       "clean": 13,
@@ -11776,6 +13371,7 @@
     {
      "lang": "native:starlark@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 12,
       "clean": 12,
@@ -11786,6 +13382,7 @@
     {
      "lang": "native:sage@forest",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -11796,6 +13393,7 @@
     {
      "lang": "native:python_orchard@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 54,
       "clean": 51,
@@ -11810,6 +13408,7 @@
     {
      "lang": "native:smalltalk@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 35,
       "clean": 6,
@@ -11824,6 +13423,7 @@
     {
      "lang": "native:supercollider@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 8,
@@ -11838,6 +13438,7 @@
     {
      "lang": "native:surrealql@forest",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 1,
@@ -11852,6 +13453,7 @@
     {
      "lang": "native:svelte@pack-2.1.0",
      "verdict": "broken",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -11866,6 +13468,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -11880,6 +13483,7 @@
     {
      "lang": "native:sway@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 3,
@@ -11894,6 +13498,7 @@
     {
      "lang": "native:swift@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 69,
       "clean": 63,
@@ -11908,6 +13513,7 @@
     {
      "lang": "native:systemverilog@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 28,
       "clean": 25,
@@ -11922,6 +13528,7 @@
     {
      "lang": "native:tact@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -11936,6 +13543,7 @@
     {
      "lang": "native:uxntal@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": false,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -11950,6 +13558,7 @@
     {
      "lang": "native:talon@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -11964,6 +13573,7 @@
     {
      "lang": "native:vhs@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -11978,6 +13588,7 @@
     {
      "lang": "native:tcl@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 331,
       "clean": 311,
@@ -11992,6 +13603,7 @@
     {
      "lang": "native:teal@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 2,
@@ -12006,6 +13618,7 @@
     {
      "lang": "native:templ@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -12020,6 +13633,7 @@
     {
      "lang": "native:terra@forest",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 11,
       "clean": 6,
@@ -12034,6 +13648,7 @@
     {
      "lang": "native:latex@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 16,
       "clean": 12,
@@ -12048,6 +13663,7 @@
     {
      "lang": "native:hcl@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 14,
       "clean": 11,
@@ -12058,6 +13674,7 @@
     {
      "lang": "native:terraform@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 14,
       "clean": 11,
@@ -12072,6 +13689,7 @@
     {
      "lang": "native:thrift@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -12086,6 +13704,7 @@
     {
      "lang": "native:tlaplus@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 22,
       "clean": 20,
@@ -12100,6 +13719,7 @@
     {
      "lang": "native:todotxt@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -12114,6 +13734,7 @@
     {
      "lang": "native:toml@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 14,
       "clean": 12,
@@ -12128,6 +13749,7 @@
     {
      "lang": "native:scheme@pack-2.1.0",
      "verdict": "candidates",
+     "own": false,
      "measured": {
       "own_files": 35,
       "clean": 31,
@@ -12142,6 +13764,7 @@
     {
      "lang": "native:tsql@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 16,
       "clean": 0,
@@ -12156,6 +13779,7 @@
     {
      "lang": "native:tsv@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -12170,6 +13794,7 @@
     {
      "lang": "native:tsx@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 11,
       "clean": 10,
@@ -12184,6 +13809,7 @@
     {
      "lang": "native:turtle@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 4,
@@ -12198,6 +13824,7 @@
     {
      "lang": "native:twig@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 3,
@@ -12212,6 +13839,7 @@
     {
      "lang": "native:typescript@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 32,
       "clean": 30,
@@ -12226,6 +13854,7 @@
     {
      "lang": "native:typespec@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -12240,6 +13869,7 @@
     {
      "lang": "native:typoscript@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -12254,6 +13884,7 @@
     {
      "lang": "native:typst@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 3,
       "clean": 3,
@@ -12268,6 +13899,7 @@
     {
      "lang": "native:uiua@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 0,
@@ -12282,6 +13914,7 @@
     {
      "lang": "native:usd@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -12296,6 +13929,7 @@
     {
      "lang": "native:uxntal@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 1,
@@ -12310,6 +13944,7 @@
     {
      "lang": "native:v@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 11,
@@ -12320,6 +13955,7 @@
     {
      "lang": "native:verilog@pack-2.1.0",
      "verdict": "near",
+     "own": false,
      "measured": {
       "own_files": 43,
       "clean": 24,
@@ -12330,6 +13966,7 @@
     {
      "lang": "native:hdl@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 43,
       "clean": 0,
@@ -12344,6 +13981,7 @@
     {
      "lang": "native:vala@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 26,
       "clean": 15,
@@ -12358,6 +13996,7 @@
     {
      "lang": "native:vento@pack-2.1.0",
      "verdict": "permissive",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -12372,6 +14011,7 @@
     {
      "lang": "native:verilog@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 43,
       "clean": 24,
@@ -12382,6 +14022,7 @@
     {
      "lang": "native:hdl@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 43,
       "clean": 0,
@@ -12392,6 +14033,7 @@
     {
      "lang": "native:v@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 30,
       "clean": 11,
@@ -12406,6 +14048,7 @@
     {
      "lang": "native:vhdl@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 26,
       "clean": 23,
@@ -12420,6 +14063,7 @@
     {
      "lang": "native:vimdoc@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 1,
@@ -12430,6 +14074,7 @@
     {
      "lang": "native:help@forest",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -12444,6 +14089,7 @@
     {
      "lang": "native:vim@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 37,
       "clean": 23,
@@ -12453,25 +14099,12 @@
     }
    ]
   },
-  "Visual Basic 6.0": {
-   "grammars": [
-    {
-     "lang": "native:vba@loop",
-     "verdict": "weak",
-     "measured": {
-      "own_files": 14,
-      "clean": 1,
-      "within_1pct": 1,
-      "false_accept_rate": 0.0015
-     }
-    }
-   ]
-  },
   "Vue": {
    "grammars": [
     {
      "lang": "native:vue@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 6,
       "clean": 6,
@@ -12486,6 +14119,7 @@
     {
      "lang": "native:wdl@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 1,
@@ -12500,6 +14134,7 @@
     {
      "lang": "native:wast@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 8,
@@ -12510,6 +14145,7 @@
     {
      "lang": "native:wat@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 3,
@@ -12524,6 +14160,7 @@
     {
      "lang": "native:wit@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -12538,6 +14175,7 @@
     {
      "lang": "native:wgsl@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -12552,6 +14190,7 @@
     {
      "lang": "native:wikitext@pack-2.1.0",
      "verdict": "near",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 2,
@@ -12566,6 +14205,7 @@
     {
      "lang": "native:wolfram@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 36,
       "clean": 10,
@@ -12580,6 +14220,7 @@
     {
      "lang": "native:promela@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 10,
       "clean": 1,
@@ -12594,6 +14235,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -12608,6 +14250,7 @@
     {
      "lang": "native:xcompose@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 1,
       "clean": 0,
@@ -12622,6 +14265,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -12636,6 +14280,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -12650,6 +14295,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -12664,6 +14310,7 @@
     {
      "lang": "native:xquery@pack-2.1.0",
      "verdict": "weak",
+     "own": false,
      "measured": {
       "own_files": 30,
       "clean": 14,
@@ -12678,6 +14325,7 @@
     {
      "lang": "native:xquery@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 30,
       "clean": 14,
@@ -12692,6 +14340,7 @@
     {
      "lang": "native:xml@pack-2.1.0",
      "verdict": "good",
+     "own": false,
      "measured": {
       "own_files": 171,
       "clean": 163,
@@ -12706,6 +14355,7 @@
     {
      "lang": "native:yaml@pack-2.1.0",
      "verdict": "candidates",
+     "own": true,
      "measured": {
       "own_files": 46,
       "clean": 44,
@@ -12720,6 +14370,7 @@
     {
      "lang": "native:yang@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 4,
@@ -12734,6 +14385,7 @@
     {
      "lang": "native:yara@pack-2.1.0",
      "verdict": "weak",
+     "own": true,
      "measured": {
       "own_files": 4,
       "clean": 2,
@@ -12748,6 +14400,7 @@
     {
      "lang": "native:yul@pack-2.1.0",
      "verdict": "unmeasured",
+     "own": true,
      "measured": {
       "own_files": 2,
       "clean": 2,
@@ -12762,6 +14415,7 @@
     {
      "lang": "native:zeek@forest",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 5,
       "clean": 5,
@@ -12776,6 +14430,7 @@
     {
      "lang": "native:zig@pack-2.1.0",
      "verdict": "good",
+     "own": true,
      "measured": {
       "own_files": 10,
       "clean": 7,

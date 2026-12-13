@@ -1,0 +1,7 @@
+{
+ "what": "ts_classifier check, with the registry and the mapping of this repository",
+ "failing": [
+  "md",
+  "sql"
+ ]
+}

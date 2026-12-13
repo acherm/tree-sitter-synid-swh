@@ -1,5 +1,10 @@
 # Replay the experiment
 
+**First, the sanity suite** (seconds, no benchmark needed): `python bench/ts_sanity.py grammars` —
+45 small files whose language is beyond doubt must parse under their grammar
+([tests/sanity/](../tests/sanity/)). With a Synid binary and ts_classifier at hand,
+`ts_sanity.py all` also checks that both name the right language; it fails on any regression.
+
 **tl;dr** Three levels: (1) revisit every analysis from the packed parses, with no benchmark file and no parsing — minutes; (2) parse again on the three benchmarks whose files synid-bench stores — minutes; (3) everything — about an hour of parsing plus fetching the files of eight benchmarks. Levels 1 and 2 were checked from a fresh clone of synid-bench.
 
 Three levels, from no data to everything. All need Python 3.12 and a clone of synid-bench

@@ -1,0 +1,8 @@
+.root {
+  color: red;
+  margin: 0 auto;
+}
+
+a:hover {
+  text-decoration: underline;
+}

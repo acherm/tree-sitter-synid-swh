@@ -13,7 +13,7 @@ mapping, tools/data/pl_candidates.json of synid-bench); language → grammars, b
 with its verdict measured on synid-bench (out/grammar_stats.json, from ts_coverage.py), and for
 a few permissive grammars the construct a file must contain (`require`)."""
 import csv, glob, json, os, re, shutil, subprocess, sys
-from ts_analyze import BENCH, OUT, keys
+from ts_analyze import BENCH, OUT, keys, score
 from ts_coverage import REUSE
 
 import paths
@@ -42,7 +42,11 @@ def main():
     out_name = "mapping-proposed.json" if "--with-proposed" in sys.argv else "mapping.json"
     stats = json.load(open(OUT / "grammar_stats.json"))
     ref = {}  # our grammar name → ts_classifier's --lang
+    rejected = {g for g, v in json.load(open(paths.RESULTS / "loop_policy.json")).get("verdict_override", {}).items() if v == "rejected"} \
+        if (paths.RESULTS / "loop_policy.json").exists() else set()
     for g in stats:
+        if g in rejected:  # a grammar the loop tried and did not keep
+            continue
         if "@" in g or g == "golo":
             lib, tag = os.path.join(HERE, "extra", g + ".dylib"), (g.split("@")[1] if "@" in g else "synth")
         else:
@@ -76,11 +80,14 @@ def main():
         if gs:
             languages[name(pid)] = {"grammars": [
                 {"lang": ref[g], "verdict": stats[g]["verdict"],
+                 # the grammar is this language's own (not borrowed through an alias, or from the format it is built on)
+                 "own": bool(keys(stats[g]["names"]) & {score.name_key(name(pid))}),
                  **({"require": REQUIRE[g]} if g in REQUIRE else {}),
                  "measured": {"own_files": stats[g].get("own", 0), "clean": stats[g].get("own_ok", 0),
                               "within_1pct": stats[g].get("own_near", 0), "false_accept_rate": round(stats[g]["far"], 4)}}
                 for g in gs]}
     extensions = {e: sorted({name(p) for p in pids}) for e, pids in cand["by_ext"].items()}
+    filenames = {f: sorted({name(p) for p in pids}) for f, pids in cand["by_filename"].items()}
     out = {"version": 2, "min_kinds": MIN_KINDS,
            "source": "synid-bench parses (ts_matrix.py, ts_coverage.py); candidates: " + cand["source"],
            "verdicts": {"good": "parses at least 70 % of its language's files and at most 2 % of the others",
@@ -88,7 +95,7 @@ def main():
                         "near": "at least 70 % of its language's files within 1 % of bytes in error",
                         "weak": "fails most of its language's files", "permissive": "parses at least half of all files",
                         "broken": "hangs or crashes", "unmeasured": "fewer than 3 files of its language"},
-           "extensions": extensions, "languages": languages,
+           "extensions": extensions, "filenames": filenames, "languages": languages,
            "bases": {**BASES["bases"], **(BASES.get("proposed", {}) if "--with-proposed" in sys.argv else {})},
            "refinements": {k: {"query": v["query"], "capture": v["capture"], "labels": v["labels"]}
                            for k, v in json.load(open(paths.RESULTS / "refinements.json")).items() if k != "about"}}

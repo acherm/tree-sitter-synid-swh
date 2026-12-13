@@ -32,7 +32,7 @@
   "Luau": "Lua",
   "Terraform": "HCL"
  },
- "proposed_about": "Formats built on another (an OpenAPI document is JSON, SVG is XML): the base's grammar parses both, so a parse cannot tell them apart; a refinement query can. Found on the popular-1k sample (results/POPULAR1K.md). The loop's rule rejects them for want of a gain on the benchmark, which has almost no such file: awaiting a person's decision. Not used by the pipeline; `ts_export.py --with-proposed` puts them in the mapping.",
+ "proposed_about": "Formats built on another (an OpenAPI document is JSON, SVG is XML). Superseded for the most part: when one grammar serves several candidate languages, the grammar's own language now stands for them (ts_pipeline.py, ts_classifier's check). Kept for the record; not used.",
  "proposed": {
   "OASv2-json": "JSON",
   "OASv3-json": "JSON",

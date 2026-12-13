@@ -228,17 +228,20 @@ What this says today:
   and measuring it needs new LLM answers (cents).
 - **The largest stakes belong to the LLM step and to Synid**, which this loop does not change yet.
 - **The priorities are the benchmark's, and real repositories say otherwise.** On a sample of
-  popular-1k ([results/POPULAR1K.md](../results/POPULAR1K.md)) the first stake is Synid's answers
-  that the file's extension contradicts (16.5 % of files: `.js` answered GDScript, `.json` answered
-  Carbon), then formats built on another (an OpenAPI document and plain JSON parse alike), then a
-  handful of weak grammars of common formats (SCSS, SQL, ignore lists). The grammars of the head
-  are in good shape there: Java, Go, Python, JavaScript and TypeScript parse 96–98 % of their
-  files, C++ 90 %, C 88 %.
-- **The benchmark cannot judge everything.** A rule for formats built on another takes the files
-  sent to the LLM from 17 % to 8 % on that sample, and changes nothing on the benchmark, which has
-  almost no such file: the loop's rule rejects it. It is kept apart as *proposed*
-  (`results/bases.json`) until a person decides — and the loop needs a second kind of evidence,
-  indicators without labels measured on real repositories.
+  popular-1k ([results/POPULAR1K.md](../results/POPULAR1K.md)), with the current Synid, 85 % of the
+  files keep Synid's answer and 7 % would go to the LLM, against 34 % on the benchmark. What weighs
+  there: common formats whose grammar accepts anything or does not exist (Markdown, properties,
+  TeX), files that their own grammar does not parse (YAML, JSON with comments, SCSS, some C++), and
+  extensions the mapping does not know. Synid contradicting the extension is 1 % of the files.
+- **The benchmark cannot judge everything, and a trivial test can.** When two candidate languages
+  are served by one grammar (Ruby and Mirah, JSON and an OpenAPI document), a parse cannot tell them
+  apart, and the tool answered "several parse": invisible on the benchmark, where the loop's rule
+  saw no gain, and 19 failures out of 45 on a suite of trivial files
+  ([tests/sanity/](../tests/sanity/)). The loop needs evidence of three kinds: labelled files,
+  unlabelled real repositories, and files whose answer is beyond doubt.
+- **Versions matter.** The benchmark's Synid baseline is two months old, and a first run on the
+  sample used a build of June by mistake: 16.5 % of the files had an answer that the extension
+  contradicted, 1 % with the current version. Every report now names the version it ran.
 
 ## What exists, what is missing
 

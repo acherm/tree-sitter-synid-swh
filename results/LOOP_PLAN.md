@@ -18,7 +18,7 @@
 
 | action | effort of one attempt | accepted so far (smoothed) |
 |---|---:|---:|
-| policy: a setting of the pipeline | 0.2 | 50 % |
+| policy: a setting of the pipeline | 0.2 | 40 % |
 | mapping: an entry of the mapping (an expert checks it) | 1 | 6 % |
 | harvest: build a grammar from a known repository | 2 | 17 % |
 | query: a query that tells candidates apart (no agent yet) | 3 | 50 % |

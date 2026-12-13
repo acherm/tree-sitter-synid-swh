@@ -4,7 +4,8 @@
 that the file's extension does not propose, and return the candidate languages instead of `Text`
 when undecided.
 
-*Measured on synid-bench's 10,278 headline cases with Synid 48c3c45, default configuration
+*Unless said otherwise, measured on synid-bench's 10,278 headline cases with Synid 48c3c45 (October
+2026, the benchmark's baseline: two months old, so sections 2 to 4 may be out of date), default configuration
 (`bench/ts_pipeline.py`, [results/PIPELINE.md](../results/PIPELINE.md)); counted on all of them, and the
 benchmark's mix is not the archive's.*
 
@@ -28,22 +29,20 @@ the language Synid named, and Synid is right on all 14.
 **Suggestion.** Expose the clash (a flag, or a lower score), or let the extension's candidates
 bound the classifier's answer.
 
-On real repositories the same signal is much larger. In a sample of 40 repositories of popular-1k
-(31,000 files, [results/POPULAR1K.md](../results/POPULAR1K.md)), Synid names a language that the
-extension does not propose for 16.5 % of the files:
+On real repositories the picture depends on the version. In a sample of 40 repositories of
+popular-1k (31,000 files, [results/POPULAR1K.md](../results/POPULAR1K.md)), Synid names a language
+that the extension does not propose for:
 
-| extension | Synid says | files | what parses |
-|---|---|---:|---|
-| `.js` | GDScript | 765 | JavaScript, for 667 |
-| `.js` | Python | 488 | JavaScript, for 475 |
-| `.json` | Carbon, SWIG, GDScript, scdoc, Python, ActionScript, TSQL | 1,149 | JSON |
-| `.html` | XML | 317 | HTML |
-| `.css` | Assembly, Objective-J | 220 | CSS |
-| `.yml` | TSQL, Jasmin, ActionScript | 237 | YAML |
-| `.jsx` | Python | 51 | JavaScript, for all 51 |
+| Synid | files with such an answer | examples |
+|---|---:|---|
+| 9bc1c32 (June 2026) | 16.5 % | `.js` answered GDScript (765 files) or Python (488), `.css` Assembly, `.html` XML, `.json` Carbon |
+| d433099 (11 December 2026) | 1.0 % | `.php` answered Blade (130), `.csproj` MSBuild (64), `.mdx` Markdown (25), `.html` Lasso (18) |
 
-No label says who is right there, but the grammar of the extension's language parses most of these
-files.
+So the large misfires are fixed in the current version, and most of what remains is a matter of
+naming (MSBuild is XML, Blade templates are PHP files) rather than of error. The benchmark's own
+baseline (48c3c45, October) sits between the two: it answers `Text` on small files of that kind.
+A suite of 45 trivial files ([tests/sanity/](../tests/sanity/)) tells the three versions apart in a
+second: 31, then fewer `Text`-free answers, then 45 of 45.
 
 ## 2. `Text` hides Synid's doubt
 

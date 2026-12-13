@@ -158,6 +158,12 @@ def simulate(policy=None, synid=SYNID, jev=LLM, routes=None):
             keep = True  # a clash, but a strict grammar confirms Synid
         pool = list(dict.fromkeys([*C, *(a if len(a) > 1 else [])]))
         left = [x for x in pool if parse(i, x) in ("strict", "clean")]
+        if len(left) > 1:  # one grammar, several names: the grammar's own language stands for them
+            def own(x):
+                return any(score.name_key(x) in D["gkeys"][g] for g in grammars_of(x) if g in D["gkeys"])
+            def shadowed(x):
+                return not own(x) and any(y != x and own(y) and grammars_of(y) & grammars_of(x) for y in left)
+            left = [x for x in left if not shadowed(x)] or left
         if len(left) > 1 and P["bases"]:  # an extension of a language that parses too is dropped
             def extends(x):
                 b = D["bases"].get(x)
